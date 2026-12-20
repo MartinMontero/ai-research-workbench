@@ -13881,7 +13881,7 @@
    "tags": [
     "open-data",
     "self-hosted",
-    "example-app"
+    "dev-tool"
    ],
    "openness": "open-source",
    "license": "AGPL-3.0",
@@ -15078,7 +15078,7 @@
    "layers": [],
    "tags": [
     "xr",
-    "example-app"
+    "dev-tool"
    ],
    "openness": "open-source",
    "license": "MIT",
