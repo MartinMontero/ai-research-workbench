@@ -21,7 +21,7 @@ for (const [i, it] of items.entries()) {
   if (!layers.has(it.layer)) problems.push(`${at}: unknown layer "${it.layer}"`);
   for (const l of it.layers || []) if (!layers.has(l)) problems.push(`${at}: unknown secondary layer "${l}"`);
   for (const [f, allowed] of Object.entries(enums)) if (it[f] != null && !(it[f] in allowed)) problems.push(`${at}: ${f} "${it[f]}" not in meta.json`);
-  if (it.foundVia && !/^https:\/\/www\.linkedin\.com\//.test(it.foundVia)) problems.push(`${at}: foundVia must be a linkedin.com address`);
+  if (it.foundVia && !/^https:\/\/(www\.linkedin\.com|github\.com)\//.test(it.foundVia)) problems.push(`${at}: foundVia must be a linkedin.com or github.com address`);
   if (!Array.isArray(it.tags) || !it.tags.length) problems.push(`${at}: needs at least one tag`);
   if (!it.gift) problems.push(`${at}: missing gift`);
   if (!it.check || !["ok", "moved", "dead", "unverified"].includes(it.check.status)) problems.push(`${at}: check.status must be ok, moved, dead or unverified`);

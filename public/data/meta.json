@@ -428,8 +428,8 @@
       ]
     }
   ],
-  "checkedOn": "2026-12-18",
-  "sourceNote": "Every item was found in a LinkedIn post its curator saved, then checked at its own source (the paper, repository or product page). The LinkedIn post is linked only as where it was found.",
+  "checkedOn": "2026-12-20",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved; the rest come from GitHub: the curator's own starred repositories and the stars and repository lists of fifteen other developers and organisations he follows. Every item was then checked at its own source (the paper, repository or product page). The LinkedIn post or GitHub list is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
   "needs": [
     {
       "layer": "agents",
@@ -517,7 +517,7 @@
   },
   "patternsIntro": "Each pattern is a reading of the collection as a system, not a list: what keeps happening, why it keeps happening, where a small push changes the outcome, and what could go wrong. Each is tied to the gift it most concerns. Open a pattern's items as a workbench board to test it against a build of your own.",
   "about": [
-    "The collection was gathered by its curator while following AI research, tools and open-source projects through 2025 and 2026, and saved from posts on LinkedIn. It is published as a reference library and a workbench for anyone planning or studying a build.",
+    "The collection was gathered by its curator while following AI research, tools and open-source projects through 2025 and 2026, saved from posts on LinkedIn and from GitHub stars and repository lists. It is published as a reference library and a workbench for anyone planning or studying a build. Repositories from GitHub lists that have nothing to do with AI carry the topic not-ai, so they can be filtered out.",
     "It is read through the idea of augmented intelligence: AI that sharpens human thinking instead of replacing it, that shows its sources and leaves the conclusion to the person who has to live with it. That is why every item carries both a layer, which says where it sits in a system, and a gift, which says what it gives people: the fire to make, the training to use it, or the judgment to know when.",
     "Nothing here is an endorsement. Items are described from their own sources, and each one says what was checked and when."
   ]
