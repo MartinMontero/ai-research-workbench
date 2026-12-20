@@ -22,11 +22,11 @@ function matches(it, skip) {
   const hay = [it.title, it.summary, it.gift, it.giftWhy, it.whyItMatters, it.org, (it.tags || []).join(" "), it.kind, layerName(it.layer), layerShort(it.layer)].join(" ").toLowerCase();
   return S.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
 }
-// Items tagged not-ai sit below every AI item in the default order.
-const notAi = it => ((it.tags || []).includes("not-ai") ? 1 : 0);
+// Reference material and example apps sit below everything else in the default order.
+const later = it => ((it.tags || []).some(t => t === "reference" || t === "example-app") ? 1 : 0);
 function results() {
   const t = (a, b) => a.title.localeCompare(b.title), by = {
-    ready: (a, b) => notAi(a) - notAi(b) || ready(b) - ready(a) || t(a, b), title: t, year: (a, b) => (b.year || 0) - (a.year || 0) || t(a, b), saved: (a, b) => (a.savedIndex ?? 1e9) - (b.savedIndex ?? 1e9),
+    ready: (a, b) => later(a) - later(b) || ready(b) - ready(a) || t(a, b), title: t, year: (a, b) => (b.year || 0) - (a.year || 0) || t(a, b), saved: (a, b) => (a.savedIndex ?? 1e9) - (b.savedIndex ?? 1e9),
     layer: (a, b) => D.layer[a.layer].i - D.layer[b.layer].i || t(a, b)
   };
   return D.items.filter(it => matches(it)).sort(by[S.sort]);
