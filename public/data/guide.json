@@ -1,0 +1,107 @@
+{
+  "note": "The guided layer: plain-language labels, starting points and loop diagrams. The library itself is items.json and meta.json. Suggested pieces are starting points, not endorsements.",
+  "layers": {
+    "compute": { "short": "Hardware", "like": "The stove. Nothing cooks without it, and it matters whose it is." },
+    "data": { "short": "Data", "like": "The ingredients. What goes in shapes everything that comes out." },
+    "models": { "short": "Models", "like": "The cook. It does the thinking." },
+    "adaptation": { "short": "Tuning", "like": "Cooking school. It shapes the cook for one kind of meal." },
+    "serving": { "short": "Running", "like": "Opening the kitchen. The cook has to be somewhere you can reach." },
+    "retrieval": { "short": "Memory", "like": "The recipe shelf. Looking things up instead of guessing." },
+    "agents": { "short": "Agents", "like": "The kitchen crew. They use tools and follow steps." },
+    "evaluation": { "short": "Checks", "like": "Tasting before serving. It shows whether the dish is right." },
+    "governance": { "short": "Safety", "like": "The health inspector. Rules that protect the people eating." },
+    "interface": { "short": "People", "like": "The order window. People ask, look and send things back." },
+    "applications": { "short": "Real uses", "like": "The meal. The reason the kitchen exists." }
+  },
+  "walk": [
+    { "chapter": "Make a model", "steps": [["data", "adaptation"], ["compute", "adaptation"], ["adaptation", "models"]] },
+    { "chapter": "Put it to work", "steps": [["models", "serving"], ["compute", "serving"], ["serving", "agents"], ["data", "retrieval"], ["retrieval", "agents"], ["agents", "applications"]] },
+    { "chapter": "Keep people in charge", "steps": [["applications", "interface"], ["interface", "agents"], ["governance", "applications"]] },
+    { "chapter": "Check and improve", "steps": [["applications", "evaluation"], ["evaluation", "agents"], ["evaluation", "adaptation"], ["applications", "data"]] }
+  ],
+  "insights": {
+    "The fire is leaving Olympus": { "hook": "Open models now sit close behind the closed ones.", "loop": ["An open model is released", "Anyone can build on it", "The next one starts higher"] },
+    "The harness matters more than the model": { "hook": "The rules, tools and tests around a model do the heavy lifting.", "loop": ["You write down a rule", "The work gets more reliable", "You keep it and share it"] },
+    "Skills are how the craft is passed on now": { "hook": "A good method, written down once, can teach every builder.", "loop": ["Someone learns a method", "They write it as a skill", "Others start from there"] },
+    "Memory is becoming a commons, or a moat": { "hook": "Whoever holds the memory holds the knowledge.", "loop": ["You use the tool", "Its memory grows", "It gets harder to leave"] },
+    "The judgment layer is still thin": { "hook": "Plenty of power. Few ways to check it.", "loop": ["Capability sells", "More of it arrives", "People need protecting", "Checks arrive, late and small"] },
+    "Autonomy grows the attack surface": { "hook": "Every new permission is a new way to be tricked.", "loop": ["An agent gets a permission", "It can be misled in a new way", "Limits and monitors are added"] },
+    "Seeing the ground: maps, twins and world models": { "hook": "Open maps let people ask questions about their own place.", "loop": ["Places are captured openly", "Civic tools get easier to build", "More places get captured"] },
+    "Sovereignty is becoming a design requirement": { "hook": "Who runs your AI is now a public question.", "loop": ["A few providers run everything", "It is seen as a public risk", "Rules ask for local options"] },
+    "Fire people can hold": { "hook": "Small models now do useful work on ordinary laptops.", "loop": ["Models shrink", "Starting costs less", "More builders join", "More tools for small models"] },
+    "Agents are entering the lab": { "hook": "Agents now do research. People still have to check it.", "loop": ["Agents speed up testing", "Labs that use them pull ahead", "Other labs follow"] }
+  },
+  "recipes": [
+    {
+      "id": "private", "icon": "laptop", "title": "Use AI privately", "line": "On your own computer, offline",
+      "goal": "Run an AI model on my own computer so my files and questions stay with me.",
+      "rules": { "local": true, "open": false, "free": true },
+      "slots": [
+        { "ask": "What will run on my computer?", "why": "A program that opens and runs the model.", "layer": "serving", "items": ["llmfit", "llama-cpp-v1", "unsloth-desktop"] },
+        { "ask": "Which model does the thinking?", "why": "Smaller models suit ordinary laptops.", "layer": "models", "items": ["gemma-3-270m", "qwen3-6-27b", "apertus-swiss-ai"] },
+        { "ask": "What protects personal details?", "why": "Something that masks or limits what gets out.", "layer": "governance", "items": ["newmean-pii", "openshell-nvidia"] },
+        { "ask": "How will I check its answers?", "why": "Small models make more mistakes.", "layer": "evaluation", "items": ["hallbayes-berry", "ai-nutrition-labels-mit"] },
+        { "ask": "How will I learn the craft?", "why": "A guide you can follow at your own pace.", "gift": "training", "items": ["llm-book-dessler", "minimind"] }
+      ]
+    },
+    {
+      "id": "docs", "icon": "docs", "title": "Ask my documents", "line": "Answers with sources you can open",
+      "goal": "Ask questions of my own documents and see where each answer came from.",
+      "rules": { "local": false, "open": false, "free": false },
+      "slots": [
+        { "ask": "What finds the right page?", "why": "It searches your files and points to the source.", "layer": "retrieval", "items": ["jevbox-extend", "llm-wiki-v2-crow", "gbrain"] },
+        { "ask": "How will my files be kept?", "why": "An open format means you can move later.", "layer": "data", "items": ["open-knowledge-format-okf", "smoldocling"] },
+        { "ask": "Which model does the thinking?", "why": "It reads what was found and writes the answer.", "layer": "models", "items": ["qwen3-6-27b", "apertus-swiss-ai", "mistral-large-4"] },
+        { "ask": "How will I check its answers?", "why": "Does the source really say that?", "layer": "evaluation", "items": ["hallbayes-berry", "capraro-ai-advice-i-dont-know"] },
+        { "ask": "How will I learn the craft?", "why": "Know the limits before you rely on it.", "gift": "training", "items": ["llm-book-dessler", "operational-ontology-gura105"] }
+      ]
+    },
+    {
+      "id": "assistant", "icon": "agents", "title": "Hand off a task", "line": "An assistant that works in steps",
+      "goal": "Have an AI assistant carry out a multi-step task, with me approving the steps that matter.",
+      "rules": { "local": false, "open": true, "free": false },
+      "slots": [
+        { "ask": "Who does the work?", "why": "An agent uses tools and follows steps.", "layer": "agents", "items": ["goose-agent", "octop-tencent", "copilotkit-openbot"] },
+        { "ask": "Which model does the thinking?", "why": "An agent needs a model to call.", "layer": "models", "items": ["qwen3-6-27b", "deepseek-v4", "mistral-large-4"] },
+        { "ask": "What keeps it inside the lines?", "why": "Limits on what it can touch.", "layer": "governance", "items": ["openshell-nvidia", "strix", "newmean-pii"] },
+        { "ask": "How will I see what it did?", "why": "You can only correct what you can see.", "layer": "interface", "items": ["lot-map", "ai-agents-push-humans-out-of-the-loop"] },
+        { "ask": "How will I learn the craft?", "why": "The rules you write matter most.", "gift": "training", "items": ["learn-harness-engineering-walkinglabs", "addyosmani-agent-skills", "mattpocock-skills"] }
+      ]
+    },
+    {
+      "id": "place", "icon": "place", "title": "Map my neighbourhood", "line": "Open data, 3D and local questions",
+      "goal": "Help people see and ask questions about the place they live.",
+      "rules": { "local": false, "open": false, "free": false },
+      "slots": [
+        { "ask": "What will people look at?", "why": "A map or view anyone can open.", "layer": "applications", "items": ["citycore-leuven-map", "gods-eye-view", "graphhopper"] },
+        { "ask": "How will I capture the place?", "why": "Turn photos or video into 3D.", "layer": "applications", "items": ["polycam", "skyebrowse", "mast3r-slam"] },
+        { "ask": "Where does the data come from?", "why": "Public data people can check.", "layer": "data", "items": ["govalta-agency-26-hackathon", "tokyo-23-wards-point-cloud"] },
+        { "ask": "Who could be harmed or watched?", "why": "The same tools can be turned on residents.", "gift": "judgment", "items": ["oxfordshire-doughnut-data-portrait", "vr-motion-personal-attributes-berkeley", "canada-gc-ai-register"] },
+        { "ask": "How will I learn the craft?", "why": "Learn from others who have done it.", "gift": "training", "items": ["llm-book-dessler", "stanford-enterprise-ai-playbook"] }
+      ]
+    },
+    {
+      "id": "teach", "icon": "school", "title": "Teach with AI", "line": "Lessons, practice and play",
+      "goal": "Help people learn something by practising with AI, without doing the thinking for them.",
+      "rules": { "local": false, "open": false, "free": false },
+      "slots": [
+        { "ask": "What will learners use?", "why": "Something people can practise in.", "layer": "interface", "items": ["primer-wharton", "partyrock-aws", "curiosityxr"] },
+        { "ask": "What will I teach from?", "why": "Ready-made lessons and plain language.", "gift": "training", "items": ["llm-book-dessler", "nvidia-dli-accelerated-data-science-teaching-kit", "minimind"] },
+        { "ask": "Is it helping or replacing thinking?", "why": "Leaning on a chatbot can dull the writer.", "gift": "judgment", "items": ["your-brain-on-chatgpt", "capraro-ai-advice-i-dont-know", "impactbench-mit"] },
+        { "ask": "Who could it treat unfairly?", "why": "Know the biases before learners meet them.", "layer": "governance", "items": ["lis-ai-image-generators-bias", "manipulation-problem-rosenberg"] }
+      ]
+    },
+    {
+      "id": "trust", "icon": "judgment", "title": "Check an AI", "line": "Is it right, safe and fair?",
+      "goal": "Decide whether an AI system is right, safe and fair enough to use.",
+      "rules": { "local": false, "open": false, "free": false },
+      "slots": [
+        { "ask": "Is it right?", "why": "Check answers against evidence.", "layer": "evaluation", "items": ["hallbayes-berry", "prolific-ai-research", "healthllm-hub"] },
+        { "ask": "Is it good for people?", "why": "Look past accuracy to well-being.", "layer": "evaluation", "items": ["ai-nutrition-labels-mit", "impactbench-mit"] },
+        { "ask": "What has gone wrong before?", "why": "Learn from real incidents.", "layer": "governance", "items": ["mit-ai-incident-tracker", "strix", "apollo-llm-strategic-deception"] },
+        { "ask": "Who decides, and who is told?", "why": "Someone must be answerable.", "layer": "governance", "items": ["canada-gc-ai-register", "moral-design-and-technology-book", "ai-agents-push-humans-out-of-the-loop"] },
+        { "ask": "How will I learn the craft?", "why": "Checking is a skill you can practise.", "gift": "training", "items": ["llm-book-dessler", "learn-harness-engineering-walkinglabs"] }
+      ]
+    }
+  ]
+}

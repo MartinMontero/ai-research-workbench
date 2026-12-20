@@ -1,0 +1,10 @@
+{
+  "name": "ai-research-workbench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "node scripts/validate.mjs && npx wrangler deploy"
+  }
+}

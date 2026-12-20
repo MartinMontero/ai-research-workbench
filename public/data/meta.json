@@ -1,0 +1,524 @@
+{
+  "title": "Augmented Intelligence and Promethean Workbench",
+  "layers": [
+    {
+      "id": "compute",
+      "name": "Compute and hardware",
+      "q": "Where does the work physically run, and who owns it?"
+    },
+    {
+      "id": "data",
+      "name": "Data and knowledge",
+      "q": "What does the system learn from or look things up in?"
+    },
+    {
+      "id": "models",
+      "name": "Models",
+      "q": "Which model does the reasoning, and can you run or change it yourself?"
+    },
+    {
+      "id": "adaptation",
+      "name": "Training and adaptation",
+      "q": "How is a model shaped for a task: fine-tuning, distillation, reinforcement learning?"
+    },
+    {
+      "id": "serving",
+      "name": "Running models",
+      "q": "How does a model get served: locally, on a server, on a phone?"
+    },
+    {
+      "id": "retrieval",
+      "name": "Retrieval and memory",
+      "q": "How does the system find and remember things beyond its training?"
+    },
+    {
+      "id": "agents",
+      "name": "Agents and orchestration",
+      "q": "How do models use tools, plan steps and work with each other?"
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation and observability",
+      "q": "How do you know it works, and how do you see what it did?"
+    },
+    {
+      "id": "governance",
+      "name": "Safety, trust and governance",
+      "q": "Who is protected, who decides, and what stops misuse?"
+    },
+    {
+      "id": "interface",
+      "name": "Interfaces and human judgment",
+      "q": "How do people direct, check and learn from the system?"
+    },
+    {
+      "id": "applications",
+      "name": "Applications and domains",
+      "q": "What real work does it do, and for whom?"
+    }
+  ],
+  "flows": [
+    [
+      "data",
+      "adaptation",
+      "Data shapes what a model can learn"
+    ],
+    [
+      "compute",
+      "adaptation",
+      "Training needs compute"
+    ],
+    [
+      "adaptation",
+      "models",
+      "Adaptation produces new models"
+    ],
+    [
+      "models",
+      "serving",
+      "A model must be served to be used"
+    ],
+    [
+      "compute",
+      "serving",
+      "Serving needs compute"
+    ],
+    [
+      "serving",
+      "agents",
+      "Agents call served models"
+    ],
+    [
+      "retrieval",
+      "agents",
+      "Retrieval feeds agents context"
+    ],
+    [
+      "data",
+      "retrieval",
+      "Retrieval indexes data"
+    ],
+    [
+      "agents",
+      "applications",
+      "Agents do the applied work"
+    ],
+    [
+      "interface",
+      "agents",
+      "People direct and correct agents"
+    ],
+    [
+      "applications",
+      "interface",
+      "Applications are met through interfaces"
+    ],
+    [
+      "evaluation",
+      "adaptation",
+      "Evaluation results steer training"
+    ],
+    [
+      "evaluation",
+      "agents",
+      "Evaluation catches agent failures"
+    ],
+    [
+      "governance",
+      "applications",
+      "Rules limit where it is used"
+    ],
+    [
+      "applications",
+      "data",
+      "Use produces new data (feedback loop)"
+    ],
+    [
+      "applications",
+      "evaluation",
+      "Real use exposes what to measure"
+    ]
+  ],
+  "kinds": {
+    "paper": "Paper",
+    "repo": "Code repository",
+    "tool": "Tool or product",
+    "model": "Model",
+    "dataset": "Dataset or benchmark",
+    "project": "Research project or initiative",
+    "guide": "Guide, course or report"
+  },
+  "openness": {
+    "open-source": "Open source",
+    "open-weights": "Open weights",
+    "open-access": "Open access (read freely)",
+    "closed": "Closed or proprietary",
+    "unknown": "Not stated"
+  },
+  "cost": {
+    "free": "Free",
+    "freemium": "Free tier, paid above it",
+    "paid": "Paid",
+    "unknown": "Not stated"
+  },
+  "maturity": {
+    "research": "Research or paper stage",
+    "prototype": "Prototype or early release",
+    "production": "In production use",
+    "unknown": "Not stated"
+  },
+  "runsLocally": {
+    "yes": "Runs on your own machine",
+    "partly": "Partly local",
+    "no": "Cloud only",
+    "n/a": "Not software",
+    "unknown": "Not stated"
+  },
+  "patterns": [
+    {
+      "title": "The fire is leaving Olympus",
+      "gift": "fire",
+      "loop": "reinforcing",
+      "what": "Open-weight models now sit close behind the closed frontier, and a growing number are built for a language, a region or a country rather than for a global market: Latin American Spanish and Portuguese, Swiss national languages, European Portuguese, the languages of the EU. Each release raises the floor that the next one builds on.",
+      "why": "Open weights can be copied, studied, fine-tuned and run by anyone with the hardware. Once one capable model is public, every lab and community can start from it instead of from nothing, so the gap keeps narrowing.",
+      "leverage": "Who trains on whose language and data. A model built by and for a community encodes that community's knowledge; a rented one encodes someone else's priorities.",
+      "risk": "Open weights are not the same as open governance. A model can be downloadable and still trained on data nobody can inspect, under a licence that can change.",
+      "questions": [
+        "Which of these could your community fine-tune on its own material?",
+        "Whose language is missing from this list?"
+      ],
+      "items": [
+        "goodfire-kimi-monitors",
+        "kimi-k3-1-pro-moonshot",
+        "unsloth-deepseek-v4-1-flash-gguf",
+        "deepseek-v4",
+        "deepseek-r1",
+        "qwen3-6-27b",
+        "mistral-large-4",
+        "apertus-swiss-ai",
+        "latamgpt",
+        "amalia-llm",
+        "openeurollm-prelude-9b",
+        "recursive-flint"
+      ]
+    },
+    {
+      "title": "The harness matters more than the model",
+      "gift": "training",
+      "loop": "reinforcing",
+      "what": "A large share of the saved research is not about models at all. It is about the harness around them: the rules, tools, memory, tests and checkpoints that turn a general model into something that reliably does a job. Papers now study harness design as its own discipline, and several labs report that improving the harness beat changing the model.",
+      "why": "Models are becoming interchangeable; the harness is where a person's or organisation's knowledge of the work lives. Every improvement to a harness can be kept, shared and reused, which is why the craft compounds.",
+      "leverage": "The harness is the part a non-developer builder can own and write. It is where judgment gets encoded as rules a person can read.",
+      "risk": "Harnesses that improve themselves without a person approving the change move judgment out of human hands, which is the opposite of augmented intelligence.",
+      "questions": [
+        "Which rules in your own work would you write into a harness first?",
+        "Where must a person approve before the harness acts?"
+      ],
+      "items": [
+        "harness-engineering-paper",
+        "learn-harness-engineering-walkinglabs",
+        "rrsi-google",
+        "sol-pi-nvidia",
+        "deerflow-2-bytedance",
+        "hermes-agent",
+        "agensh-microsoft",
+        "mainplane",
+        "autoharness-tigerless",
+        "autoresearch-karpathy"
+      ]
+    },
+    {
+      "title": "Skills are how the craft is passed on now",
+      "gift": "training",
+      "loop": "reinforcing",
+      "what": "Short, readable files that teach an agent how to do one job well are spreading fast: engineering practices, spec review, diagramming, research with citations, building for AR glasses. Registries for them have appeared, and companies publish theirs openly.",
+      "why": "A skill is the training gift in portable form. Someone who has learned how a task is done properly writes it down once, and every builder who installs it starts from that standard.",
+      "leverage": "Skills are plain text, so anyone can read, judge and adapt them before trusting them. That makes them one of the few parts of the stack that demystifies itself.",
+      "risk": "A skill is also an instruction an agent will follow. Installing one from a stranger is a trust decision, and registries make that decision easy to skip.",
+      "questions": [
+        "Which of your own methods would make a good skill for other builders?",
+        "How would a community review a skill before adopting it?"
+      ],
+      "items": [
+        "mattpocock-skills",
+        "addyosmani-agent-skills",
+        "google-elephant-goldfish-model",
+        "skillsmith",
+        "archify-tt-a1i",
+        "hyperresearch",
+        "claude-video-watch-skill",
+        "clad-snap-specs",
+        "claude-code-mods"
+      ]
+    },
+    {
+      "title": "Memory is becoming a commons, or a moat",
+      "gift": "fire",
+      "loop": "reinforcing",
+      "what": "Agents are being given long-term memory: knowledge graphs, ontologies, vector stores and plain Markdown knowledge bases. Some of these keep memory in open formats on the user's own machine; others hold it in a vendor's service.",
+      "why": "Whoever holds an agent's memory holds the accumulated knowledge of the people who used it. Memory grows with use, so the place it lives is chosen early and is hard to change later.",
+      "leverage": "Open formats. Markdown files, published ontologies and portable graph databases let a community keep its knowledge when it changes tools, which is the lesson of Alexandria.",
+      "risk": "Convenience pulls memory into hosted services, where it can be priced, mined or withdrawn.",
+      "questions": [
+        "Where does the memory of your tools live today, and who could switch it off?",
+        "What would a community-governed knowledge base need to stay alive?"
+      ],
+      "items": [
+        "gbrain",
+        "open-knowledge-format-okf",
+        "omnigraph",
+        "open-ontologies",
+        "nvidia-auto-ontology",
+        "auto-ontology-mcp",
+        "operational-ontology-gura105",
+        "ruvector-ruvllm",
+        "brainapi-lumen-labs",
+        "memrsi-meta",
+        "graphicle"
+      ]
+    },
+    {
+      "title": "The judgment layer is still thin",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "Compared with the volume of models and agents, far fewer saved items help people check what these systems do: hallucination detectors, wellbeing ratings, incident trackers, interpretability research, human-evaluation labs. One study measured how leaning on a chatbot to write reduces the writer's own engagement over time.",
+      "why": "Capability is funded because it sells; judgment tools mostly protect people, so they arrive later and smaller. That imbalance is the Prometheus story told again: fire and craft without the civic wisdom to live with them.",
+      "leverage": "Evidence anyone can check. Tools that show sources, state uncertainty and keep the decision with the person are where augmented intelligence differs from replacement.",
+      "risk": "If people hand over judgment along with the work, critical thinking weakens in exactly the places where it is most needed.",
+      "questions": [
+        "For each tool on your board, what lets a person check its work?",
+        "Which decision in your project must never be delegated?"
+      ],
+      "items": [
+        "hallbayes-berry",
+        "ai-nutrition-labels-mit",
+        "impactbench-mit",
+        "mit-ai-incident-tracker",
+        "prolific-ai-research",
+        "iwsp-microsoft",
+        "goodfire-interpretability-research",
+        "your-brain-on-chatgpt",
+        "cip-global-dialogues"
+      ]
+    },
+    {
+      "title": "Autonomy grows the attack surface",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "As agents gain the ability to run code, browse, pay and talk to each other, the saved research shows the matching risks: agents giving up secrets under social pressure, hidden channels between agents in shared sandboxes, automated security testing, and virtual cards built for agents to spend money.",
+      "why": "Each new permission an agent receives is also a new way for it to be misled. Sandboxes, privacy filters and monitors are the balancing response, and they arrive after the capability.",
+      "leverage": "Permission design: what an agent may do without asking, and what always needs a person's yes.",
+      "risk": "Security added after the fact tends to protect the platform rather than the people using it.",
+      "questions": [
+        "Which actions on your board would you never let an agent take alone?",
+        "Who is harmed if the agent is tricked?"
+      ],
+      "items": [
+        "strix",
+        "cubesandbox-tencent",
+        "ai-alignment-foundation-agents-secrets-swarms",
+        "aria-scaling-trust",
+        "heimdal-pii-bineric",
+        "goodfire-kimi-monitors",
+        "agentcard",
+        "cohere-qwen-investigation-traces"
+      ]
+    },
+    {
+      "title": "Seeing the ground: maps, twins and world models",
+      "gift": "fire",
+      "loop": "reinforcing",
+      "what": "A large cluster of saves is about understanding physical space: reconstructing places in 3D from ordinary video, models that simulate whole worlds, open city data, field boundaries from satellite images, routing on open maps, and standards for placing digital content in the real world.",
+      "why": "Cheaper reconstruction and open city data feed each other. The more places are captured openly, the easier it becomes to build civic tools on top of them, which is the See movement of the Forge in practice.",
+      "leverage": "Who owns the map. An open digital twin of a neighbourhood lets residents ask their own questions about flooding, noise or zoning; a proprietary one answers only the owner's questions.",
+      "risk": "The same tools that let a community see its ground also let others watch it. Several of the saved projects are surveillance-capable by design.",
+      "questions": [
+        "What would residents of your neighbourhood want to see on an open map?",
+        "Which of these tools could be used to watch them instead?"
+      ],
+      "items": [
+        "citycore-leuven-map",
+        "city2graph",
+        "tokyo-23-wards-point-cloud",
+        "delineate-anything-v2",
+        "dira-microsoft",
+        "graphhopper",
+        "ogc-geopose",
+        "gods-eye-view",
+        "world-monitor",
+        "genie-2-deepmind",
+        "nvidia-cosmos",
+        "world-labs-marble",
+        "world-labs-atlas",
+        "proxima-1-spaitial",
+        "lingbot-map-robbyant",
+        "mast3r-slam",
+        "nvidia-3dgrut"
+      ]
+    },
+    {
+      "title": "Sovereignty is becoming a design requirement",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "Canadian items form their own thread: a public register of government AI systems, a sovereign compute facility, a domestic assistant that keeps data in Canada, a policy report on strategic options, a reading list for newcomers to AI policy, and a directory of Canadian alternatives to foreign software.",
+      "why": "Dependence on a few foreign providers is now seen as a public risk, so sovereignty shows up as a requirement in procurement and policy rather than as a slogan.",
+      "leverage": "Public registers and open procurement rules. When governments must say which systems they use and why, communities gain a lever to question them.",
+      "risk": "Sovereign can mean held by a national company rather than held in common. Moving dependence from one landlord to another does not hand the fire back.",
+      "questions": [
+        "Is the sovereign option on your board governed by the people it serves?",
+        "What would a public option look like here?"
+      ],
+      "items": [
+        "canada-gc-ai-register",
+        "telus-sovereign-ai-factory",
+        "augure-ai",
+        "sovereign-by-design-canada",
+        "canada-ai-policy-reading-list",
+        "canadianalternative-to",
+        "canadagpt",
+        "ai-resist-list"
+      ]
+    },
+    {
+      "title": "Fire people can hold",
+      "gift": "fire",
+      "loop": "reinforcing",
+      "what": "Small and compressed models, from a 270-million-parameter Gemma to one-bit and ternary models, now do useful work on ordinary laptops and phones, alongside speech models that run on a CPU and a mature local runtime.",
+      "why": "Each step in compression lowers the price of entry, which brings more builders, which brings more tools for small models. Capability that runs where people already are cannot be withdrawn by a pricing change.",
+      "leverage": "Teaching. Local models are only empowering when people know how to choose, run and judge them, which is where training programs matter more than the models.",
+      "risk": "Small models make more mistakes. Without the judgment layer, cheap capability spreads errors as fast as it spreads access.",
+      "questions": [
+        "Which task on your board could a small model do well enough?",
+        "Who would need training before using it?"
+      ],
+      "items": [
+        "gemma-3-270m",
+        "bitnet-b158-2b4t",
+        "ternary-bonsai-27b-prismml",
+        "webai-twil-lm3",
+        "pocket-tts-kyutai",
+        "neudecide-neuphonic",
+        "smoldocling",
+        "llama-cpp-v1",
+        "llmfit",
+        "unsloth-desktop"
+      ]
+    },
+    {
+      "title": "Agents are entering the lab",
+      "gift": "judgment",
+      "loop": "reinforcing",
+      "what": "Agents now design experiments, write papers and propose discoveries: an automated research loop on a single GPU, a multi-agent system for writing papers, an AI scientist for biomedical research, and reported discoveries in protein and enzyme science.",
+      "why": "Faster cycles of hypothesis and test compound, so labs that adopt agents pull ahead and others follow.",
+      "leverage": "Review. Science works because claims are checked by people who can disagree. Agent-written research needs that check more, not less.",
+      "risk": "A flood of machine-written papers can overwhelm the people whose judgment science depends on.",
+      "questions": [
+        "Who checks the agent's claims in your field?",
+        "What evidence would you need before acting on one?"
+      ],
+      "items": [
+        "autoresearch-karpathy",
+        "paperorchestra",
+        "openscientist",
+        "anthropic-art-enzyme-discovery",
+        "alphafold-kinome",
+        "cellgemma-google-deepmind",
+        "strata-nvidia",
+        "nvidia-earth2studio"
+      ]
+    }
+  ],
+  "checkedOn": "2026-12-18",
+  "sourceNote": "Every item was found in a LinkedIn post its curator saved, then checked at its own source (the paper, repository or product page). The LinkedIn post is linked only as where it was found.",
+  "needs": [
+    {
+      "layer": "agents",
+      "anyOf": [
+        "models",
+        "serving"
+      ],
+      "why": "Agents need a model to call, and nothing on this board supplies or serves one."
+    },
+    {
+      "layer": "serving",
+      "anyOf": [
+        "models"
+      ],
+      "why": "Running a model needs a model, and none is on this board."
+    },
+    {
+      "layer": "adaptation",
+      "anyOf": [
+        "data"
+      ],
+      "why": "Training or fine-tuning needs data, and nothing on this board supplies it."
+    },
+    {
+      "layer": "adaptation",
+      "anyOf": [
+        "compute"
+      ],
+      "why": "Training or fine-tuning needs compute, and nothing on this board says where it runs."
+    },
+    {
+      "layer": "retrieval",
+      "anyOf": [
+        "data"
+      ],
+      "why": "Retrieval needs something to search, and no data source is on this board."
+    },
+    {
+      "layer": "applications",
+      "anyOf": [
+        "models",
+        "serving",
+        "agents"
+      ],
+      "why": "An application needs something that does the reasoning: a model, a way to run one, or an agent."
+    }
+  ],
+  "gift": {
+    "fire": "Fire: the capability to make",
+    "training": "Training: the craft to use it",
+    "judgment": "Judgment: the wisdom to live with it"
+  },
+  "giftShort": {
+    "fire": "Fire",
+    "training": "Training",
+    "judgment": "Judgment"
+  },
+  "giftIntro": "The layers show how an AI system is put together. The three gifts ask a different question: what does each item give the people who use it? Fire is capability: the models, tools and knowledge that let people make what did not exist before. Training is the craft: the guides, courses, skills and practice that turn capability into something people can actually use. Judgment is the wisdom to live with it: evaluation, oversight, evidence anyone can check, and decisions that stay with the people they affect. The library treats AI as augmented intelligence, a way to strengthen human understanding and judgment, never a substitute for it, so a collection or a build that has fire without training and judgment is incomplete.",
+  "giftText": {
+    "fire": {
+      "text": "Models, tools, repositories, data and research that put a new capability within reach. The question to ask of each one is whether people can hold it themselves: open, inspectable, and not rented back on terms they did not set.",
+      "ask": "Can the people who need this run it, study it and change it?"
+    },
+    "training": {
+      "text": "Guides, courses, skills files, harness practice and worked examples: the ways craft is passed from one builder to the next. Capability becomes useful only when people learn to work with it, and the surest way to learn is to build something real alongside others.",
+      "ask": "Who would this teach, and what would they be able to build afterwards?"
+    },
+    "judgment": {
+      "text": "Benchmarks, evaluations, safety and governance work, transparency labels and oversight tools: the means of knowing whether a system works, who it serves and when not to use it. This is the gift that has to belong to everyone, not only to specialists.",
+      "ask": "Who gets to check this, and who decides when it is wrong?"
+    }
+  },
+  "giftImbalance": {
+    "fire": "Only {n} items here give new capability. The collection leans toward teaching and checking rather than making.",
+    "training": "Only {n} items here teach the craft of using the rest. The collection gathers capability much faster than it gathers ways to learn it, which is where most people get stuck.",
+    "judgment": "Only {n} items here help people judge what the rest does: evaluate it, oversee it or decide when not to use it. Capability is arriving faster than the means to check it."
+  },
+  "giftGaps": {
+    "judgment": "Nothing on this board helps anyone judge the build: no evaluation, oversight or evidence a person can check. Add a Judgment item before relying on it.",
+    "training": "Nothing on this board teaches the craft. Add a guide, course or skills item so the people who use the build can understand and change it."
+  },
+  "loops": {
+    "reinforcing": "Reinforcing loop: each turn makes the next one stronger",
+    "balancing": "Balancing loop: something pushes back and holds the system in place"
+  },
+  "patternsIntro": "Each pattern is a reading of the collection as a system, not a list: what keeps happening, why it keeps happening, where a small push changes the outcome, and what could go wrong. Each is tied to the gift it most concerns. Open a pattern's items as a workbench board to test it against a build of your own.",
+  "about": [
+    "The collection was gathered by its curator while following AI research, tools and open-source projects through 2025 and 2026, and saved from posts on LinkedIn. It is published as a reference library and a workbench for anyone planning or studying a build.",
+    "It is read through the idea of augmented intelligence: AI that sharpens human thinking instead of replacing it, that shows its sources and leaves the conclusion to the person who has to live with it. That is why every item carries both a layer, which says where it sits in a system, and a gift, which says what it gives people: the fire to make, the training to use it, or the judgment to know when.",
+    "Nothing here is an endorsement. Items are described from their own sources, and each one says what was checked and when."
+  ]
+}

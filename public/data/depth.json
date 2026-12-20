@@ -1,0 +1,153 @@
+{
+  "note": "The deeper layer: how each part works, what the person decides, what to ask an AI developer, and why each link matters. Written as an editorial guide to the library, not taken from the items.",
+  "roles": {
+    "you": [
+      ["Purpose", "What is worth building, who it is for, and why."],
+      ["Taste", "What good looks, feels and reads like."],
+      ["Judgment", "What is acceptable, what is risky, and when to stop."],
+      ["Approval", "What goes live, what gets spent, and what is shared."]
+    ],
+    "ai": [
+      ["Options", "Ways to build it, with the trade-offs of each."],
+      ["Code", "Writing it, running it, testing it and fixing it."],
+      ["Explanation", "What it did and why, in words you can question."],
+      ["Reports", "What failed, what changed and what it is unsure about."]
+    ],
+    "asks": "Almost everything you build this way is made of code. You do not have to read it or write it. You do have to lead the work as a staff engineer would: give clear direction, break it into small steps, try what comes back, and ask why.",
+    "limit": "AI can write code that looks right and is wrong. If a build handles money, health, children, passwords or other people's private information, have a qualified person review it before anyone relies on it."
+  },
+  "layers": {
+    "compute": {
+      "how": "Models run on chips that do many calculations at once: a graphics card (GPU), a specialised AI chip, or the processor in a laptop or phone. Memory is usually the limit. A model needs roughly its number of parameters times the bytes stored for each one. Seven billion parameters take about 14 GB at 16 bits and about 4 GB at 4 bits, plus room for the conversation.",
+      "decide": "Your own machine, a rented server or someone else's service. That choice sets cost, speed, privacy and who can switch it off.",
+      "ask": "Check my computer's memory and graphics card. Which model sizes will run well on it, and what do I give up at each size?",
+      "words": [["VRAM", "The memory on a graphics card. It often decides the largest model you can run at a useful speed."], ["Quantization", "Storing a model's numbers with fewer bits. It needs less memory and usually loses some quality."]]
+    },
+    "data": {
+      "how": "Data does two different jobs. Training data shapes what a model knows and how it behaves, and is fixed once training ends. Reference data is looked up while the system runs, so it can be corrected today. Both need a known origin, permission to use them, and a format other tools can read.",
+      "decide": "Which sources you trust, whose permission you need, and what must never go in.",
+      "ask": "List every source this build uses, where it came from, what its licence allows, and any personal information it contains.",
+      "words": [["Provenance", "The record of where data came from and what was done to it."], ["Synthetic data", "Examples made by a model instead of collected. Useful for filling gaps, but it can repeat the model's own mistakes."]]
+    },
+    "models": {
+      "how": "A language model is a very large set of learned numbers, called weights, that predicts the next small piece of text, over and over. It has no built-in sense of true and false, so a fluent answer can still be wrong. Larger models usually handle harder reasoning. Smaller ones are faster, cheaper and easier to keep private.",
+      "decide": "How capable it has to be for this job, and whether you need to hold it yourself or can rent it.",
+      "ask": "Compare three models for my task on quality, cost, licence and where they run. Test each one on the same ten examples from my own work.",
+      "words": [["Weights", "The learned numbers that are the model. Open weights can be downloaded. Closed ones are reached only through a service."], ["Context window", "How much text a model can consider at once, counted in tokens, which are short pieces of words."]]
+    },
+    "adaptation": {
+      "how": "Training or fine-tuning changes the model's weights with examples, so it picks up a style, a format or a narrow skill. Distillation teaches a small model from a larger one. Reinforcement learning rewards better answers. It costs more than writing better instructions or looking facts up, so it usually comes after those.",
+      "decide": "Whether the problem is really missing knowledge (look it up), unclear direction (rewrite the instructions) or a behaviour that will not change any other way (then tune).",
+      "ask": "Before suggesting fine-tuning, show me how far clear instructions and retrieval get us on my test examples.",
+      "words": [["LoRA", "A lighter way to fine-tune. It trains a small add-on and leaves the original weights alone."], ["Overfitting", "Learning the examples by heart and then failing on anything new."]]
+    },
+    "serving": {
+      "how": "Serving loads a model into memory and answers requests, usually through an API that other programs can call. Running it yourself keeps data local and makes speed and upkeep your job. A hosted service is quicker to start, charges by use, and sees what you send it.",
+      "decide": "Who may see the questions people ask, how fast is fast enough, and what happens when the service is down or its price changes.",
+      "ask": "Set this up so I can swap the model or the provider later without rebuilding. Show me what it costs for each hundred uses.",
+      "words": [["API", "An agreed way for one program to ask another for something."], ["Latency", "The wait before an answer arrives."]]
+    },
+    "retrieval": {
+      "how": "Retrieval finds relevant passages in your own material and gives them to the model along with the question. Many systems split documents into chunks and search by meaning, by keyword or both. If the right passage is not found, a better model will not save the answer.",
+      "decide": "What belongs in memory, who can see it, how long it is kept, and whether you could take it with you.",
+      "ask": "Show the passage behind every answer. When nothing relevant is found, say so instead of guessing. Test it with questions I already know the answers to.",
+      "words": [["RAG", "Retrieval-augmented generation: look it up first, then write the answer from what was found."], ["Embedding", "A list of numbers that stands for meaning, so similar passages can be found even when the words differ."]]
+    },
+    "agents": {
+      "how": "An agent is a model in a loop. It plans a step, uses a tool such as search, files or a browser, reads the result and decides what to do next. The harness around it (instructions, tools, limits, memory and tests) does much of the work of making it reliable. Small errors add up: ten steps that are each 95% reliable all succeed only about 60% of the time.",
+      "decide": "Which tools it may use, which steps need your approval, and what it must never touch.",
+      "ask": "List every permission this agent needs and why. Start with read-only access, log each action, and stop for my approval before anything leaves my computer.",
+      "words": [["Harness", "Everything around the model that steers it: rules, tools, memory, tests and checkpoints."], ["MCP", "Model Context Protocol, an open standard for connecting AI applications to tools and data."]]
+    },
+    "evaluation": {
+      "how": "An evaluation is a set of real examples with a clear idea of a good answer, run again after every change. Public benchmarks compare models in general. Only your own examples show whether it works for you. Observability is the other half: logs and traces that show what the system did and why.",
+      "decide": "What good looks like, which mistakes are tolerable, and which single mistake would make you stop.",
+      "ask": "Turn my description of good into twenty test cases, including some that should be refused. Run them after each change and show me what got worse.",
+      "words": [["Benchmark", "A shared test for comparing systems. A high score does not promise a good result on your task."], ["Hallucination", "A confident answer with nothing behind it."]]
+    },
+    "governance": {
+      "how": "Safety combines technical limits with human responsibility. The limits include sandboxes, least privilege, filters for personal details, and logs. The responsibility means a named person who answers for the result and a way for people to object. Agents that read web pages or email can be steered by text hidden there, so what an agent may do matters more than what it was told.",
+      "decide": "Who could be harmed, who is told that AI is involved, and who has the power to stop it.",
+      "ask": "Describe how this could be misused or fail badly. For each case, show me the limit that prevents it and how to test that limit.",
+      "words": [["Prompt injection", "Text that tricks an AI into following someone else's instructions."], ["Least privilege", "Giving each part only the access its job needs."]]
+    },
+    "interface": {
+      "how": "The interface is where people ask, see evidence, correct and refuse. Good ones show what the system is doing, where an answer came from and how sure it is, and make undo easy. People tend to over-trust fluent machines, so asking for approval helps only when the person has the time and information to say no.",
+      "decide": "What people see before they act, and where the system should slow them down on purpose.",
+      "ask": "Before any important action, show me what will happen, the evidence for it and how to undo it, on one screen.",
+      "words": [["Human in the loop", "A person approves or corrects before something takes effect."], ["Automation bias", "The habit of accepting a machine's answer even when the evidence disagrees."]]
+    },
+    "applications": {
+      "how": "The application joins the other parts into something a particular person uses: a map, a tutor, a lab assistant. Ordinary software still does much of the work: accounts, storage, payments and design. The AI part is often small, and some jobs are better done without it.",
+      "decide": "Who it is for, what changes for them when it works, and whether AI is the right tool at all.",
+      "ask": "Describe the simplest version that would help one real person this week, including a version with no AI in it, so we can compare.",
+      "words": [["Prototype", "A version made to learn from, not to rely on."], ["Lock-in", "When leaving a tool costs so much that you stay, even after it stops serving you."]]
+    }
+  },
+  "flows": {
+    "data>adaptation": "A model picks up the patterns in its examples, including the mistakes and the missing voices. Better examples often help more than more examples.",
+    "compute>adaptation": "Training repeats the same calculation over huge amounts of data. That cost decides who gets to make models and who can only adapt them.",
+    "adaptation>models": "Fine-tuning leaves a new version of the weights behind. Keep a record of what it was trained on, or nobody can explain its behaviour later.",
+    "models>serving": "A model file does nothing by itself. A program has to load it, take in requests and return answers.",
+    "compute>serving": "Every answer uses memory and power. The number of people asking at the same time sets the hardware you need, and the bill.",
+    "serving>agents": "An agent may call a model dozens of times for one task. Slow or costly serving is multiplied by every step.",
+    "data>retrieval": "Documents are split, indexed and stored so the right passage can be found. Messy files and poor splitting cause many wrong answers.",
+    "retrieval>agents": "The agent sees only what retrieval hands it. Too little and it guesses. Too much and the important part gets lost.",
+    "agents>applications": "This is where the work reaches the world: a file changes, a message is sent, a map is drawn. Permissions matter most here.",
+    "applications>interface": "People judge a system by what they can see. If sources and uncertainty are hidden, they cannot judge it at all.",
+    "interface>agents": "Your direction, corrections and refusals enter here. This link is you as the architect. Without it the agent goes on with its own guess.",
+    "governance>applications": "Rules decide where a system may be used, on whom, and who answers for it. They are far cheaper to set before launch than after harm.",
+    "applications>evaluation": "Real use brings questions nobody planned for. Collect the failures, because they make the best test cases.",
+    "evaluation>agents": "Tests and logs show which step went wrong, so you can fix a rule or a tool without starting again.",
+    "evaluation>adaptation": "Scores decide what to train on next. If the test measures the wrong thing, training makes the system better at the wrong thing.",
+    "applications>data": "Use leaves behind corrections, logs and new records. They can improve the system or quietly become surveillance. Decide which before you collect them."
+  },
+  "recipes": {
+    "private": {
+      "how": "A runner program loads an open-weight model into your computer's memory, and you talk to it through an app or a local address. Once the model is downloaded it can work with no internet connection. Your memory decides how large the model can be, so a smaller, compressed model is the usual start.",
+      "watch": "Local does not automatically mean private. Check whether the app sends usage data, and whether any add-on calls the internet. Small models also make more mistakes, so keep them to work you can check."
+    },
+    "docs": {
+      "how": "Your files are turned into clean text, split into passages and indexed. Each question first searches that index, then a model writes an answer from the passages it was given and points back to them. Most of the quality comes from the search and the state of your files, not from the size of the model.",
+      "watch": "A citation can point to a real page that does not support the claim. Open the sources, test with questions you already know, and check who else can search the same collection."
+    },
+    "assistant": {
+      "how": "An agent runs a model in a loop: plan, use a tool, read the result, continue. Around it sits a harness of written rules, allowed tools, limits and checkpoints. You write the rules in plain language, and the agent does the steps and stops where you told it to.",
+      "watch": "Each extra permission is another way to be tricked or to make a mistake at speed. Begin with read-only access and copies of your files, and require approval to send, pay, publish or delete."
+    },
+    "place": {
+      "how": "Open map data gives streets, buildings and boundaries. Photos or video can be turned into 3D scenes by working out where the camera was in each shot. A web map or viewer shows the result, and a model can help people ask questions about it.",
+      "watch": "A place is full of people who did not agree to be recorded. Remove faces, number plates and the insides of homes, say who made the map and when, and ask residents what should not be on it."
+    },
+    "teach": {
+      "how": "A model plays a role in a lesson: a tutor that asks before it tells, a partner for practice, or a critic of a draft. Written instructions set how much help it gives, and the teacher decides what learners must do without it.",
+      "watch": "An easy answer can feel like learning. Compare what learners can do with the tool closed, check material for bias and mistakes, and follow the rules on learners' ages and data."
+    },
+    "trust": {
+      "how": "You write down what the system is for and what a good answer is, collect real and difficult examples, run them, and look at who the failures fall on. Then you look beyond accuracy: past incidents, who is accountable, what people are told, and how they can object.",
+      "watch": "A high benchmark score is not proof for your setting, and one AI judging another can share its blind spots. Keep some cases that a person scores by hand."
+    }
+  },
+  "labels": {
+    "openness": {
+      "open-source": "The code is public under a licence that lets people use, study, change and share it. Read the licence for its conditions.",
+      "open-weights": "You can download and run the model itself. Its training data and code may still be private, and its licence may limit some uses.",
+      "open-access": "Free to read. The code or data behind it may not be open.",
+      "closed": "You use it on the maker's terms and cannot fully inspect it. It can change or be withdrawn.",
+      "unknown": "Its source did not say how open it is. Find out before you depend on it."
+    },
+    "maturity": {
+      "research": "An idea with published evidence, not a finished product. Expect work to make it usable.",
+      "prototype": "It works for some people now, but it may break or change without much notice.",
+      "production": "People rely on it in real use. That says it is established, not that it suits your case.",
+      "unknown": "Its source did not say how finished it is. Look at recent updates and open problems."
+    },
+    "runsLocally": {
+      "yes": "It can run on hardware you control. Check its requirements against your machine.",
+      "partly": "Some of it runs with you and some depends on an outside service. Ask which data goes where.",
+      "no": "It runs on someone else's computers, so what you send leaves yours.",
+      "n/a": "This is something to read, learn from or take part in, not a program to run.",
+      "unknown": "Its source did not say where it runs. Ask before sending anything private."
+    }
+  }
+}

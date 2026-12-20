@@ -1,0 +1,180 @@
+{
+  "checked": "2026-12-18",
+  "title": "Open, local, free, paid: what you are really choosing",
+  "lead": "Four choices decide what your AI can do for you, what it costs, who sees your work and how much of it you control. Product pages blur them together. Here they are one at a time, in practical terms.",
+  "map": {
+    "title": "First, untangle two things",
+    "text": "The model is the part that thinks. The harness is the program around it that reads files, runs commands and checks results. People say “local AI” for both, but they are separate choices. A harness on your computer usually still sends its thinking to a model in the cloud.",
+    "head": ["", "Cloud model", "Local model"],
+    "rows": [
+      ["Chat window", "The usual chatbot website or app. Easiest to start, and strong at answering.", "A private chat on your own machine. Works offline once the model is downloaded."],
+      ["Local harness", "AI that works inside your real project. Usually the most capable way to build today. What it reads goes to the model’s provider.", "The same hands with a smaller brain. The model’s work stays on your machine, but expect to check more and correct more."]
+    ]
+  },
+  "parts": [
+    {
+      "id": "open",
+      "icon": "open",
+      "nav": "Open source or open weights",
+      "title": "Open source and open weights are not the same thing",
+      "short": "Open weights means you can download the finished model. Open source means you are also given what you need to study how it was made, change it, and build something like it.",
+      "text": [
+        "A model is a very large file of learned numbers called weights. Think of a restaurant. A closed model is a dish you can only eat at their table. Open weights is the finished dish to take home: you can reheat it, season it and serve it. Open source is the dish, the recipe, the kitchen method and a full account of the ingredients.",
+        "The Open Source Initiative, which looks after the definition of open source, asks for three things from an open-source AI: the weights, the complete code used to train and run it, and enough detail about the training data for a skilled person to build a substantially equivalent system. Many models described as “open source” give you only the first."
+      ],
+      "table": {
+        "head": ["What you get", "Closed", "Open weights", "Open source"],
+        "rows": [
+          ["Use it through a service", "+Yes", "+Usually", "+Usually"],
+          ["Download and keep it", "-No", "+Yes", "+Yes"],
+          ["Adapt it to your work", "~Only what the provider offers", "+Yes, within the licence", "+Yes, for any purpose"],
+          ["See how it was trained", "-No", "~Often a summary at most", "+Yes, the code"],
+          ["Know what it learned from", "-Rarely", "~Often not", "+Yes, in detail"],
+          ["Can it be taken away?", "-Yes, the provider can change or retire it", "+Not the copy you have", "+Not the copy you have"]
+        ]
+      },
+      "count": true,
+      "points": [
+        ["Why it matters to you", "Open weights gives you independence: your copy keeps working if a company changes its price, its rules or its mind. Open source adds inspection: someone can check what went in, and look for causes when the model is biased or wrong."],
+        ["Read the licence, not the label", "Apache 2.0 and MIT are well-known licences that allow commercial use. Others carry the maker’s own conditions, such as limits on company size or type of use. A permissive licence settles what you may do with the weights. It tells you nothing about what the model learned from."],
+        ["The program is a separate question", "An app can be open source while the model inside it is closed, and the reverse. Ask about each one."]
+      ],
+      "ask": "I am considering this AI model: [name]. Find its official licence and model card. Tell me in plain English: can I download the weights, may I use it commercially, what conditions apply, is the training code public, and what is disclosed about the training data? Give the source for each answer and say clearly what you could not confirm.",
+      "items": ["apertus-swiss-ai", "qwen3-6-27b", "mistral-large-4", "gemma-3-270m"],
+      "sources": [["The Open Source AI Definition 1.0, Open Source Initiative", "https://opensource.org/ai/open-source-ai-definition"]]
+    },
+    {
+      "id": "local",
+      "icon": "laptop",
+      "nav": "Local or cloud model",
+      "title": "Running an open model yourself, or using one in the cloud",
+      "short": "Local gives you privacy, control and no bill per use, limited by your computer. Cloud gives you the most capable models on any device, on someone else’s terms.",
+      "text": [
+        "Running locally means a program on your computer loads the model into memory and does all the work there. Using a cloud model means your words, and any files you attach, travel to a company’s data centre, where a much larger model can answer.",
+        "Size is the real difference. The largest models need specialised machines far beyond a home computer. Yours can run smaller ones, usually compressed. Compressing shrinks the file by storing each number less precisely, and costs some quality."
+      ],
+      "table": {
+        "head": ["What matters", "Open model on your computer", "Cloud model"],
+        "rows": [
+          ["Ability", "~Good at everyday writing, summaries, sorting and simpler code. Weaker on long work with many steps.", "+The strongest available, especially for hard reasoning and large projects."],
+          ["Privacy", "+Your words stay on your machine, if the app is local too and web features are off.", "~They go to the provider. Its terms and your settings decide what happens next."],
+          ["Cost", "~No fee per use. You pay for the computer and the electricity.", "~Free with limits, a subscription, or a charge for each use."],
+          ["Speed", "~Depends on your graphics chip and memory. Can be slow.", "+Usually fast, but can slow down or pause at busy times."],
+          ["Internet", "+Not needed after the download.", "-Always needed."],
+          ["Change", "+Stays the same until you change it.", "~Improves without effort from you, and can change or retire without your say."],
+          ["Upkeep", "~You install, update and choose models.", "+Someone else does it."]
+        ]
+      },
+      "points": [
+        ["How big is the gap?", "Epoch AI, a research group, found in May 2026 that the best open-weight models trailed the best closed ones by about four months on average. Those top open models are usually too large for a home computer. For models that fit on one top gaming graphics card, its August 2025 estimate was 6 to 12 months, and it warned that the gap in real use may be somewhat longer."],
+        ["Will it fit your computer?", "A useful estimate: at common 4-bit compression, a model needs about half a gigabyte of memory for every billion parameters, plus room to work. So an 8-billion model needs roughly 4 to 6 GB, and a 27-billion model about 14 GB before working room. For a comfortable speed it should fit in your graphics memory, or in shared memory on machines built that way."],
+        ["There is a middle option", "Companies also host open models in the cloud. You get a bigger open model without buying hardware, and you can move to another host. The privacy of a local model does not come with it."],
+        ["A note on “base model”", "People often say “base model” for the big cloud model behind an app. Strictly, a base model is the raw version, before it is taught to follow instructions. If you download one by mistake, it may continue your text instead of answering you. Look for “instruct” or “chat” in the name or description."]
+      ],
+      "ask": "Check this computer’s processor, memory, graphics chip and free disk space, without changing anything. Then suggest three open models that would run well on it for [my task]. For each, give the download size, expected speed, licence and what it will be noticeably worse at than a leading cloud model.",
+      "items": ["llmfit", "llama-cpp-v1", "qwen3-6-27b", "gemma-3-270m"],
+      "sources": [
+        ["Open models lag closed models by 4 months, Epoch AI, May 2026", "https://epoch.ai/data-insights/open-closed-eci-gap"],
+        ["Frontier AI performance on consumer hardware, Epoch AI, August 2025", "https://epoch.ai/data-insights/consumer-gpu-model-gap"]
+      ]
+    },
+    {
+      "id": "free",
+      "icon": "cost",
+      "nav": "Free or paid",
+      "title": "What you give up with free AI, and what paying really buys",
+      "short": "Free cloud AI is good enough to learn with and for everyday questions. Paying buys stronger models, longer work and better tools. It does not buy truth, and on a personal plan it may not buy privacy.",
+      "text": [
+        "Running AI costs money every time it answers, so free cloud plans are rationed. You may get a smaller or faster model, less thinking time, tighter limits on files and tools, and no access to the features that do long work. The answer can look just as confident either way, which is why the difference is easy to miss.",
+        "You notice it least on short, common tasks: rewrite this, explain that, plan a meal. You notice it most on work with many steps, long documents, large projects or subtle errors. There, a weaker model is more likely to lose the thread, forget an earlier rule or say it is finished when it is not."
+      ],
+      "table": {
+        "head": ["What changes", "Free cloud plan", "Paid plan"],
+        "rows": [
+          ["Model", "~Often a lighter one, or a short allowance of a better one", "+Stronger models, and a choice of them"],
+          ["How long you can work", "-You can be stopped partway through", "~Much more room, still with limits"],
+          ["Long or complex work", "-More slips and lost details", "+Usually steadier, but still needs checking"],
+          ["Building tools", "~Often missing or limited", "+Often includes agents that work on real projects"],
+          ["Being right", "-Can be confidently wrong", "-Can still be confidently wrong"],
+          ["Training on your chats", "~Often allowed unless you switch it off", "~Often the same on personal plans. Business plans usually differ."]
+        ]
+      },
+      "points": [
+        ["Two real examples", "Claude’s free plan includes its Sonnet and Haiku models but not Opus, and does not include Claude Code, its tool for building. ChatGPT’s free plan allows unlimited everyday text messages, subject to safeguards against abuse, with separate limits on files, data analysis and images, and it may show ads in some countries. Plans change often, so check the links below before you pay."],
+        ["Check the privacy switch", "OpenAI says it may use content from Free, Plus and Pro accounts to train its models unless you opt out. Claude’s personal plans, free and paid, also have a training setting you control. Find that setting on your first day, whatever you pay."],
+        ["The other kind of free", "An open model on your own computer has no message limit and no subscription. Its ceiling is your hardware. For private, repeated or simple work it can be a better deal than either plan."],
+        ["When paying is worth it", "Pay when the limits or the mistakes cost you more than the plan does. Try one real task on the free plan, then the same task on one month of a paid one. Compare the corrections you had to make, not how polished each answer sounded."]
+      ],
+      "ask": "I use AI for these tasks: [list them]. For each one, tell me whether a free cloud plan, a paid plan or an open model on my own computer is enough, and why. Check current plan pages rather than relying on memory, give me the links and dates, and tell me where you are unsure.",
+      "items": [],
+      "sources": [
+        ["Claude plans and pricing", "https://claude.com/pricing"],
+        ["ChatGPT free tier FAQ, OpenAI", "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"],
+        ["How your data is used to improve models, OpenAI", "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"],
+        ["Is my data used for training? Anthropic", "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"]
+      ]
+    },
+    {
+      "id": "harness",
+      "icon": "agents",
+      "nav": "Local harness or chatbot",
+      "title": "Why real projects go better with a local harness than a chatbot",
+      "short": "A chatbot can tell you how to build something, and can build small things in a borrowed room. A local harness works in your actual workshop: your files, your tools, your accounts, with the real errors in front of it.",
+      "text": [
+        "A terminal is the text window where a computer takes direct commands. Most software development tools can be driven from it. A local harness gives the AI that window, so it can do what a developer does: open the project, change it, run it, read the error, fix it and try again. You do not have to type the commands, but you do decide which ones may run.",
+        "A chatbot that can run code does it on a small temporary computer in the cloud, often called a sandbox or virtual machine. That is useful, and safer for your own files, when you want a chart, a spreadsheet or a small demo. But it normally knows only what you upload or connect, reaches only the parts of the internet it is allowed to, and is not signed in to the tools on your computer. So you become the messenger, carrying files and error messages back and forth."
+      ],
+      "table": {
+        "head": ["What the AI can do", "Chatbot with a sandbox", "Harness on your computer"],
+        "rows": [
+          ["See your project", "~Only the files you upload or connect", "+The whole folder, as it is now"],
+          ["Run the real thing", "~A copy, in a different environment", "+Your project, on your machine"],
+          ["See what went wrong", "~Errors in its own copy. For yours, what you paste in.", "+The actual error, straight away"],
+          ["Use software tools", "~What is preinstalled or allowed", "+What you have installed, and it can install more"],
+          ["Save versions with Git", "~Not in your own project, unless connected", "+Yes, so changes can be undone"],
+          ["Work with GitHub and Cloudflare", "~Through connectors, where offered", "+Directly, through your own sign-in"],
+          ["Keep going tomorrow", "~The workspace may be cleared", "+Files, history and written rules stay put"]
+        ]
+      },
+      "routes": {
+        "title": "The same job, two ways: publish a small website",
+        "a": ["With a chatbot", ["It writes the code in the chat.", "You create the files and paste it in.", "Something breaks. You copy the error back.", "It guesses, because it cannot see your setup.", "You work through GitHub and Cloudflare from its instructions."]],
+        "b": ["With a local harness", ["It creates the files in your project folder.", "It runs the site and checks the result.", "Something breaks. It reads the error and works on a fix.", "It saves each working version with Git.", "It asks you before it publishes, then checks the live page."]]
+      },
+      "points": [
+        ["The tools, in one line each", "Git keeps the saved versions of your project on your computer. GitHub stores that history online and lets others work on it. Cloudflare can put the finished site or app on the internet. Each can be run by command, which is why a harness can use them."],
+        ["When a chatbot is the better choice", "Use it to think, learn, compare, draft, or make something small and separate. Use it too when you cannot install software, or when you do not want AI near your files."],
+        ["The option in between", "Cloud coding agents copy your project, often from GitHub, into a virtual machine, work there and send changes back. They can do far more than a simple chat sandbox and keep going with your laptop closed. They still lack the programs, files and sign-ins that exist only on your computer."]
+      ],
+      "care": {
+        "title": "The same reach is the risk",
+        "text": "An AI that can use your terminal may also be able to delete files, read passwords stored on your computer, publish something unfinished or run up a bill. It can be misled by instructions hidden in a web page or file, which is called prompt injection. The power is worth having if you set the limits first.",
+        "steps": [
+          ["Give it one folder", "Start it inside the project, not in your whole user folder. Keep private files elsewhere."],
+          ["Save before you start", "Ask for a Git save point before each change, and keep a separate backup of anything you cannot lose."],
+          ["Keep approvals on", "Make it ask before it deletes, installs, publishes, pays or sends."],
+          ["Ask what a command does", "If you do not understand a request, have it explained in plain English before you say yes."],
+          ["Protect your keys", "Never paste passwords into a chat. Sign in through each tool’s own page, with the least access that works."],
+          ["Check the result yourself", "Open the live page. Try to break it. “Done” is a claim until you have seen it."]
+        ]
+      },
+      "ask": "I want to set up a local AI harness on this computer and I am new to it. Explain each step before you do it. Work only inside one new project folder, check that Git is installed, make a first save point, and write a short rules file that says: ask me before deleting, installing, publishing, spending or using any account. Then show me how to undo a change.",
+      "items": ["goose-agent", "learn-harness-engineering-walkinglabs", "harness-engineering-paper"],
+      "sources": [
+        ["Security, Claude Code documentation", "https://code.claude.com/docs/en/security"],
+        ["Coding in the cloud, Claude Code documentation", "https://code.claude.com/docs/en/claude-code-on-the-web"],
+        ["What a chat sandbox can reach, Claude Help Center", "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"]
+      ]
+    }
+  ],
+  "path": {
+    "title": "So where should you start?",
+    "text": "This is a judgment, not a rule, and you can mix them.",
+    "rows": [
+      ["learn", "Learning, questions, short writing", "A free cloud chatbot. Check its training setting first."],
+      ["closed", "Private documents or no internet", "An open model in a local app, with web features off."],
+      ["build", "Building something real", "A local harness with a strong cloud model, approvals on and one project folder."],
+      ["judgment", "Building with confidential material", "A local harness with a local model. Expect slower work and check it more closely."]
+    ]
+  }
+}

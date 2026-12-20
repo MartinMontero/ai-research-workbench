@@ -1,0 +1,13 @@
+{
+  // Static site only: Cloudflare serves the files in ./public. No Worker script, no bindings, nothing billed.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ai-research-workbench",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "routes": [ { "pattern": "fire.wecanjustbuildthings.dev", "custom_domain": true } ],
+  "workers_dev": true,
+  "preview_urls": false
+}
