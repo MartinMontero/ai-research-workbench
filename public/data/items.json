@@ -46654,7 +46654,8 @@
     "self-hosted",
     "governance",
     "security",
-    "coding-agents"
+    "coding-agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -47079,7 +47080,8 @@
    "tags": [
     "agents",
     "self-hosted",
-    "llm"
+    "llm",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -47729,11 +47731,12 @@
    "tags": [
     "evaluation",
     "decision-making",
-    "benchmark"
+    "benchmark",
+    "paid-features"
    ],
    "openness": "open-access",
    "license": "unknown",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "n/a",
    "check": {
@@ -47845,7 +47848,8 @@
    "tags": [
     "llm",
     "education",
-    "reasoning"
+    "reasoning",
+    "paid-features"
    ],
    "openness": "open-access",
    "license": "unknown",
@@ -48062,7 +48066,8 @@
    "tags": [
     "education",
     "decision-making",
-    "llm"
+    "llm",
+    "paid-features"
    ],
    "openness": "open-access",
    "license": "unknown",
@@ -48101,7 +48106,8 @@
    "tags": [
     "security",
     "agent-harness",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-access",
    "license": "unknown",
@@ -48387,7 +48393,8 @@
    "tags": [
     "voice",
     "on-device",
-    "robotics"
+    "robotics",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -48502,7 +48509,8 @@
    ],
    "tags": [
     "voice",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "unknown",
@@ -49550,7 +49558,8 @@
    "layers": [],
    "tags": [
     "security",
-    "developer-tools"
+    "developer-tools",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "AGPL-3.0",
@@ -49792,7 +49801,8 @@
    "tags": [
     "coding-agents",
     "evaluation",
-    "developer-tools"
+    "developer-tools",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -50010,7 +50020,8 @@
    "tags": [
     "agents",
     "self-hosted",
-    "knowledge-graphs"
+    "knowledge-graphs",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -50871,7 +50882,8 @@
    ],
    "tags": [
     "security",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -50977,7 +50989,8 @@
    ],
    "tags": [
     "coding-agents",
-    "mcp"
+    "mcp",
+    "paid"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -51217,7 +51230,8 @@
    ],
    "tags": [
     "coding-agents",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -51283,7 +51297,8 @@
    ],
    "tags": [
     "coding-agents",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -51388,7 +51403,8 @@
    ],
    "tags": [
     "coding-agents",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -51494,7 +51510,8 @@
    "layers": [],
    "tags": [
     "agents",
-    "agent-harness"
+    "agent-harness",
+    "paid"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -51596,7 +51613,8 @@
    ],
    "tags": [
     "coding-agents",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -51863,7 +51881,8 @@
    ],
    "tags": [
     "agents",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -51961,7 +51980,8 @@
    "layers": [],
    "tags": [
     "agents",
-    "developer-tools"
+    "developer-tools",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -52164,7 +52184,8 @@
    ],
    "tags": [
     "agents",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Elastic License 2.0 (per post)",
@@ -52398,7 +52419,8 @@
    ],
    "tags": [
     "self-hosted",
-    "knowledge-graphs"
+    "knowledge-graphs",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -52470,7 +52492,8 @@
    "tags": [
     "knowledge-graphs",
     "local-inference",
-    "data-governance"
+    "data-governance",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -53310,7 +53333,8 @@
     "agents",
     "local-inference",
     "open-weights",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "closed",
    "license": null,
@@ -53425,7 +53449,8 @@
    "tags": [
     "open-weights",
     "video",
-    "local-inference"
+    "local-inference",
+    "paid-features"
    ],
    "openness": "open-weights",
    "license": "LTX-2.x Community License (code Apache-2.0)",
@@ -53640,7 +53665,8 @@
    "tags": [
     "video",
     "coding-agents",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-access",
    "license": null,
@@ -54666,7 +54692,8 @@
    "tags": [
     "agent-skills",
     "agents",
-    "developer-tools"
+    "developer-tools",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -54943,7 +54970,8 @@
    "tags": [
     "coding-agents",
     "developer-tools",
-    "agent-harness"
+    "agent-harness",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0 and BUSL-1.1",
@@ -55285,11 +55313,12 @@
    "tags": [
     "coding-agents",
     "agent-harness",
-    "privacy"
+    "privacy",
+    "paid-features"
    ],
    "openness": "closed",
    "license": "Elastic License 2.0 (source-available)",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "yes",
    "check": {
@@ -55319,7 +55348,8 @@
    "tags": [
     "agents",
     "small-model",
-    "developer-tools"
+    "developer-tools",
+    "paid"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -55562,7 +55592,8 @@
    "tags": [
     "small-model",
     "developer-tools",
-    "agents"
+    "agents",
+    "paid"
    ],
    "openness": "open-source",
    "license": "PostgreSQL License",
@@ -55666,7 +55697,8 @@
    "tags": [
     "knowledge-graphs",
     "self-hosted",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "SSPLv1 or AGPLv3",
@@ -55978,7 +56010,8 @@
    "tags": [
     "coding-agents",
     "small-model",
-    "developer-tools"
+    "developer-tools",
+    "paid"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -56118,7 +56151,8 @@
    "tags": [
     "coding-agents",
     "governance",
-    "small-model"
+    "small-model",
+    "paid"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -56220,7 +56254,8 @@
    "tags": [
     "agents",
     "developer-tools",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -56367,7 +56402,8 @@
    "tags": [
     "agents",
     "benchmark",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -56435,11 +56471,12 @@
    "tags": [
     "rag",
     "local-inference",
-    "privacy"
+    "privacy",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "yes",
    "check": {
@@ -56946,7 +56983,8 @@
    ],
    "tags": [
     "agents",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -57048,7 +57086,8 @@
    "tags": [
     "agents",
     "governance",
-    "mcp"
+    "mcp",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -57337,7 +57376,8 @@
    "tags": [
     "agent-harness",
     "self-hosted",
-    "security"
+    "security",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -60073,11 +60113,12 @@
    "tags": [
     "developer-tools",
     "local-inference",
-    "llm"
+    "llm",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "partly",
    "check": {
@@ -60830,7 +60871,8 @@
    "tags": [
     "mcp",
     "self-hosted",
-    "agents"
+    "agents",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "GPL-3.0",
@@ -62473,11 +62515,12 @@
    "tags": [
     "coding-agents",
     "education",
-    "developer-tools"
+    "developer-tools",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "partly",
    "check": {
@@ -62678,11 +62721,12 @@
    "tags": [
     "coding-agents",
     "self-hosted",
-    "agent-harness"
+    "agent-harness",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
-   "cost": "free",
+   "cost": "freemium",
    "maturity": "production",
    "runsLocally": "yes",
    "check": {
@@ -63086,7 +63130,8 @@
    "tags": [
     "agents",
     "mcp",
-    "self-hosted"
+    "self-hosted",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "MIT",
@@ -63289,7 +63334,8 @@
    "tags": [
     "security",
     "coding-agents",
-    "agent-skills"
+    "agent-skills",
+    "paid-features"
    ],
    "openness": "open-source",
    "license": "Apache-2.0",
@@ -63540,6 +63586,669 @@
    "giftWhy": "Shows how to keep a human accountable for every action an agent takes downstream.",
    "foundVia": "https://www.linkedin.com/in/alindnbrg/",
    "savedIndex": 11564
+  },
+  {
+   "id": "coreweave-arena",
+   "title": "CoreWeave ARENA",
+   "kind": "tool",
+   "url": "https://coreweave.com/archive26/coreweave-arena",
+   "links": [
+    {
+     "label": "Announcement (Feb 2026)",
+     "url": "https://coreweave.com/news/introducing-coreweave-arena-new-lab-for-ai-production-readiness"
+    },
+    {
+     "label": "Program brief",
+     "url": "https://www.coreweave.com/resources/solution-briefs/prove-your-workload-in-coreweave-arena"
+    }
+   ],
+   "org": "CoreWeave",
+   "year": 2026,
+   "summary": "A test lab where a team runs its own AI workload on CoreWeave's production-scale hardware for a set period, to measure speed and cost before committing to launch. Entry is by application, and a CoreWeave expert helps set the success measures.",
+   "layer": "evaluation",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "evaluation",
+    "benchmark",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the ARENA page and announcement: by application only, and its FAQ says it is free for qualified teams, with 14 days of evaluation, extra inference credits and a path to a 90-day paid-platform trial; the infrastructure it leads to is paid. Matthew Berman's post about it (about Nov 2026) was sponsored by CoreWeave."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets a team measure real load and cost on production hardware before it commits money to a launch.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11565
+  },
+  {
+   "id": "mint-security-platform",
+   "title": "Mint Security Platform",
+   "kind": "tool",
+   "url": "https://www.mint.security/",
+   "links": [
+    {
+     "label": "About",
+     "url": "https://www.mint.security/about"
+    },
+    {
+     "label": "AWS Marketplace listing",
+     "url": "https://aws.amazon.com/marketplace/pp/prodview-3yqxg7ykdg3mm"
+    },
+    {
+     "label": "SecurityWeek launch coverage",
+     "url": "https://securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding"
+    }
+   ],
+   "org": "Mint Security",
+   "year": 2026,
+   "summary": "A company-wide control panel for AI agents: it lists every agent, tool connection (MCP server) and skill in use, shows what each can reach, watches what they do, and blocks risky actions such as destructive commands or leaks of sensitive data. Named coverage includes Claude Code, Cowork, Copilot and in-house agents.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "security",
+    "agents",
+    "mcp",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the product site and AWS Marketplace listing: no free tier, demo on request; the Marketplace price is $100,000 for a 12-month contract with no refunds. Launched from stealth Dec 2, 2026 with $35M. Matthew Berman's post (early Dec 2026) says he is a small investor in Mint; it was not marked sponsored."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives an organization one place to see and limit what its AI agents can touch and do.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11566
+  },
+  {
+   "id": "kozyrkov-decision-making-with-chatgpt",
+   "title": "Decision-Making with ChatGPT",
+   "kind": "guide",
+   "url": "https://maven.com/cassie-kozyrkov/decisiongpt",
+   "links": [
+    {
+     "label": "Her free 30-minute Maven lesson, Decision Making in the Age of AI (2024)",
+     "url": "https://maven.com/p/42036a"
+    }
+   ],
+   "org": "Cassie Kozyrkov",
+   "year": 2026,
+   "summary": "An on-demand course of five modules and more than 30 short videos, plus a two-hour live question session, on applying decision-making principles to real choices while using a chatbot as a thinking partner rather than handing it the judgment. It also covers spotting cognitive biases and keeping reusable prompts and decision notes.",
+   "layer": "interface",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "decision-making",
+    "education",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Maven course page: $795 USD, self-paced with instant access, no free lesson linked from this page. Cassie Kozyrkov made it and promoted it in her posts (about June 2026). The course is about using ChatGPT, not a tool that needs it."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches people to use a chatbot to test their thinking while keeping the decision their own.",
+   "foundVia": "https://www.linkedin.com/in/kozyrkov/",
+   "savedIndex": 11567
+  },
+  {
+   "id": "masterclass-data-driven-decision-making-age-of-ai",
+   "title": "Data-Driven Decision-Making in the Age of AI (MasterClass certificate)",
+   "kind": "guide",
+   "url": "https://www.masterclass.com/certificates/data-driven-decision-making-in-the-age-of-ai",
+   "links": [],
+   "org": "MasterClass; Cassie Kozyrkov (per her posts)",
+   "year": 2026,
+   "summary": "A self-paced certificate course of 15 to 20 hours on using AI as a partner in decisions: testing your reasoning, finding blind spots and deciding with more care. It ends with a real-world project and a certificate.",
+   "layer": "interface",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "decision-making",
+    "education",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "unverified",
+    "date": "2026-12-22",
+    "note": "Read the MasterClass page: $150 for the single course (listed at $300) or $400 a year for the all-access pass (listed at $800) under a holiday 50%-off offer. The page does not name instructors; Cassie Kozyrkov's posts (late Nov and early Dec 2026) say it is her course, joined by DJ Patil, so that link rests on her posts."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Builds the habit of checking AI-assisted decisions before acting on them.",
+   "foundVia": "https://www.linkedin.com/in/kozyrkov/",
+   "savedIndex": 11568
+  },
+  {
+   "id": "kozyrkov-decision-intelligence-newsletter",
+   "title": "Decision Intelligence (newsletter)",
+   "kind": "guide",
+   "url": "https://decision.substack.com/",
+   "links": [
+    {
+     "label": "About",
+     "url": "https://decision.substack.com/about"
+    },
+    {
+     "label": "Archive",
+     "url": "https://decision.substack.com/archive"
+    }
+   ],
+   "org": "Cassie Kozyrkov",
+   "year": 2026,
+   "summary": "Cassie Kozyrkov's newsletter on decision intelligence, which joins data science, behavioural science and management to make better choices, including how to lead AI projects responsibly and set goals, measures and safety nets for automation. Recent issues look at AI layoff claims and at how often companies budget for AI risk.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "decision-making",
+    "governance",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the about and archive pages: free and paid subscriptions exist and some posts and comment threads are for paid subscribers, but no price is shown. Archive shows issues dated Jun 3, Jun 17, Jun 30, Aug 1 and Sep 1, 2026. She points to it in her monthly headline-roundup posts (about Sep 2026)."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives regular, plain-spoken checks on AI claims from a decision scientist's point of view.",
+   "foundVia": "https://www.linkedin.com/in/kozyrkov/",
+   "savedIndex": 11569
+  },
+  {
+   "id": "luiza-ai-governance-leadership-program",
+   "title": "AI Governance Leadership Program (with AI Governance Workshops)",
+   "kind": "guide",
+   "url": "https://academy.aitechprivacy.com/training",
+   "links": [
+    {
+     "label": "AI Governance Workshops (for paid newsletter subscribers)",
+     "url": "https://www.luizasnewsletter.com/p/ai-ethics-workshop"
+    }
+   ],
+   "org": "Luiza Jarovsky",
+   "year": 2026,
+   "summary": "A six-week live training of twelve two-hour sessions on AI risks, US, EU and Chinese AI policy, the EU AI Act, privacy, risk classification, transparency, copyright, liability and enforcement, with optional case studies and a certificate. It includes a three-month newsletter subscription that opens her fortnightly 90-minute live governance workshops.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "governance",
+    "ai-act",
+    "policy",
+    "education",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the program page: $1,180 per person including VAT, $36,000 for a private corporate group of up to 40; cohort 34 runs Feb 18 to Mar 30 and cohort 35 Apr 26 to Jun 7, capped at 35. The workshops are otherwise open only to paid newsletter subscribers; treated as one offer. Luiza Jarovsky runs both and promotes them in her posts and newsletter."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Gives governance professionals structured, live practice in AI law and risk work.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11570
+  },
+  {
+   "id": "luiza-ai-governance-also-engineering-problem",
+   "title": "AI Governance Is (Also) an Engineering Problem",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/ai-governance-is-also-an-engineering-problem",
+   "links": [],
+   "org": "Luiza Jarovsky; Maryna Didkovska (EPAM)",
+   "year": 2026,
+   "summary": "A recorded conversation with EPAM's head of AI governance and quality engineering on turning governance policy into working engineering: outside guardrails, monitoring aimed at risk, routes for escalating to a person, testing, and the limits of using one model to judge another. She argues that in-house benchmarks and human subject experts are essential.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "governance",
+    "evaluation",
+    "agents",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of the Nov 24, 2026 post: introduction and timestamped topics are free; her takeaways are for paid subscribers (price not shown). Summary drawn from the free part only. Luiza Jarovsky posted about it in early Dec 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows how governance becomes checks built into the system, not only a written policy.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11571
+  },
+  {
+   "id": "luiza-how-to-draft-ai-policy-late-2026",
+   "title": "How to Draft an AI Policy in Late 2026",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/how-to-draft-an-ai-policy-in-late",
+   "links": [],
+   "org": "Luiza Jarovsky",
+   "year": 2026,
+   "summary": "A ten-part guide arguing that a company AI policy must now go beyond an acceptable-use note to set its approach to adoption, a system of risk tiers and controls, and defences against new security threats, kept current by legal, technical and operations staff together. The free part covers the regulatory timeline and building an owned, regularly reviewed inventory of every place AI is used.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy",
+    "ai-act",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of edition 326 (Sep 24, 2026): sections 1 and 2 and part of 3 are free; the four-tier framework and the sections on oversight, incidents, logging, agents and training are for paid subscribers (price not shown). Summary drawn from the free part only. She shared it in her posts (about Oct 2026)."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Gives a working outline for writing an AI policy that a company can keep up to date.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11572
+  },
+  {
+   "id": "luiza-future-of-human-oversight",
+   "title": "The Future of Human Oversight",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/the-future-of-human-oversight",
+   "links": [],
+   "org": "Luiza Jarovsky",
+   "year": 2026,
+   "summary": "An essay arguing that as agents run at speeds and volumes no person can follow, oversight that truly prevents harm may become an illusion, and that the pressure for productivity pushes firms toward weaker checks. It ends with three questions for organizations: is meaningful oversight still realistic, how to balance agent freedom with control, and how to tell if oversight works.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "governance",
+    "agents",
+    "ethics",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of edition 344 (Nov 13, 2026); the rest is for paid subscribers (price not shown). Summary drawn from the free part only. She posted the argument in Nov 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Makes leaders ask whether their human checks on agents would actually stop harm.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11573
+  },
+  {
+   "id": "luiza-democratizing-ai-governance",
+   "title": "Democratizing AI Governance",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/democratizing-ai-governance",
+   "links": [],
+   "org": "Luiza Jarovsky; Ratul Ahmed (Commerzbank)",
+   "year": 2026,
+   "summary": "A 47-minute recorded conversation with a Commerzbank managing director on running AI governance in a bank of more than 40,000 staff: treating adoption and governance gaps as one problem, reworking the bank's three lines of defence, building AI literacy through staged access, sorting oversight by risk level, and minimum safeguards for customer-facing AI.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of the Dec 13, 2026 post: introduction and topic list are free; her takeaways are for paid subscribers (price not shown). Summary drawn from the free part only. She posted about it in mid-Dec 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows how a large regulated firm spreads AI governance work across its staff.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11574
+  },
+  {
+   "id": "luiza-ai-governance-by-design",
+   "title": "AI Governance by Design",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/ai-governance-by-design",
+   "links": [],
+   "org": "Luiza Jarovsky; Matt Swafford (Lenovo)",
+   "year": 2026,
+   "summary": "A recorded conversation with Lenovo's legal director of AI on why checklist compliance fails with agents and why governance should run through the whole life of a product. Topics include a responsible-AI committee, human oversight, one governance baseline across countries, shared duties along the supply chain, the link to cybersecurity, and first steps for small firms.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "agents",
+    "policy",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of the Dec 3, 2026 post: introduction and topics are free; her takeaways are for paid subscribers (price not shown). Summary drawn from the free part only. She posted about it in Dec 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows governance built into product work from the start instead of checked at the end.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11575
+  },
+  {
+   "id": "luiza-deep-dive-ai-cyber-resilience",
+   "title": "Deep Dive: Build AI Cyber Resilience or Perish",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/deep-dive-build-ai-cyber-resilience",
+   "links": [
+    {
+     "label": "UK NCSC assessment it cites (already in the library)",
+     "url": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027"
+    }
+   ],
+   "org": "Luiza Jarovsky; Ariel Jarovsky",
+   "year": 2026,
+   "summary": "A guide arguing that AI makes attacks cheaper, faster and larger, so buying a security product or adding a line to a policy is not enough. It proposes one joint plan between security and AI governance teams covering threat intelligence, prevention, detection, incident response, continuity, supplier risk, recovery and ongoing testing, and lists common AI-enabled attacks, including attacks on a firm's own agents.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "security",
+    "governance",
+    "paid-features"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the free part of the Nov 3, 2026 post; the step-by-step plan drafting is for paid subscribers (price not shown). Summary drawn from the free part only. Luiza Jarovsky posted about it in Nov 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps security and governance teams plan together for AI-powered attacks.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11576
+  },
+  {
+   "id": "mozilla-ai-octonous",
+   "title": "Octonous",
+   "kind": "tool",
+   "url": "https://octonous.com",
+   "links": [
+    {
+     "label": "Open beta post (May 2026)",
+     "url": "https://blog.mozilla.ai/octonous-open-beta-what-weve-learned-and-where-were-going/"
+    },
+    {
+     "label": "Using Octonous as an AI safety engineer",
+     "url": "https://blog.mozilla.ai/using-octonous-as-an-ai-safety-engineer/"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A hosted assistant from Mozilla.ai that carries out tasks described in plain language across connected work apps such as GitHub, Notion, Linear, Google Workspace and Salesforce, on demand or on a schedule. It asks for approval before any change and lets the person edit a write action first; users pick Anthropic, Gemini or OpenAI models or bring their own.",
+   "layer": "agents",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "agents",
+    "paid-features",
+    "developer-tools"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read Mozilla.ai's open beta post: open beta since May 2026, 1,000 credits on signup; plan prices and credit costs are not stated, and no open-source parts are mentioned. Several model providers, so the closed-provider rule (repos only) would not apply anyway. On the curator's list via Mark Surman (Mozilla); his harvested post text does not name it."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Automates multi-app chores while keeping a person's approval before anything changes.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11577
+  },
+  {
+   "id": "ai-snake-oil-book",
+   "title": "AI Snake Oil: What Artificial Intelligence Can Do, What It Can't, and How to Tell the Difference",
+   "kind": "guide",
+   "url": "https://press.princeton.edu/index%2Ephp/books/hardcover/9780691249131/ai-snake-oil",
+   "links": [
+    {
+     "label": "Authors' site",
+     "url": "https://aisnakeoil.com/archive"
+    },
+    {
+     "label": "Authors' current newsletter, AI as Normal Technology",
+     "url": "https://www.normaltech.ai/"
+    }
+   ],
+   "org": "Arvind Narayanan and Sayash Kapoor (Princeton University Press)",
+   "year": 2024,
+   "summary": "A book by two computer scientists that separates kinds of AI, such as predictive and generative, and shows where claims fail in education, medicine, hiring, banking, insurance and criminal justice. It argues AI cannot fix social media, is not an existential risk, and that big tech's control over AI is the larger worry.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ethics",
+    "evaluation",
+    "decision-making",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Princeton University Press page: hardcover, 360 pages, Sep 24, 2024, $24.95 USD / GBP 20, audio edition at the same price. The authors' newsletter can be read without subscribing; that it continues the AI Snake Oil newsletter under a new name is inferred. Mark Surman cited the book in a post in early Dec 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Teaches readers to tell which AI claims hold up and which are snake oil.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11578
+  },
+  {
+   "id": "stanford-ethics-technology-public-policy-practitioners",
+   "title": "Ethics, Technology, and Public Policy for Practitioners",
+   "kind": "guide",
+   "url": "https://ethicsinsociety.stanford.edu/tech-ethics/career-pathways-professional-development/ethics-technology-and-public-policy-for-practitioners",
+   "links": [],
+   "org": "Stanford McCoy Family Center for Ethics in Society (via Stanford Online)",
+   "year": 2026,
+   "summary": "A seven-week live course for working professionals on how technology, including generative AI, creates social problems such as surveillance, online abuse, misinformation and inequality, and what power practitioners have to steer it. Each two-hour Zoom session has lectures, guests and small-group discussion; a recorded-only version is also offered.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ethics",
+    "policy",
+    "education",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Stanford page: sliding-scale fee chosen at application, with discounts and need-based scholarships, no dollar figures shown; competitive entry; live completers get a non-credit record of completion. Fall 2026 ran Sep 23 to Nov 4; Spring 2027 dates not yet posted. Laura Morinigo posted that she completed it (Nov to Dec 2026)."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Helps builders weigh who bears the costs of what they ship.",
+   "foundVia": "https://www.linkedin.com/in/laurasmorinigo/",
+   "savedIndex": 11579
+  },
+  {
+   "id": "activeloopai-hivemind",
+   "title": "Hivemind",
+   "kind": "repo",
+   "url": "https://github.com/activeloopai/hivemind",
+   "links": [
+    {
+     "label": "Deeplake pricing (hosted service)",
+     "url": "https://www.deeplake.ai/pricing"
+    },
+    {
+     "label": "npm package",
+     "url": "https://www.npmjs.com/package/@deeplake/hivemind"
+    }
+   ],
+   "org": "Activeloop (Deeplake)",
+   "year": 2026,
+   "summary": "A shared memory for a team's coding agents (Claude Code, Codex, Cursor, pi and others): it records each session's prompts and tool calls, finds repeated patterns and turns them into reusable skill files that every teammate's agent can then use. The open code is the client; storage and search run on Activeloop's hosted Deeplake service, or in your own cloud bucket.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "coding-agents",
+    "agent-skills",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README (Apache-2.0, repo active to Dec 2026): Hivemind Cloud is the default, everyone in a workspace can read captured traces, and an optional local embedding model handles search. Deeplake pricing: Basic $0 with $15 credits and 150k traces, Team $99 per seat a month, Enterprise in your own VPC at custom price. André Lindenberg's post (June 2026) noted the open repo is mainly the client for this hosted service and asked for a local, reviewable, versioned backend."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets one agent's hard-won workflow become a skill the whole team's agents can reuse.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11580
+  },
+  {
+   "id": "blacksky-acorn",
+   "title": "Acorn",
+   "kind": "project",
+   "url": "https://atproto.com/off-protocol/blacksky-as-a-service-a-first-look-at-acorn",
+   "links": [],
+   "org": "Blacksky Algorithms",
+   "year": 2026,
+   "summary": "A managed service from Blacksky that lets community organizers run their own moderated space on the AT Protocol (the open network behind Bluesky) without running servers, with Blacksky's moderation, community feeds and member-facing branding. Not yet released when it was described in October 2026, and some features are paid.",
+   "layer": "applications",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "atproto",
+    "moderation",
+    "community-governance",
+    "paid-features",
+    "unreleased"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "no",
+   "check": {
+    "status": "unverified",
+    "date": "2026-12-22",
+    "note": "Reposted by Rudy Fraser (FediForum and Johanna B. demo posts), 2mo before 2026-12-22. I read the AT Protocol Off Protocol transcript: not yet released at that time, some features paid, open-source status not stated. Not AI itself; included for community moderation practice. AT Protocol, not Nostr. Added at the curator's request with its paid features labelled."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows community-run moderation as a service other groups can adopt.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11581
   }
  ]
 }

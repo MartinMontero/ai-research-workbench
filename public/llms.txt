@@ -1,12 +1,12 @@
 # Augmented Intelligence and Promethean Workbench
 
-> A library and workbench for people who direct AI as architects while AI does the work of the developer, including all the code. It holds a library of 1,837 AI papers, tools, models, datasets, guides and code repositories, each with a record of its source check, last run on 2026-12-18, 2026-12-20 and 2026-12-22.
+> A library and workbench for people who direct AI as architects while AI does the work of the developer, including all the code. It holds a library of 1,854 AI papers, tools, models, datasets, guides and code repositories, each with a record of its source check, last run on 2026-12-18, 2026-12-20 and 2026-12-22.
 
 The library is plain JSON. Each item carries a layer (where it sits in an AI system) and a gift (fire: capability, training: craft, judgment: the means to check it). Suggested pieces are starting points, not endorsements.
 
 ## Data
 
-- [Items](/data/items.json): all 1,837 items with summary, source link, openness, cost, maturity, licence and source-check note
+- [Items](/data/items.json): all 1,854 items with summary, source link, openness, cost, maturity, licence and source-check note
 - [Layers and insights](/data/meta.json): the eleven layers, how they connect, and sixteen insights with causes, leverage, risks and questions
 - [Guide](/data/guide.json): plain-language labels and six starting points for a build
 - [Depth](/data/depth.json): how each layer works, what a person decides there, what to ask an AI, why each link matters, and what to watch for in each kind of build

@@ -1,6 +1,6 @@
 # Augmented Intelligence and Promethean Workbench
 
-A library and workbench for people who build with AI by directing it. The person is the architect: they hold the purpose, the taste and the judgment. AI is the developer: it writes, runs, tests and explains the code. Behind it is a library of 1,837 AI papers, tools, models, datasets and guides, each with a record of its source check.
+A library and workbench for people who build with AI by directing it. The person is the architect: they hold the purpose, the taste and the judgment. AI is the developer: it writes, runs, tests and explains the code. Behind it is a library of 1,854 AI papers, tools, models, datasets and guides, each with a record of its source check.
 
 It is a static site: HTML, CSS and JavaScript plus five JSON data files. It makes no requests to any other server, needs no account or key, and fits Cloudflare Workers' free static-asset serving.
 
