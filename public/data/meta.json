@@ -449,7 +449,9 @@
         "metr-openai-hugging-face-incident-investigation",
         "forward-future-deploybot",
         "nazirlouis-ada-si",
-        "forward-future-software-to-silicon-agent-security"
+        "forward-future-software-to-silicon-agent-security",
+        "aws-context-ontology-accelerator",
+        "trustgraph-ai-trustgraph"
       ]
     },
     {
@@ -536,10 +538,63 @@
         "mila-iqia-agent-memory-system-card",
         "mozilla-ai-byota"
       ]
+    },
+    {
+      "title": "Agents need the meaning written down",
+      "gift": "training",
+      "loop": "reinforcing",
+      "what": "A large cluster of recent saves gives agents meaning that people have written down: semantic layers that define a business metric once, ontologies that say what each term means and which tables hold it, and knowledge graphs whose facts keep their source. Several check every new fact against its evidence or a reasoner, and save rules an agent proposes only as drafts for a person to publish.",
+      "why": "An agent that guesses what a churned customer is will guess differently each time it is asked. A definition written once can be checked, versioned and shared by every tool and agent, so each one written makes the next question cheaper to answer well.",
+      "leverage": "Definitions are knowledge of the domain, which the person directing the work holds. Writing down the twenty terms the work depends on, and who may change them, is valuable work that needs no code.",
+      "risk": "A graph an agent builds from its own reading can look authoritative while carrying invented links. Keep the source on every fact, and keep a person approving changes to shared definitions.",
+      "questions": [
+        "Which terms in your work would two people define differently?",
+        "Who approves a change to a shared definition, and where is the old one kept?"
+      ],
+      "items": [
+        "cube-js-cube",
+        "unitycatalog-unitycatalog",
+        "motleyai-slayer",
+        "neo4j-labs-neocarta",
+        "nvidia-auto-ontology-eval",
+        "symbolic-separation-knowledge-graph-agents",
+        "ontokg-eq-evidence-boundary-auditing",
+        "dongbumlee-ontosmith",
+        "growgraph-ontocast",
+        "thhanke-ontosphere",
+        "helixdb-helix-foundry",
+        "ralforion-orionbelt-ontology-builder",
+        "jaylzhou-nano-onto"
+      ]
+    },
+    {
+      "title": "Comprehension debt grows with every merge",
+      "gift": "judgment",
+      "loop": "reinforcing",
+      "what": "Agents now change code and systems faster than the people responsible for them can follow. Recent tools answer with maps drawn from the code itself, checks of what a change will reach before an agent edits, decision logs that record why each change was made and what it was expected to fix, and loops that start by only reporting.",
+      "why": "Each change nobody read makes the next one harder to judge, so understanding falls further behind as output grows. A rewrite can pass its own tests while most real requests behave differently, and nobody sees it until users arrive.",
+      "leverage": "Ask for the why as well as the what: a short record for each change, written before testing, that a person can read later. Keep verification a human job, and compare new behaviour with the old system's real answers.",
+      "risk": "Maps and logs written by the same agent can be wrong in the same way as its code. Check them against the system, and trust a map that admits what it cannot resolve over one that claims to cover everything.",
+      "questions": [
+        "Could someone on your team explain the last ten changes an agent made?",
+        "Where is the record of why each change was made?"
+      ],
+      "items": [
+        "deusdata-codebase-memory-mcp",
+        "redhat-et-ripwire",
+        "falkordb-auryn",
+        "axiomcodeai-axiomcodegraph",
+        "addyosmani-loop-engineering",
+        "cobusgreyling-loop-engineering",
+        "self-improvement-memory-crsi",
+        "semantica-agi-semantica",
+        "wlsdks-ontology-atlas",
+        "deeplethe-utopia"
+      ]
     }
   ],
   "checkedOn": "2026-12-22",
-  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of work by twelve builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky and Forward Future. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by twelve builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky and Forward Future. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
   "needs": [
     {
       "layer": "agents",
