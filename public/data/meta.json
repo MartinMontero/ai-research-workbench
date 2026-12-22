@@ -426,10 +426,120 @@
         "strata-nvidia",
         "nvidia-earth2studio"
       ]
+    },
+    {
+      "title": "Every step passes while the run oversteps",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "Several papers and builders in the collection describe the same failure: each action an agent takes can pass its own permission check while the run as a whole drifts into data or actions nobody approved. Rules written into a prompt turn out to be requests rather than controls, and people who receive confident AI advice become less willing to say they do not know.",
+      "why": "Checks are built step by step because that is easy to automate, while intent lives at the level of the whole task. Confidence also spreads from the tool to the person, so the human check weakens just when it is most needed.",
+      "leverage": "Put limits where the agent cannot reach them: permissions it does not have, logs it cannot edit, and a check of the whole run against the task it was given. Decide in advance which actions cannot be undone and who approves them.",
+      "risk": "Reviewing every step by hand is not realistic, so it quietly stops happening, and the appearance of oversight outlives the substance.",
+      "questions": [
+        "Which of your agent's limits live in a prompt, and which live in permissions it cannot change?",
+        "Which actions in your build cannot be undone, and who approves them?"
+      ],
+      "items": [
+        "authorization-drift-llm-agents",
+        "ai-agents-push-humans-out-of-the-loop",
+        "ai-advice-suppresses-i-dont-know",
+        "why-ais-might-obey-the-law",
+        "when-ai-checks-ai-saferai",
+        "sovereign-agents-cnas",
+        "metr-openai-hugging-face-incident-investigation",
+        "forward-future-deploybot",
+        "nazirlouis-ada-si",
+        "forward-future-software-to-silicon-agent-security"
+      ]
+    },
+    {
+      "title": "Design the check before the agent",
+      "gift": "training",
+      "loop": "reinforcing",
+      "what": "Builders keep arriving at the same order of work: first write down what done means as a test that neither you nor the agent grades, then build the loop. Personal benchmarks on your own recurring tasks, evaluations that publish their losses, independent reviewers for agent work and fairness thresholds written into each release all follow from it.",
+      "why": "A loop optimises for the check that was actually written, not the intent behind it. Work graded by its own maker passes too easily, and passing internal tests says little about how a system behaves in front of real people.",
+      "leverage": "The check is the part a non-developer can write best, because it holds the person's knowledge of good work. The cost of checking is also the real limit: if a person must read every output, that reading time caps what an agent can usefully do.",
+      "risk": "A pass rate that keeps rising with no failures can mean the check has stopped catching problems. Sample the passes by hand.",
+      "questions": [
+        "What would prove your task is done, without asking the agent?",
+        "Who checks the result, and are they independent of whoever did the work?"
+      ],
+      "items": [
+        "alindnbrg-loop-engineering-canvas",
+        "lulla-loop-engineering-building-blocks",
+        "forward-future-build-the-loop-not-the-agent",
+        "forward-future-personal-ai-benchmark-guide",
+        "garrytan-gstack-evals",
+        "garrytan-gstack",
+        "forward-future-relay",
+        "mozilla-ai-aissert",
+        "mozilla-ai-otari-fight-night",
+        "itbench-hub-itbench",
+        "meta-ach-mutation-guided-test-generation",
+        "lauramorinigo-ethics-applied",
+        "cloudflare-build-your-own-vulnerability-harness"
+      ]
+    },
+    {
+      "title": "Owning has to be as easy as renting",
+      "gift": "fire",
+      "loop": "reinforcing",
+      "what": "Mozilla's recent work treats dependence as the central question: local models packed into a single file, one interface to many providers including local ones, a self-hosted gateway that budgets and audits every call, and a Canadian public alliance for open infrastructure. Its writers also document the quieter lock-in: memory a provider keeps for you, web searches run by someone else, and interfaces that open models do not yet match.",
+      "why": "Most builders already use open models, but far fewer get them into production, because renting is easier. Every convenience a provider adds raises the cost of leaving later.",
+      "leverage": "Keep your own record of conversations and memory, send calls through a layer you control so the provider can be swapped, and measure local options on your own hardware and prompts before deciding.",
+      "risk": "Owning also means owning upkeep and security. A self-hosted stack nobody updates is not more independent, only more fragile.",
+      "questions": [
+        "If your main AI provider changed its price or terms tomorrow, what would you lose?",
+        "Where does your agent's memory live, and could you take it with you?"
+      ],
+      "items": [
+        "mozilla-ai-llamafile",
+        "mozilla-ai-llamafile-builder",
+        "mozilla-ai-any-llm",
+        "mozilla-ai-otari",
+        "mozilla-ai-frontier-labs-developer-lock-in",
+        "mozilla-ai-open-models-ready-apis-not",
+        "mozilla-ai-plug-open-weight-model-into-coding-agent",
+        "mozilla-ai-exp-llama-benchy",
+        "mozilla-ai-who-searches-the-web-for-your-agent",
+        "fortune-surman-open-source-ai-middle-powers",
+        "mozilla-mila-open-source-ai-foundation-layer",
+        "aie-2026-state-of-the-union-why-local",
+        "rohitg00-agentmemory"
+      ]
+    },
+    {
+      "title": "The people affected write the rules",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "Community projects are moving rule-making to the people a system touches. Blacksky's members voted on moderation labels and AI preferences, and its peer moderators can label posts but not remove them. The Mozilla Data Collective lets data creators set the price, terms and purpose checks for their data, and one humanitarian dataset's licence bars using it to take people out of life-critical interpretation work.",
+      "why": "Models and moderation built for everyone misread the dialects and needs of particular communities. Rules written by the people affected catch those failures early, and an independent second implementation of a protocol keeps the right to leave real.",
+      "leverage": "Write the community's guidelines first and automate enforcement of those, not a vendor's defaults. Put values into licences and consent terms, and judge results by the worst-served group, not the average.",
+      "risk": "Taking part costs time, and it fails quietly when the same few people carry the work. Spread the stewardship and keep a way to appeal.",
+      "questions": [
+        "Who is affected by your build, and where do they get a say in its rules?",
+        "Which group would your system serve worst, and how would you know?"
+      ],
+      "items": [
+        "blackskyweb-peoples-assembly-democratic-tooling",
+        "blackskyweb-building-a-culture-of-digital-safety",
+        "blackskyweb-community-building-as-praxis",
+        "mit-aha-who-moderates-community-automated-moderation",
+        "atmosphere-groups-spec",
+        "atproto-spaces-permissioned-data",
+        "blacksky-algorithms-atproto",
+        "common-voice",
+        "mdc-mhre-multilingual-humanitarian-response-eval",
+        "mdc-lost-in-transcription",
+        "mozilla-data-collective-tokenization-bias",
+        "lauramorinigo-ethics-applied",
+        "mila-iqia-agent-memory-system-card",
+        "mozilla-ai-byota"
+      ]
     }
   ],
-  "checkedOn": "2026-12-20",
-  "sourceNote": "Most items were found in a LinkedIn post their curator saved; the rest come from GitHub: the curator's own starred repositories and the stars and repository lists of fifteen other developers and organisations he follows. Every item was then checked at its own source (the paper, repository or product page). The LinkedIn post or GitHub list is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
+  "checkedOn": "2026-12-22",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of work by twelve builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky and Forward Future. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
   "needs": [
     {
       "layer": "agents",
@@ -517,7 +627,7 @@
   },
   "patternsIntro": "Each pattern is a reading of the collection as a system, not a list: what keeps happening, why it keeps happening, where a small push changes the outcome, and what could go wrong. Each is tied to the gift it most concerns. Open a pattern's items as a workbench board to test it against a build of your own.",
   "about": [
-    "The collection was gathered by its curator while following AI research, tools and open-source projects through 2025 and 2026, saved from posts on LinkedIn and from GitHub stars and repository lists. It is published as a reference library and a workbench for anyone planning or studying a build. Repositories from GitHub lists with no AI inside carry one of four topics that say what they are to someone directing agents to build: building-block, dev-tool, reference or example-app.",
+    "The collection was gathered by its curator while following AI research, tools and open-source projects through 2025 and 2026, saved from posts on LinkedIn, from GitHub stars and repository lists, and from the recent work of people he follows. It is published as a reference library and a workbench for anyone planning or studying a build. Repositories from GitHub lists with no AI inside carry one of four topics that say what they are to someone directing agents to build: building-block, dev-tool, reference or example-app.",
     "It is read through the idea of augmented intelligence: AI that sharpens human thinking instead of replacing it, that shows its sources and leaves the conclusion to the person who has to live with it. That is why every item carries both a layer, which says where it sits in a system, and a gift, which says what it gives people: the fire to make, the training to use it, or the judgment to know when.",
     "Nothing here is an endorsement. Items are described from their own sources, and each one says what was checked and when."
   ]

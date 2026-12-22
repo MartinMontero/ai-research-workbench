@@ -29,7 +29,11 @@
     "Seeing the ground: maps, twins and world models": { "hook": "Open maps let people ask questions about their own place.", "loop": ["Places are captured openly", "Civic tools get easier to build", "More places get captured"] },
     "Sovereignty is becoming a design requirement": { "hook": "Who runs your AI is now a public question.", "loop": ["A few providers run everything", "It is seen as a public risk", "Rules ask for local options"] },
     "Fire people can hold": { "hook": "Small models now do useful work on ordinary laptops.", "loop": ["Models shrink", "Starting costs less", "More builders join", "More tools for small models"] },
-    "Agents are entering the lab": { "hook": "Agents now do research. People still have to check it.", "loop": ["Agents speed up testing", "Labs that use them pull ahead", "Other labs follow"] }
+    "Agents are entering the lab": { "hook": "Agents now do research. People still have to check it.", "loop": ["Agents speed up testing", "Labs that use them pull ahead", "Other labs follow"] },
+    "Every step passes while the run oversteps": { "hook": "Each step can pass its check while the whole run goes wrong.", "loop": ["The agent passes each check", "People trust it more", "The checks grow thinner"] },
+    "Design the check before the agent": { "hook": "Write the test before you build the agent.", "loop": ["You write the check first", "The agent works toward it", "Each failure sharpens the check"] },
+    "Owning has to be as easy as renting": { "hook": "Open models only win when owning is as easy as renting.", "loop": ["Renting is easier", "Builders rent", "Leaving costs more each year"] },
+    "The people affected write the rules": { "hook": "Systems fit people better when those people set the rules.", "loop": ["A generic model misreads a community", "The community writes its own rules", "Enforcement fits and trust returns"] }
   },
   "recipes": [
     {

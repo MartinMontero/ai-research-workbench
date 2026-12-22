@@ -74,7 +74,7 @@ function system(root) {
 /* ---------- insights ---------- */
 function insights(root) {
   const done = progress().insights, list = D.meta.patterns;
-  root.append(el("h1", { tabindex: -1, text: "Ten insights" }),
+  root.append(el("h1", { tabindex: -1, text: ["Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty"][list.length] + " insights" }),
     el("p", { class: "prose", text: D.meta.patternsIntro }),
     el("ul", { class: "insights" }, list.map((p, i) => el("li", null, el("a", { class: "insight", href: "#learn/insights/" + (i + 1) },
       giftTag(p.gift), el("strong", { text: D.guide.insights[p.title].hook }), el("span", { class: "hint", text: p.title }), done[p.title] ? el("span", { class: "done" }, icon("check"), "Practised") : null)))));

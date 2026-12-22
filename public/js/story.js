@@ -141,7 +141,7 @@ function strata() {
 // What happened to every saved post, as four large counts.
 function trail() {
   const f = figures();
-  return el("ol", { class: "trail" }, [["note", f.total, "items saved", "Each one began as a saved LinkedIn post or a GitHub star or repository."], ["check", f.found, "found at their source", "The paper, repository or product page was read."], ["swap", f.moved, "had moved", "A new address, a new name or a replacement."], ["alert", f.unsure, "not confirmed", "Kept, and labelled so you know."]]
+  return el("ol", { class: "trail" }, [["note", f.total, "items saved", "Each one began as a saved LinkedIn post, a GitHub star or repository, or the recent work of a person the curator follows."], ["check", f.found, "found at their source", "The paper, repository or product page was read."], ["swap", f.moved, "had moved", "A new address, a new name or a replacement."], ["alert", f.unsure, "not confirmed", "Kept, and labelled so you know."]]
     .map(([ic, n, what, why]) => el("li", null, icon(ic), el("strong", { class: "numeral", text: n }), el("span", { class: "trail-what", text: what }), el("span", { text: why }))));
 }
 // A real item, with each label explained beside it.

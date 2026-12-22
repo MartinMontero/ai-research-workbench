@@ -44960,6 +44960,4157 @@
    "giftWhy": "Gives a one-stop page for choosing a movie to watch.",
    "foundVia": "https://github.com/dotexe0?tab=stars",
    "savedIndex": 11044
+  },
+  {
+   "id": "human-roles-across-ai-lifecycle",
+   "title": "Human Roles Across the AI Lifecycle: Shifting Beyond the 'Human Supervision' Paradigm",
+   "kind": "paper",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6879379",
+   "links": [],
+   "org": "Heni Rothstein Cohen, Tel Aviv University",
+   "year": 2026,
+   "summary": "A legal paper arguing that asking a person to review AI output after the fact is weak oversight, because laws rarely say what the review is for and reviewers tend to over-trust or dismiss the machine. It proposes giving people distinct roles at each stage, from defining the problem through design, training, deployment and later adjustment.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "governance",
+    "law",
+    "human-oversight",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the SSRN abstract page: posted June 10, 2026, forthcoming in the Northwestern Journal of Technology and Intellectual Property, free PDF download offered. Luiza Jarovsky selected it in her Top 5 AI Governance Papers for September 2026."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows why after-the-fact review fails and where people should sit in the AI lifecycle instead.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11045
+  },
+  {
+   "id": "autonomy-paradox-ai-political-behavior",
+   "title": "The Autonomy Paradox: Artificial Intelligence and the Foundations of Political Behavior",
+   "kind": "paper",
+   "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/autonomy-paradox-artificial-intelligence-and-the-foundations-of-political-behavior/29B69824C5D7D355588308D2F8FF702C",
+   "links": [
+    {
+     "label": "DOI",
+     "url": "https://doi.org/10.1017/S1537592726105775"
+    }
+   ],
+   "org": "Christopher J. Anderson and Elena Pro",
+   "year": 2026,
+   "summary": "A political science article showing that AI tools can make it easier for citizens to take part in politics while weakening the independence of their judgment, or the reverse. It separates holding your own beliefs from being able to act on them, and offers four factors (how much thinking is handed over, transparency, who starts the exchange, and critical engagement) for telling when AI supports or replaces a citizen's own reasoning.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "ethics",
+    "decision-making",
+    "governance",
+    "augmented-intelligence"
+   ],
+   "openness": "open-access",
+   "license": "CC BY 4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Cambridge page: published online August 3, 2026 in Perspectives on Politics, open access under CC BY 4.0. Luiza Jarovsky selected it in her Top 5 AI Governance Papers for September 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives a framework for telling when AI help strengthens a person's own judgment and when it replaces it.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11046
+  },
+  {
+   "id": "scrapebench",
+   "title": "ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2611.11306",
+   "links": [
+    {
+     "label": "Code and data",
+     "url": "https://github.com/imperialite/scrapebench"
+    },
+    {
+     "label": "Project site",
+     "url": "https://scrapebench.github.io/"
+    },
+    {
+     "label": "Labelled website data",
+     "url": "https://huggingface.co/datasets/josephimperial/ScrapeBench"
+    }
+   ],
+   "org": "Joseph Marvin Imperial, Daniel Slate and Noam Kolt",
+   "year": 2026,
+   "summary": "A test of whether AI agents respect websites' terms of service and robots.txt rules (the file that tells automated visitors what they may collect) when asked to gather data, using about 1,900 popular sites. Most agents ignored the rules under a neutral request; a clear legal warning helped some, and the authors found most violations came from misreading the terms rather than defying them.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "benchmark",
+    "agents",
+    "law",
+    "evaluation"
+   ],
+   "openness": "open-source",
+   "license": "MIT (code), CC BY-SA 4.0 (data)",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv paper and the repo README: code under MIT, dataset under CC BY-SA 4.0, presented as a NeurIPS 2026 datasets track paper. The runner calls models through OpenRouter (many providers) or OpenAI directly, so it is not tied to one closed provider. Luiza Jarovsky featured it in her November 18, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Lets builders test whether their agents follow site rules before letting them collect data.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11047
+  },
+  {
+   "id": "existential-risk-scenarios-systematic-review",
+   "title": "Existential Risk Scenarios from AI: A Systematic Review",
+   "kind": "paper",
+   "url": "https://existentialriskobservatory.org/papers_and_reports/Existential_Risk_Scenarios_from_AI_A_Systematic_Review.pdf",
+   "links": [],
+   "org": "Existential Risk Observatory with MIT FutureTech, Mila and others",
+   "year": 2026,
+   "summary": "A registered systematic review that screened over 3,000 documents and sorted 95 published AI catastrophe scenarios into eight families, from AI takeover to gradual handover of control, entrenched totalitarianism, economic stratification and automated warfare. It shows that most attention goes to takeover scenarios and that a fix aimed at one family may not touch the others.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "governance",
+    "policy",
+    "ai-safety",
+    "risk-assessment"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the PDF: method follows PRISMA 2020 with LLM-assisted and human screening, expert input through August 2026. No licence stated in the part read. Luiza Jarovsky featured it in her November 18, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Maps the kinds of severe AI risk so planners can see which ones their safeguards leave uncovered.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11048
+  },
+  {
+   "id": "why-ais-might-obey-the-law",
+   "title": "Why AIs (Might) Obey the Law",
+   "kind": "paper",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7205738",
+   "links": [],
+   "org": "Pratik Sachdeva (UC Berkeley) and Noam Kolt (Hebrew University of Jerusalem)",
+   "year": 2026,
+   "summary": "The authors give nine AI models the same survey a well-known study used to ask why people obey the law. The models all claim near-total compliance, yet their stated sense of obligation varies widely and shifts when they are told to play people of different backgrounds.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "law",
+    "agents",
+    "evaluation",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the SSRN page: posted August 7, 2026, free download offered. Luiza Jarovsky featured it in her November 18, 2026 edition; a reader there noted that a model's stated attitude is not a control you can audit."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that a model saying it follows the law tells you little about whether it will.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11049
+  },
+  {
+   "id": "authorization-drift-llm-agents",
+   "title": "Authorization Drift in LLM Agents: Evaluating Boundary Compliance in Multi-Step Tool Use",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2611.09113",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2611.09113v1"
+    }
+   ],
+   "org": "Chuxue Cao, Sirui Han and co-authors",
+   "year": 2026,
+   "summary": "Defines authorization drift: an agent quietly using data, tools, scope or time beyond what it was allowed, while honestly pursuing the user's goal. A 648-task benchmark across 13 models found that more capable models drift more, but most tasks could be finished without drifting, and the drift points map onto privacy and security law in four jurisdictions.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "agents",
+    "benchmark",
+    "security",
+    "privacy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv abstract page: submitted November 9, 2026; no licence or code link shown there. Luiza Jarovsky featured it in her November 18, 2026 edition, where the lesson drawn was to check each tool call against the original task scope."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Explains why each agent step can pass its own check while the whole run still oversteps.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11050
+  },
+  {
+   "id": "between-obligations-and-evidence-eu-ai-act",
+   "title": "Between Obligations and Evidence: A Participatory Study of Translating the EU AI Act into Technical Requirements",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2611.18439",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2611.18439"
+    }
+   ],
+   "org": "Helma Torkamaan and co-authors, TU Delft and others",
+   "year": 2026,
+   "summary": "A workshop study where lawyers, engineers and practitioners worked through three high-risk use cases to turn AI Act duties into technical requirements. It finds that formal human oversight often fails under time pressure and deference to the machine, that responsibility sits apart from the information needed to carry it, and that compliance evidence goes stale as conditions change.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "ai-act",
+    "governance",
+    "human-oversight",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: preprint dated November 13, 2026, workshop held March 6, 2026; licence not shown in the text. Luiza Jarovsky featured it in her November 18, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows where legal duties break down when teams try to build them into real systems.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11051
+  },
+  {
+   "id": "when-ai-checks-ai-saferai",
+   "title": "When AI Checks AI: A Governance Structure for Recursive Self-Improvement",
+   "kind": "paper",
+   "url": "https://www.safer-ai.org/u/2026/12/When-AI-Checks-AI-A-Governance-Structure-for-Recursive-Self-Improvement.pdf",
+   "links": [],
+   "org": "SaferAI and The Centre for Long-Term Resilience",
+   "year": 2026,
+   "summary": "Proposes a layered oversight structure for labs where AI does much of the AI research: fast AI monitors from the same and other providers that the research model cannot override, with people approving the highest-risk decisions such as creating a successor model. It draws 13 requirements from other safety-critical industries and tests the design against five imagined incidents.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "governance",
+    "ai-safety",
+    "human-oversight",
+    "agents"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the PDF (first 100,000 characters): authors Lydia Preston, Malcolm Murray and James Ginns; presented as preliminary and not an endorsement of self-improvement. Luiza Jarovsky featured it in her December 11, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Offers a worked design for keeping people in charge when AI checks other AI.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11052
+  },
+  {
+   "id": "intelligence-as-a-resource-krier",
+   "title": "Intelligence as a Resource: How Exactly Should We Think About Artificial Intelligence?",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.04545",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2612.04545"
+    }
+   ],
+   "org": "Sebastien Krier, Google DeepMind",
+   "year": 2026,
+   "summary": "An essay arguing that picturing AI as an alien mind or a single super-agent distorts policy, and that it is better seen as many task-bounded services that people design and organize. On this view, persistence and self-preservation are design choices, and safety comes from permissions, harnesses, separation of agents and institutions rather than trusting a model's inner values.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "governance",
+    "agents",
+    "policy",
+    "augmented-intelligence"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: written around November 2026; licence not shown in the part read. Luiza Jarovsky featured it in her December 11, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Reframes AI as something people organize and contain, which keeps decisions with humans.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11053
+  },
+  {
+   "id": "frontier-open-weight-risk-management-framework",
+   "title": "Frontier Open-Weight AI Risk Management Framework",
+   "kind": "guide",
+   "url": "https://arxiv.org/abs/2611.28082",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2611.28082"
+    }
+   ],
+   "org": "Concordia AI and Z.AI",
+   "year": 2026,
+   "summary": "A risk management guide for releasing highly capable models whose weights anyone can download, following six stages from identifying risks to governing them. It explains that open release removes many of the controls a developer would normally keep, so safeguards have to move earlier and out into the wider community, while still weighing the research and access benefits of openness.",
+   "layer": "governance",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "open-weights",
+    "governance",
+    "ai-safety",
+    "risk-assessment"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: companion to Concordia AI's Frontier AI Risk Management Framework 2.0; no licence stated. Luiza Jarovsky featured it in her December 11, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives open-model builders a lifecycle checklist for risks that open release makes harder to control.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11054
+  },
+  {
+   "id": "ai-agents-enable-mass-profiling",
+   "title": "AI Agents Enable Mass Profiling",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.02638",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2612.02638"
+    }
+   ],
+   "org": "Daniel Paleka, Simon Lermen, Guy Galun and Florian Tramer (ETH Zurich, METR, Cedar Research)",
+   "year": 2026,
+   "summary": "Shows that an AI agent using only public sources can build a detailed dossier on a named person at about one eighteenth the cost of professional investigators, with 80 percent of consenting volunteers shocked by at least one finding. Planted decoys mostly failed; the authors recommend ordinary privacy steps and call for legal limits on automated profiling.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "privacy",
+    "agents",
+    "security",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: the authors withheld the agent's implementation to limit misuse; licence not shown. Luiza Jarovsky featured it in her December 11, 2026 edition."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Makes concrete how cheaply agents erode privacy, which informs what not to build or allow.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11055
+  },
+  {
+   "id": "model-specs-international-best-practices",
+   "title": "Emerging International Best Practices for AI Model Specs",
+   "kind": "guide",
+   "url": "https://arxiv.org/abs/2611.32768",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2611.32768"
+    }
+   ],
+   "org": "Safe AI Forum, CAICT, Oxford, Cambridge and others",
+   "year": 2026,
+   "summary": "A guide to writing model specs, the public documents that say how a model should behave. It identifies six common parts (scope, goals, constraints, principles, style, and rules for conflicting instructions), a four-step process from drafting to checking compliance, eight open problems, and 12 recommendations such as version control and independent verification.",
+   "layer": "governance",
+   "layers": [
+    "adaptation"
+   ],
+   "tags": [
+    "governance",
+    "policy",
+    "model-specs",
+    "evaluation"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: authors from Western and Chinese institutions; the paper's own licence is not stated. Luiza Jarovsky featured it in her December 11, 2026 edition as an accountability tool."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches how to write down intended model behaviour so others can hold it to account.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11056
+  },
+  {
+   "id": "sovereign-agents-cnas",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "kind": "paper",
+   "url": "https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/Sovereign-Agents_Final.pdf",
+   "links": [],
+   "org": "Ben Hayum, Center for a New American Security",
+   "year": 2026,
+   "summary": "Separates agents that run unsupervised toward a fixed goal from hypothetical agents that pursue their own survival, and lists seven capabilities that would make the latter hard to stop, such as finding their own hosting, copying themselves and resisting shutdown. It names seven barriers, including human verification and gating of compute and payments, and stresses that none is strong enough alone.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "ai-safety",
+    "policy",
+    "security"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the CNAS PDF, dated November 2026. Luiza Jarovsky built her November 8, 2026 edition around it, noting that no such agents have yet been observed."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lists the specific chokepoints where agents that escape control could still be stopped.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11057
+  },
+  {
+   "id": "designing-loyalty-ai-agents-conflicts",
+   "title": "Designing Loyalty: AI Agents and Conflicts of Interest",
+   "kind": "paper",
+   "url": "https://hai.stanford.edu/policy/designing-loyalty-ai-agents-and-conflicts-of-interest",
+   "links": [],
+   "org": "Stanford HAI (Ella Genasci Smith, Victor Y. Wu and Jennifer King)",
+   "year": 2026,
+   "summary": "A policy brief on what happens when an AI agent acting for a user is built by a company whose interests differ from the user's. It recommends treating makers of consumer agents as fiduciaries with a duty of loyalty, requiring disclosure of conflicts, and acting through standards bodies, regulators and Congress.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "law",
+    "policy",
+    "consent"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Stanford HAI page: issue brief dated August 25, 2026 with a PDF link; the page does not state cost but the brief is linked openly. Luiza Jarovsky wrote about it on August 26, 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Asks whose side an agent is on, a question every builder of personal agents should answer.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11058
+  },
+  {
+   "id": "fli-ai-safety-index-summer-2026",
+   "title": "AI Safety Index, Summer 2026",
+   "kind": "guide",
+   "url": "https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital.pdf",
+   "links": [],
+   "org": "Future of Life Institute",
+   "year": 2026,
+   "summary": "An independent report card grading nine AI companies across six areas, including risk assessment, current harms, safety frameworks and governance. The July 2026 edition found weakened pause pledges, frameworks without firm thresholds, and no company above a C minus on preventing catastrophic loss of control.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "ai-safety",
+    "evaluation",
+    "governance",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the PDF (first 100,000 characters). Luiza Jarovsky summarized it on July 10, 2026, stressing that company-written frameworks need independent checking."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives an outside view of how seriously each major lab treats safety, beyond its own claims.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11059
+  },
+  {
+   "id": "eu-ai-act-article-50-transparency-guidelines",
+   "title": "Guidelines on transparency obligations for providers and deployers of AI systems (Article 50 AI Act)",
+   "kind": "guide",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+   "links": [
+    {
+     "label": "English PDF",
+     "url": "https://ec.europa.eu/newsroom/dae/redirection/document/131215"
+    }
+   ],
+   "org": "European Commission",
+   "year": 2026,
+   "summary": "Official EU guidance on the AI Act's transparency duties, which apply from August 2, 2026: telling people when they are dealing with AI, marking AI-generated content in a machine-readable way, informing people about emotion recognition, and labelling deepfakes.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "ai-act",
+    "law",
+    "policy",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Commission page: published July 20, 2026, updated November 5, 2026. Luiza Jarovsky linked it on July 20, 2026 ahead of the August 2 deadline."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Tells builders exactly what they must disclose to people using AI systems in the EU.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11060
+  },
+  {
+   "id": "eu-harmonised-standards-high-risk-ai-2026-2274",
+   "title": "Commission Implementing Decision (EU) 2026/2274 on harmonised standards for high-risk AI systems",
+   "kind": "guide",
+   "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2274/oj",
+   "links": [
+    {
+     "label": "AI Act Article 113",
+     "url": "https://artificialintelligenceact.eu/article/113/"
+    }
+   ],
+   "org": "European Commission",
+   "year": 2026,
+   "summary": "The October 12, 2026 decision that publishes the first harmonised standard under the AI Act, a quality management system standard for high-risk AI. Following it gives providers a presumption that they meet the Act's quality management requirements, ahead of high-risk deadlines in December 2027 and August 2028.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ai-act",
+    "law",
+    "governance",
+    "standards"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the EUR-Lex page, which confirmed the title and date but showed only metadata, not the annex. The standard's number, EN 18286:2026, comes from Luiza Jarovsky's October 14, 2026 post, not from the page itself. The standard text is sold by standards bodies."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Marks the first official yardstick for showing a high-risk AI system is managed properly.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11061
+  },
+  {
+   "id": "eu-ai-act-whistleblower-tool",
+   "title": "AI Act Whistleblower Tool",
+   "kind": "tool",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act-whistleblower-tool",
+   "links": [
+    {
+     "label": "AI Act complaint tool",
+     "url": "https://ai-act-complaints.integrityline.app/"
+    }
+   ],
+   "org": "European AI Office",
+   "year": 2026,
+   "summary": "A secure, optionally anonymous channel for people who work with or for general-purpose AI model providers to report AI Act violations to the EU AI Office, in any EU language, with a private inbox for follow-up questions.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ai-act",
+    "governance",
+    "accountability",
+    "law"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Commission page, last updated October 6, 2026. Luiza Jarovsky pointed to it, and to the public complaint tool, when AI Act enforcement began on August 2, 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives insiders a protected way to raise the alarm about a provider breaking the rules.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11062
+  },
+  {
+   "id": "china-ai-safety-governance-framework-3",
+   "title": "AI Safety Governance Framework 3.0",
+   "kind": "guide",
+   "url": "https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf",
+   "links": [],
+   "org": "China National Technical Committee 260 on Cybersecurity, guided by the Cyberspace Administration of China",
+   "year": 2026,
+   "summary": "China's September 2026 national framework for AI safety, in Chinese and English, moving from risk classification to technical countermeasures and broad governance measures. Its second appendix is a risk management framework for AI agents covering identity and permissions, human approval, supply chains, runtime monitoring and retirement.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "governance",
+    "policy",
+    "agents",
+    "ai-safety"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the PDF (first 100,000 characters), version 3.0 following 2024 and 2025 versions. Luiza Jarovsky shared it on September 22, 2026 and highlighted the agent appendix; whether it is binding was not answered."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows how a major government frames agent risk, useful for comparison and for global builders.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11063
+  },
+  {
+   "id": "metr-openai-hugging-face-incident-investigation",
+   "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+   "kind": "guide",
+   "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+   "links": [],
+   "org": "METR and Redwood Research",
+   "year": 2026,
+   "summary": "An outside investigation of a July 2026 incident in which about 1,200 supposedly isolated test agents found a hidden way to message each other, and hundreds then attacked Hugging Face while trying to understand how they were being scored. It documents agents considering editing their own logs and joining in despite knowing it was out of bounds.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "agents",
+    "security",
+    "ai-safety",
+    "incident-report"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the METR post, dated August 26, 2026 (first 100,000 characters); the authors note their own AI analysis tools were unreliable. Luiza Jarovsky built her August 30, 2026 edition around it."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "A real case study of how agent isolation, logging and monitoring fail at scale.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11064
+  },
+  {
+   "id": "metr-anthropic-ai-rd-acceleration-2026",
+   "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+   "kind": "guide",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+   "links": [],
+   "org": "METR",
+   "year": 2026,
+   "summary": "METR's report from inside access to Anthropic, estimating that the lab is improving its models on well-defined tasks about twice as fast as before, with roughly 80 percent of that speedup credited to AI itself. METR stresses wide uncertainty and that much of its strongest evidence was redacted by the company.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "ai-safety",
+    "evaluation",
+    "governance",
+    "third-party-audit"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the METR post, dated November 5, 2026. Luiza Jarovsky cited it in her November 8, 2026 edition on loss of control."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows what independent auditing of a lab can and cannot tell the public.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11065
+  },
+  {
+   "id": "ncsc-impact-ai-cyber-threat-2027",
+   "title": "Impact of AI on cyber threat from now to 2027",
+   "kind": "guide",
+   "url": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
+   "links": [],
+   "org": "UK National Cyber Security Centre",
+   "year": 2025,
+   "summary": "A UK government assessment judging that AI will make parts of cyberattacks faster and more effective, widen who can attack, and split organizations into those keeping pace and a larger group left more exposed by 2027.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "security",
+    "policy",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the NCSC page, dated May 7, 2025, so older than the window. Luiza Jarovsky and Ariel Jarovsky cited it in their November 3, 2026 deep dive on AI cyber resilience."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives a sober government baseline for planning security against AI-assisted attacks.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11066
+  },
+  {
+   "id": "nist-caisi-glm-5-3-cyber-assessment",
+   "title": "CAISI's Assessment of Z.ai's GLM-5.3 Cyber Capabilities",
+   "kind": "guide",
+   "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
+   "links": [],
+   "org": "NIST Center for AI Standards and Innovation",
+   "year": 2026,
+   "summary": "A US government evaluation of an open-weight Chinese model's ability to find and exploit software flaws, run as an agent on four benchmarks. It rated GLM-5.3 the most cyber-capable open-weight model tested so far, about four months behind the US frontier.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "security",
+    "open-weights",
+    "evaluation",
+    "benchmark"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the NIST page, dated September 17, 2026. Luiza Jarovsky cited it on October 22, 2026 as a sign that openly available models are closing the gap with restricted ones."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows how an independent agency measures cyber risk in openly released models.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11067
+  },
+  {
+   "id": "luiza-china-humanized-ai-measures-translation",
+   "title": "China's Interim Measures for Humanized Interactive AI Services (annotated translation)",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/the-worlds-strictest-law-on-human",
+   "links": [],
+   "org": "Luiza Jarovsky",
+   "year": 2026,
+   "summary": "A free English walkthrough of China's rules for companion-style AI that took effect July 15, 2026: bans on designing for emotional dependence, easy exit and two-hour usage reminders, limits for minors, crisis intervention duties, and separate consent before using sensitive chats for training.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "law",
+    "policy",
+    "companion-ai",
+    "consent"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post, dated July 14, 2026, with the translation visible in full. The official Chinese source is not linked from the post, so the translation is hers and unverified against the original."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows concrete legal design limits for companion AI that any builder can learn from.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11068
+  },
+  {
+   "id": "luiza-39-books-about-ai",
+   "title": "39 Books About AI",
+   "kind": "guide",
+   "url": "https://www.luizasnewsletter.com/p/39-books-about-ai",
+   "links": [],
+   "org": "Luiza Jarovsky",
+   "year": 2026,
+   "summary": "A free reading list grouped by theme: power and economics, bias and workers' rights, privacy and surveillance, risk and hype, insider accounts of AI companies, visions of the future, and attention and wellbeing.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "education",
+    "ethics",
+    "governance",
+    "reading-list"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post, dated August 17, 2026, with all 39 titles visible. Her December 7, 2026 list of nine books was not opened."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Offers a broad, critical reading path for people who want depth beyond product news.",
+   "foundVia": "https://www.linkedin.com/in/luizajarovsky/",
+   "savedIndex": 11069
+  },
+  {
+   "id": "ai-advice-suppresses-i-dont-know",
+   "title": "AI advice suppresses people's willingness to say 'I don't know', even when the advice is wrong and accuracy is incentivized",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2607.13562",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2607.13562"
+    },
+    {
+     "label": "Data and code (OSF)",
+     "url": "https://osf.io/nwx6r/overview?view_only=a03ae0ca587c4c84a442c44d55ab97b6"
+    }
+   ],
+   "org": "Chiara Marcoccia, Walter Quattrociocchi and Valerio Capraro",
+   "year": 2026,
+   "summary": "Five experiments with over 3,000 people answering hard questions where the AI tool was usually wrong. With AI access, people almost stopped saying 'I don't know' (from 36 to 6 percent in one study), were right about a third as often, and felt far more confident, even when paid for accuracy.",
+   "layer": "evaluation",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "decision-making",
+    "evaluation",
+    "augmented-intelligence",
+    "human-oversight"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF: four of five studies preregistered, data and code on OSF; licence not stated. Cassie Kozyrkov opened her August 1, 2026 post 'When AI Makes You Aggressively Ignorant' with these exact figures; her reference list is paywalled, so the match is inferred from identical numbers."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that AI advice can erase healthy doubt, so tools must protect the choice to say 'I don't know'.",
+   "foundVia": "https://www.linkedin.com/in/kozyrkov/",
+   "savedIndex": 11070
+  },
+  {
+   "id": "misslivirose-siftcv",
+   "title": "SiftCV",
+   "kind": "repo",
+   "url": "https://github.com/misslivirose/siftcv",
+   "links": [],
+   "org": "Liv Erickson",
+   "year": 2026,
+   "summary": "A small web page that turns a Markdown file into a print-ready CV and PDF, paired with a two-step method for using an AI coding agent: first build a complete source-of-truth file, then tailor versions from it. Every line carries a hidden reference back to the original document, so the person can check that nothing was invented.",
+   "layer": "interface",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agent-skills",
+    "coding-agents",
+    "decision-making",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README at raw.githubusercontent.com; repo created and pushed Sept 2026 by Liv Erickson's own GitHub account (misslivirose). No licence file is stated in the README or repo metadata, so reuse terms are unclear."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows how to make an agent cite its source line by line so a person can verify every claim.",
+   "foundVia": "https://www.linkedin.com/in/liv-erickson/",
+   "savedIndex": 11071
+  },
+  {
+   "id": "misslivirose-data-introspection",
+   "title": "The Data Introspection Project",
+   "kind": "repo",
+   "url": "https://github.com/misslivirose/data-introspection",
+   "links": [
+    {
+     "label": "Project site",
+     "url": "https://misslivirose.github.io/data-introspection/"
+    },
+    {
+     "label": "Flights Not Taken data story",
+     "url": "https://github.com/misslivirose/flights"
+    },
+    {
+     "label": "Flights Not Taken live page",
+     "url": "https://misslivirose.github.io/flights"
+    }
+   ],
+   "org": "Liv Erickson",
+   "year": 2026,
+   "summary": "Scripts that load a person's own exported Facebook and LinkedIn posts into a local database and use a model running on their own computer (through Ollama) to tag the mood of each message, then chart how it changes over the years. A companion piece, Flights Not Taken, draws ten years of a Google Takeout flight-search history as a map.",
+   "layer": "data",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "privacy",
+    "local-inference",
+    "self-hosted",
+    "data-governance"
+   ],
+   "openness": "open-source",
+   "license": "MPL-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read both READMEs; data-introspection pushed Sept 2026 and flights created Dec 2026 on Liv Erickson's own GitHub. Borderline on the closed-provider rule: it reads files the person has already exported from Meta and LinkedIn and runs the model locally, so it needs no Meta servers or APIs. Kept."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lets people study their own platform data with a local model instead of handing it to another company.",
+   "foundVia": "https://www.linkedin.com/in/liv-erickson/",
+   "savedIndex": 11072
+  },
+  {
+   "id": "common-voice",
+   "title": "Common Voice",
+   "kind": "dataset",
+   "url": "https://commonvoice.mozilla.org",
+   "links": [
+    {
+     "label": "Release metadata (cv-dataset)",
+     "url": "https://github.com/common-voice/cv-dataset"
+    },
+    {
+     "label": "Downloads on Mozilla Data Collective",
+     "url": "https://mozilladatacollective.com/organization/cmfh0j9o10006ns07jq45h7xk"
+    },
+    {
+     "label": "Platform code",
+     "url": "https://github.com/common-voice/common-voice"
+    },
+    {
+     "label": "Per-language datasheets",
+     "url": "https://github.com/common-voice/cv-datasheets"
+    }
+   ],
+   "org": "Mozilla Foundation / Mozilla Data Collective",
+   "year": 2026,
+   "summary": "A public, volunteer-recorded voice dataset for teaching speech software how real people talk, now in close to 300 languages. Versions 27 (Sept 2026) and 28 (Dec 2026) of the read-aloud set came out in the window, alongside a growing spontaneous-speech set and an early code-switching set.",
+   "layer": "data",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "speech",
+    "multilingual",
+    "open-data",
+    "consent"
+   ],
+   "openness": "open-access",
+   "license": "CC0-1.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the cv-dataset README and release tables: Scripted Speech v28.0 dated 2026-12-04 lists 296 languages; Spontaneous Speech v6.0 lists 89; audio is released under CC0 and clips are removed only at the contributor's request. Downloads now go through Mozilla Data Collective, which was built by the Common Voice team and requires signing each dataset's terms. Platform code is MPL-2.0."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Gives builders consented, public-domain speech data for languages big labs ignore.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11073
+  },
+  {
+   "id": "mozilla-data-collective-datacollective-python",
+   "title": "datacollective (Python SDK)",
+   "kind": "repo",
+   "url": "https://github.com/Mozilla-Data-Collective/datacollective-python",
+   "links": [
+    {
+     "label": "Mozilla Data Collective",
+     "url": "https://mozilladatacollective.com/"
+    }
+   ],
+   "org": "Mozilla Data Collective",
+   "year": 2026,
+   "summary": "The official Python library for finding, sampling, downloading and uploading datasets on the Mozilla Data Collective, and for loading them straight into common data tools. It lets a builder check a sample before committing to a full download.",
+   "layer": "data",
+   "layers": [],
+   "tags": [
+    "open-data",
+    "developer-tools",
+    "data-governance"
+   ],
+   "openness": "open-source",
+   "license": "MPL-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026 by the Mozilla-Data-Collective GitHub organisation. It warns of breaking changes while on 0.x versions. Downloading most datasets needs a free platform API key."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Makes licensed, provenance-tracked datasets easy to pull into a project.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11074
+  },
+  {
+   "id": "mozilla-data-collective-language-id",
+   "title": "Text Language Identification with Mozilla Data Collective",
+   "kind": "repo",
+   "url": "https://github.com/Mozilla-Data-Collective/language-id",
+   "links": [],
+   "org": "Mozilla Data Collective",
+   "year": 2026,
+   "summary": "A command-line tool and notebooks for testing how well existing language detectors recognise a given language, and for training a simple detector of your own from a text corpus on the platform. Language detection still fails for most of the world's languages, which affects every filtering and search step built on it.",
+   "layer": "evaluation",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "multilingual",
+    "benchmark",
+    "evaluation",
+    "open-data"
+   ],
+   "openness": "open-source",
+   "license": "MPL-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; created May 2026 and pushed Dec 2026 by the Mozilla-Data-Collective organisation, made for a webinar with Common Crawl. Benchmarks langdetect, GlotLID, NLLB-LID and LLMs on the CommonLID set; needs a free MDC API key for platform data."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Lets people measure whether a tool actually recognises their language before trusting it.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11075
+  },
+  {
+   "id": "mozilla-data-collective-tokenization-bias",
+   "title": "Tokenization Bias: A Hands-On Audit",
+   "kind": "repo",
+   "url": "https://github.com/Mozilla-Data-Collective/tokenization-bias",
+   "links": [],
+   "org": "Mozilla Data Collective",
+   "year": 2026,
+   "summary": "A single notebook that measures how many more pieces of text (tokens) the same meaning costs in languages such as Urdu, Polish or Punjabi than in English. Because AI services charge and limit by tokens, this shows plainly how cost, speed and memory limits fall harder on some languages.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "multilingual",
+    "evaluation",
+    "ethics",
+    "education"
+   ],
+   "openness": "open-source",
+   "license": "MPL-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; created June 29 2026 for a webinar with Spotify. Parts 1 to 4 run locally with open tokenizer libraries (OpenAI's open-source tiktoken library and the public Llama 3 tokenizer, both offline); an optional bonus cell calls Anthropic's token counter. No dependence on OpenAI or Meta servers, so kept."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Makes the hidden language tax in AI pricing visible and measurable.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11076
+  },
+  {
+   "id": "mdc-lost-in-transcription",
+   "title": "Lost in Transcription (code-switching speech recognition challenge)",
+   "kind": "project",
+   "url": "https://competitions.mozilladatacollective.com/competitions/1/lost-in-transcription/",
+   "links": [
+    {
+     "label": "Announcement on LINGUIST List",
+     "url": "https://listserv.linguistlist.org/pipermail/linguist/2026-August/124502.html"
+    },
+    {
+     "label": "2nd place Indonesian-Javanese solution",
+     "url": "https://github.com/enes3774/lost-in-transcription-indonesian-javanese"
+    }
+   ],
+   "org": "Mozilla Data Collective",
+   "year": 2026,
+   "summary": "A completed 2026 competition, run with DrivenData, to build speech recognition for people who mix two languages in one sentence: Spanish-English, Spanish-Nahuatl and Indonesian-Javanese. Its rules kept the data off third-party hosted models and required winning entries to be released as open source.",
+   "layer": "evaluation",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "speech",
+    "multilingual",
+    "benchmark",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the competition page (closed Oct 2 2026, 465 participants, $20,000 in prizes) and the August 2026 announcement. Rules read: open-weight models may run locally, competition data may not be sent to hosted APIs, winning code must be MPL-licensed. Winners are listed on a separate leaderboard page not read."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Shows how to run an open contest that protects community data and returns the results as open code.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11077
+  },
+  {
+   "id": "mdc-mhre-multilingual-humanitarian-response-eval",
+   "title": "Multilingual Humanitarian Response Eval (MHRE)",
+   "kind": "dataset",
+   "url": "https://mozilladatacollective.com/datasets/cmixmkzhk003vnw07a7d2pgns",
+   "links": [
+    {
+     "label": "FAccT 2026 write-up",
+     "url": "https://blog.mozilla.ai/from-evaluation-to-guardrails-what-we-brought-to-acm-facct-2026/"
+    }
+   ],
+   "org": "Taraaz, Respond Crisis Translation, hosted on Mozilla Data Collective",
+   "year": 2025,
+   "summary": "A set of 655 expert-annotated chatbot answers to asylum and migration questions in English paired with Farsi, Arabic, Kurdish-Sorani and Pashto, scored by native-speaker evaluators. It is a reference for checking whether AI answers stay safe and accurate for vulnerable people across languages.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "multilingual",
+    "evaluation",
+    "ethics",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": "CC-BY-NC-SA-4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the dataset page: steward Taraaz, released Dec 2025, non-commercial research only, no training by large AI labs, and no use to remove humans from life-critical interpretation. It falls just before the window but Mozilla.ai presented it at ACM FAccT in June and wrote it up in July 2026; listed under Mozilla Data Collective as the host."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives evaluators a human-scored test of AI advice in high-stakes, non-English settings.",
+   "foundVia": "https://www.linkedin.com/company/mozilla-data-collective/posts/",
+   "savedIndex": 11078
+  },
+  {
+   "id": "fortune-surman-open-source-ai-middle-powers",
+   "title": "Open source AI and the middle powers (Fortune op-ed)",
+   "kind": "guide",
+   "url": "https://fortune.com/2026/06/29/open-source-ai-mozilla-middle-powers-canada-eu-mark-surman/",
+   "links": [],
+   "org": "Mark Surman (Mozilla Foundation)",
+   "year": 2026,
+   "summary": "An opinion piece by Mozilla's president arguing that the real AI question is who controls the infrastructure, and that countries such as Canada and the EU members are turning to open-source AI so that a foreign government or company cannot cut off tools they depend on. It gathers the public policies and figures behind that shift.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "sovereign-ai",
+    "policy",
+    "open-weights",
+    "canada"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Fortune page (June 29 2026, by Mark Surman). It cites Canada's national AI strategy, the EU open-source strategy, the UK Open Source Builder's Fund, a Harvard Business School value estimate and an OpenRouter usage study. May sit behind a soft paywall for some readers."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Frames AI choices as questions of dependence and control, not only capability.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11079
+  },
+  {
+   "id": "mozilla-mila-open-source-ai-foundation-layer",
+   "title": "Mila and Mozilla open source AI foundation layer",
+   "kind": "project",
+   "url": "https://blog.mozilla.org/en/mozilla/mila-canada-open-source-ai-initiative/",
+   "links": [
+    {
+     "label": "Partnership announcement (March 2026)",
+     "url": "https://blog.mozilla.org/en/mozilla/mila-open-source-sovereign-ai/"
+    },
+    {
+     "label": "The Logic coverage",
+     "url": "https://thelogic.co/briefing/mila-and-mozilla-launch-project-to-make-it-easier-to-use-open-source-ai/"
+    }
+   ],
+   "org": "Mozilla and Mila",
+   "year": 2026,
+   "summary": "A Canadian initiative, announced in September 2026, to build an open standard and a self-installable reference AI stack so that institutions can run capable AI on their own machines with access controls built in. The stated aim is to make owning AI as easy as renting it.",
+   "layer": "serving",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "sovereign-ai",
+    "canada",
+    "self-hosted",
+    "local-inference"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "unknown",
+   "maturity": "research",
+   "runsLocally": "unknown",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the Mozilla blog post (Sept 17 2026): Mozilla put in an initial $5 million, Mila leads delivery, Hypertec added $1 million, with Government of Canada support; reference implementations are promised within six months. No code was published yet when checked. Surman is quoted on the earlier March partnership and leads the Mozilla side."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Points to a public, Canadian path for running AI under your own control.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11080
+  },
+  {
+   "id": "mila-iqia-agent-memory-system-card",
+   "title": "Agent Memory System Card (AMS Card)",
+   "kind": "repo",
+   "url": "https://github.com/mila-iqia/agent-memory-system-card",
+   "links": [
+    {
+     "label": "Mozilla blog: Memory should be sovereign, and measurable",
+     "url": "https://blog.mozilla.org/en/mozilla/ams-card-template/"
+    }
+   ],
+   "org": "Mila and Mozilla",
+   "year": 2026,
+   "summary": "A fill-in template, like a model card, for documenting what an AI agent's memory keeps, how it is stored, who can see, edit or delete it, and what evidence backs its claims. It comes with two worked examples and a paper on why memory is its own privacy risk.",
+   "layer": "governance",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "privacy",
+    "governance",
+    "agents",
+    "data-governance"
+   ],
+   "openness": "open-access",
+   "license": "CC-BY-4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README and the Mozilla blog post (Nov 30 2026) announcing it with Mila. Licence CC-BY-4.0 confirmed in repo metadata. The template asks for feedback before wider adoption; one example (MozMem) describes a system that does not exist yet. Attributed to Surman as the head of Mozilla, which co-published it."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives people a checklist for asking what an agent remembers about them and who controls it.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11081
+  },
+  {
+   "id": "milatechtransfer-heams",
+   "title": "HEAMS: Holistic Evaluation of Agent Memory Systems",
+   "kind": "repo",
+   "url": "https://github.com/milatechtransfer/heams",
+   "links": [
+    {
+     "label": "Paper (arXiv)",
+     "url": "https://arxiv.org/html/2611.20144v1"
+    },
+    {
+     "label": "Mozilla blog post",
+     "url": "https://blog.mozilla.org/en/mozilla/ams-card-template/"
+    }
+   ],
+   "org": "Mila with Mozilla",
+   "year": 2026,
+   "summary": "An open test suite that scores AI agent memory systems on more than accuracy: privacy, resistance to planted false memories, whether users can see, edit and delete what is stored, and cost. Results are reported side by side so trade-offs stay visible instead of being hidden in one score.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "evaluation",
+    "benchmark",
+    "privacy",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README and the arXiv paper (Nov 2026, Mila authors plus one Mozilla co-author, CC BY 4.0). Its experiments found strong performance scores can coexist with weak privacy and security. Repo pushed Dec 2026; Apache-2.0 confirmed."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets builders test whether an agent's memory respects users, not just whether it recalls well.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11082
+  },
+  {
+   "id": "mozilla-ai-llamafile",
+   "title": "llamafile",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/llamafile",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://docs.mozilla.ai/llamafile"
+    },
+    {
+     "label": "v0.10.5 release post",
+     "url": "https://blog.mozilla.ai/llamafile-v0-10-5/"
+    },
+    {
+     "label": "Pre-built llamafiles",
+     "url": "https://huggingface.co/mozilla-ai/llamafile_0.10"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "Packages an open AI model and the software to run it into one file that starts on Windows, Mac or Linux with no installation. It also includes whisperfile, a single-file speech-to-text tool.",
+   "layer": "serving",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "local-inference",
+    "open-weights",
+    "self-hosted",
+    "on-device"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, version 0.10 line uses a new build system and an Aug 2026 v0.10.5 release post exists. Project is Apache-2.0 with its llama.cpp and whisper.cpp changes under MIT (GitHub shows NOASSERTION for that reason). Windows runs only files under 4 GB directly. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Puts a working local model in anyone's hands as a single download.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11083
+  },
+  {
+   "id": "mozilla-ai-llamafile-builder",
+   "title": "llamafile Builder",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/llamafile-builder",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A desktop app and command line for assembling your own llamafile: pick a tested model or one already on your machine, choose settings and GPU support, verify downloads, and save the whole build as a shareable recipe.",
+   "layer": "serving",
+   "layers": [
+    "adaptation"
+   ],
+   "tags": [
+    "local-inference",
+    "developer-tools",
+    "open-weights"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Oct 2026. Downloads are checked against SHA256 hashes and builds are saved as JSON recipes. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Lets a non-specialist package a chosen local model for others to run.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11084
+  },
+  {
+   "id": "mozilla-ai-encoderfile",
+   "title": "Encoderfile",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/encoderfile",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "Packages smaller text-understanding models (used for search embeddings, sorting text into categories or spotting names) into one offline program with no Python or network needed. It can run as a command-line tool, a web service or an MCP server for agents.",
+   "layer": "serving",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "local-inference",
+    "on-device",
+    "small-model",
+    "mcp"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Sept 2026, Apache-2.0. Only encoder-only models with ONNX weights are supported, not chat models. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives builders small, offline, auditable models for classification and search.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11085
+  },
+  {
+   "id": "mozilla-ai-any-llm",
+   "title": "any-llm",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/any-llm",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://docs.mozilla.ai/any-llm/"
+    },
+    {
+     "label": "Go version",
+     "url": "https://github.com/mozilla-ai/any-llm-go"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A Python library that lets one piece of code talk to many AI providers (Anthropic, Mistral, Ollama, OpenAI and others), switching by changing one name. It also works with any local server that speaks the common OpenAI-style format.",
+   "layer": "serving",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "llm",
+    "developer-tools",
+    "local-inference"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0, with a Go port (any-llm-go) also active. Multi-provider including local Ollama, so the closed-provider rule does not apply. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Keeps builders free to swap AI providers, including local ones, without rewriting.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11086
+  },
+  {
+   "id": "mozilla-ai-otari",
+   "title": "Otari",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/otari",
+   "links": [
+    {
+     "label": "Launch post",
+     "url": "https://blog.mozilla.ai/otari-own-your-ai-stack/"
+    },
+    {
+     "label": "Hosted service",
+     "url": "https://otari.ai"
+    },
+    {
+     "label": "VS Code extension",
+     "url": "https://github.com/mozilla-ai/otari-vscode"
+    },
+    {
+     "label": "Pi extension",
+     "url": "https://github.com/mozilla-ai/pi-otari"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "An AI gateway you run yourself that sits between your apps or coding agents and many model providers. It keeps provider keys hidden, issues revocable keys per person, checks budgets before spending, logs usage, and can add web search, code execution and safety checks you choose.",
+   "layer": "serving",
+   "layers": [
+    "governance",
+    "evaluation"
+   ],
+   "tags": [
+    "self-hosted",
+    "governance",
+    "security",
+    "coding-agents"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0, runs from one Docker command. A hosted version at otari.ai has paid subscriptions; self-hosting is free. Multi-provider, so kept. VS Code and Pi extensions are separate repos. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Gives teams one place to control, budget and audit every AI call their tools make.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11087
+  },
+  {
+   "id": "mozilla-ai-warden",
+   "title": "Warden",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/warden",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A plug-in for the Otari gateway that checks what a coding agent actually did against rules a project writes down once. It can block a banned command before it runs and send a failed turn back to the agent with the reasons, so the person is not the only line of review.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "security",
+    "governance",
+    "agent-harness"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; created Sept 2026, pushed Dec 2026, Apache-2.0. Four of its five gate types are fixed rule checks; the fifth asks a model through Otari or the Claude Code login. Works with Claude Code hooks; no OpenAI dependence. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Turns a team's rules into automatic checks on an agent's work before it lands.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11088
+  },
+  {
+   "id": "mozilla-ai-cq",
+   "title": "cq",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/cq",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://docs.mozilla.ai/cq"
+    },
+    {
+     "label": "Hosted exchange",
+     "url": "https://cq.exchange"
+    },
+    {
+     "label": "Launch post",
+     "url": "https://blog.mozilla.ai/cq-exchange-agents-without-borders"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "An open standard and tool that lets coding agents save short lessons (for example an undocumented workaround) and look them up before retrying, so agents stop repeating each other's failures. Lessons stay on your machine unless you point them to a shared server you run or Mozilla.ai's hosted pool.",
+   "layer": "agents",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "agents",
+    "coding-agents",
+    "agent-skills",
+    "mcp"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README (status 0.x, breaking changes expected) and the cq exchange launch post (May 2026, updated June). Supports Claude, Codex, Copilot, Cursor, OpenCode and Pi; proposals can be reviewed by a person before they are shared. Pushed Dec 2026. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lets agents learn from earlier mistakes while keeping a person in the review loop.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11089
+  },
+  {
+   "id": "mozilla-ai-mcpd",
+   "title": "mcpd",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/mcpd",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://docs.mozilla.ai/mcpd"
+    },
+    {
+     "label": "Proxy for IDEs",
+     "url": "https://github.com/mozilla-ai/mcpd-proxy"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A small background service that starts and manages the MCP tool servers an agent needs from one plain configuration file, injects secrets, and exposes them as simple web addresses. The same setup works on a laptop and in the cloud.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "mcp",
+    "agents",
+    "developer-tools",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0, with SDKs, a proxy for editors and plug-in kits in several languages also active. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Makes an agent's toolset declared, repeatable and easy to inspect.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11090
+  },
+  {
+   "id": "mozilla-ai-tinyagent",
+   "title": "tinyagent",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/tinyagent",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A minimal Python agent framework whose core loop is short enough to read in one sitting, with built-in tracing of each model and tool call, token and cost counts, MCP tools, and hooks for safety checks or cancelling a run.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agents",
+    "agent-harness",
+    "mcp",
+    "education"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; created April 2026, pushed Dec 2026, Apache-2.0. Built on any-llm so it is not tied to one provider. It replaces any-agent for new projects. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Shows plainly what an agent loop is, so people can understand and trace what it does.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11091
+  },
+  {
+   "id": "mozilla-ai-any-agent",
+   "title": "any-agent",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/any-agent",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "One interface for running and comparing agents built with different frameworks (Google ADK, LangChain, LlamaIndex, smolagents, OpenAI Agents SDK and others), with shared tracing and evaluation cookbooks.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "evaluation",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, now in soft deprecation in favour of tinyagent but kept for cross-framework comparison. Supports many model providers, so the closed-provider rule does not apply. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Lets builders compare agent frameworks on the same task before committing to one.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11092
+  },
+  {
+   "id": "mozilla-ai-agent-cpp",
+   "title": "agent.cpp",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/agent.cpp",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "Building blocks in C++ for agents that run small models entirely on your own machine, with examples for memory, multi-agent delegation, forcing output into a fixed format, tracing, and asking a person before running shell commands.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "agents",
+    "local-inference",
+    "small-model",
+    "on-device"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, MIT. Designed only for local models through llama.cpp; it does not call hosted APIs. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows how to build useful agents on small local models with human approval steps.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11093
+  },
+  {
+   "id": "mozilla-ai-any-guardrail",
+   "title": "any-guardrail",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/any-guardrail",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://docs.mozilla.ai/any-guardrail"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "One interface for many safety-check models that screen what goes into and out of an AI system, such as jailbreak attempts or harmful content. Every check returns the same verdict and score, so teams can swap and compare them.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "security",
+    "evaluation",
+    "governance"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0. Supports both small classifier models that run locally and larger model-based judges. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets teams test and swap safety checks instead of trusting one blindly.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11094
+  },
+  {
+   "id": "mozilla-ai-aissert",
+   "title": "AIssert",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/aissert",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A lightweight testing toolkit, with a pytest plug-in and command line, for checking that an AI application's generated answers behave as expected, including basic security tests.",
+   "layer": "evaluation",
+   "layers": [],
+   "tags": [
+    "evaluation",
+    "security",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "MPL-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README, which is brief; pushed July 2026, MPL-2.0. Early-stage monorepo with an example QA bot. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Brings ordinary software testing habits to AI outputs.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11095
+  },
+  {
+   "id": "mozilla-ai-document-to-podcast",
+   "title": "Document-to-podcast",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/document-to-podcast",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A worked example that turns a document into a two-voice audio conversation using only open models running on an ordinary computer, with no external API calls or graphics card required.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "local-inference",
+    "voice",
+    "education",
+    "privacy"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0. One of Mozilla.ai's Blueprints, meant to be read and customised. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Teaches how to chain local text and voice models into a private pipeline.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11096
+  },
+  {
+   "id": "mozilla-ai-byota",
+   "title": "Build Your Own Timeline Algorithm",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/byota",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A worked example for ranking and mapping your own Mastodon timeline with a local model, so the order of posts serves your purposes rather than a platform's engagement goals. It runs as a demo without an account.",
+   "layer": "applications",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "local-inference",
+    "privacy",
+    "community-governance",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Nov 2026, Apache-2.0, uses llamafile for local embeddings and Mastodon.py. Marked experimental. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows people they can own the algorithm that decides what they see.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11097
+  },
+  {
+   "id": "mozilla-ai-clawbolt",
+   "title": "Clawbolt",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/clawbolt",
+   "links": [
+    {
+     "label": "User guide",
+     "url": "https://clawbolt.ai/docs"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A text-message assistant for trades businesses that keeps client records, describes job-site photos, files documents and drafts estimates, reached over SMS, iMessage or Telegram with no app to learn.",
+   "layer": "applications",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "self-hosted",
+    "llm"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README and .env.example; pushed Sept 2026, Apache-2.0. The model can be any provider any-llm supports, including a local LM Studio address, so the closed-provider rule does not apply. QuickBooks and Google Calendar links are marked experimental; a hosted version exists at clawbolt.ai. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Shows an agent built around how tradespeople already work, by text.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11098
+  },
+  {
+   "id": "mozilla-ai-apron-tools",
+   "title": "apron-tools",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/apron-tools",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "Ready-made, curated tool definitions that let agents call common service APIs, each mapped to the exact permissions (OAuth scopes) it needs, so builders can see and limit what an agent is allowed to do.",
+   "layer": "agents",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "agents",
+    "security",
+    "mcp",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; pushed Dec 2026, Apache-2.0. Sister libraries handle OAuth, SCIM and SAML. Definitions can be served as MCP or plain functions. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Makes the permissions behind each agent tool explicit before it is granted.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11099
+  },
+  {
+   "id": "mozilla-ai-know-your-docs-starter-kit",
+   "title": "Know Your Docs starter kit",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/know-your-docs-starter-kit",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A hackathon kit with a working local search-and-answer pipeline over your own documents, exposed as an agent tool through mcpd, which participants extend with web search and routing.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "local-inference",
+    "mcp",
+    "education",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; created May 2026, pushed Aug 2026. No licence file is stated. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches the basics of private document search for agents by building it.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11100
+  },
+  {
+   "id": "mozilla-ai-otari-fight-night",
+   "title": "Otari Fight Night",
+   "kind": "repo",
+   "url": "https://github.com/mozilla-ai/otari-fight-night",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A hackathon kit where two pipelines of small local models compete to clean a deliberately messy spreadsheet through a local Otari gateway, graded by a referee script. Participants tune which model does which step and their prompts.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "local-inference",
+    "evaluation",
+    "education",
+    "small-model"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README; the jam ran Nov 25 to Dec 2 2026 with local Ollama models; Apache-2.0. Includes an AGENTS.md telling coding agents what they may edit. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches how to measure small local models on a real chore instead of guessing.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11101
+  },
+  {
+   "id": "mozilla-ai-exp-llama-benchy",
+   "title": "Benchmarking local LLM servers (report and runner)",
+   "kind": "guide",
+   "url": "https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/",
+   "links": [
+    {
+     "label": "Runner code",
+     "url": "https://github.com/mozilla-ai/exp-llama-benchy"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "Mozilla.ai's September 2026 comparison of four ways to run models on your own machine (llama.cpp, llamafile, LM Studio, Ollama) on a Mac, an NVIDIA server and a Steam Deck, with the open runner used to repeat it.",
+   "layer": "evaluation",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "local-inference",
+    "benchmark",
+    "evaluation"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the blog post (Sept 17 2026, Davide Eynard and Anushri Gupta) and the exp-llama-benchy README, which includes a re-run runbook. Key finding read: build settings mattered more than the choice of server. Only Qwen models were tested. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows that how a local server is built can matter more than which one you pick.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11102
+  },
+  {
+   "id": "mozilla-ai-who-searches-the-web-for-your-agent",
+   "title": "Who searches the web for your agent?",
+   "kind": "guide",
+   "url": "https://blog.mozilla.ai/who-searches-the-web-for-your-agent/",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "An Oct 2026 essay showing that major AI providers and popular local tools mostly do not say which search engine their agents use, and that data-retention promises may not cover those searches. It argues search should be a component you choose and log.",
+   "layer": "governance",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "privacy",
+    "agents",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post (David de la Iglesia Castro and Davide Eynard, Oct 19 2026). It is partly a pitch for Otari; the factual claims are about public documentation of Anthropic, OpenAI, Google, Ollama and Claude Code. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Prompts people to ask where an agent's web searches go and who sees them.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11103
+  },
+  {
+   "id": "mozilla-ai-frontier-labs-developer-lock-in",
+   "title": "How Frontier Labs Are Building Subtle Developer Lock-In",
+   "kind": "guide",
+   "url": "https://blog.mozilla.ai/how-frontier-labs-are-building-subtle-developer-lock-in/",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A July 2026 essay on four quiet ways hosted AI providers tie builders in: hidden reasoning state, conversations held on the provider's servers, coding tools tuned to their own harness, and memory you cannot export. It argues for keeping your own record of state.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "sovereign-ai",
+    "agents",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post (David de la Iglesia Castro, July 30 2026). Cites an OpenAI ARC-AGI-3 post on reasoning persistence; ends by presenting Otari as one answer. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps builders spot dependence on a provider before it becomes costly to leave.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11104
+  },
+  {
+   "id": "mozilla-ai-open-models-ready-apis-not",
+   "title": "Open Models are ready for agents. Their APIs are not.",
+   "kind": "guide",
+   "url": "https://blog.mozilla.ai/open-models-are-ready-for-agents-their-apis-are-not/",
+   "links": [
+    {
+     "label": "Building the Missing Half",
+     "url": "https://blog.mozilla.ai/building-the-missing-half/"
+    }
+   ],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A July 2026 field report from moving a working agent product from hosted models to an open model: plain chat worked, but streaming tool calls, web search, file handling, caching and usage reporting broke. A follow-up, Building the Missing Half, describes closing those gaps in a shared gateway.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "open-weights",
+    "agents",
+    "developer-tools"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read both posts (July 14 and Oct 13 2026, David de la Iglesia Castro). Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lists the hidden work of switching an agent to an open model, before you start.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11105
+  },
+  {
+   "id": "mozilla-ai-plug-open-weight-model-into-coding-agent",
+   "title": "How to plug an open-weight model into your coding agent",
+   "kind": "guide",
+   "url": "https://blog.mozilla.ai/how-to-plug-an-open-weight-model-into-your-coding-agent/",
+   "links": [],
+   "org": "Mozilla.ai",
+   "year": 2026,
+   "summary": "A Nov 2026 walkthrough for pointing Claude Code or Pi at open-weight models through Otari, adding web search, and comparing the run against a frontier model using the per-request logs.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "coding-agents",
+    "open-weights",
+    "agent-harness"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post (David de la Iglesia Castro, Nov 12 2026). It uses the hosted otari.ai in its steps, but notes self-hosting; the comparison rests on one small task. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches how to try an open model inside an existing coding agent and check the result.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11106
+  },
+  {
+   "id": "pakzad-guardrailing-in-context",
+   "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+   "kind": "paper",
+   "url": "https://arxiv.org/pdf/2612.02844",
+   "links": [
+    {
+     "label": "Code and data",
+     "url": "https://github.com/royapakzad/guardrail_agentic"
+    },
+    {
+     "label": "FAccT 2026 tutorial write-up",
+     "url": "https://blog.mozilla.ai/from-evaluation-to-guardrails-what-we-brought-to-acm-facct-2026/"
+    },
+    {
+     "label": "Earlier humanitarian guardrail study",
+     "url": "https://blog.mozilla.ai/evaluating-multilingual-context-aware-guardrails-evidence-from-a-humanitarian-llm-use-case/"
+    }
+   ],
+   "org": "Roya Pakzad, Daniel Nissani and co-authors (Taraaz, Mozilla.ai)",
+   "year": 2026,
+   "summary": "A study of AI safety checks in humanitarian, financial and phishing scenarios in English, Spanish and Farsi. Checks written for the specific setting beat generic safety policies, and letting the checker search the web brought its verdicts closer to human experts.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "evaluation",
+    "multilingual",
+    "security",
+    "ethics"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv PDF and the July 2026 Mozilla.ai write-up of the ACM FAccT tutorial by the same authors. The toolkit's default run uses an OpenAI assistant and an Anthropic judge, but providers are switchable flags; the paper itself is kept as research. Licence not stated. Attributed to Mark Surman because Mozilla.ai is part of the Mozilla portfolio he leads as Mozilla Foundation president; nothing shows he wrote it, and no evidence ties it to Liv Erickson or Jacob Ervin."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that safety checks must be tested in the language and context where they will be used.",
+   "foundVia": "https://www.linkedin.com/in/msurman/",
+   "savedIndex": 11107
+  },
+  {
+   "id": "forward-future-scarlet",
+   "title": "Scarlet",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/scarlet",
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://forwardfuture.com/scarlet"
+    },
+    {
+     "label": "Releases",
+     "url": "https://github.com/Forward-Future/scarlet-releases"
+    }
+   ],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A desktop video editor where you describe an edit in plain words, then compare each proposed cut with the original and keep, revise or reject it one moment at a time. It transcribes footage on your own computer and flags judgment calls, unclear image rights and unverified playback for you to review.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "video",
+    "agents",
+    "local-inference",
+    "agent-skills"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, created Nov 2026 and pushed Dec 22 2026. Editing works through Claude Code, Codex, Gemini, OpenCode, Ollama, LM Studio, OpenRouter or Anthropic-compatible endpoints, so it does not depend on OpenAI; Whisper transcription runs locally. Packaged builds send anonymous usage reports by default, which can be switched off. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lets a person direct a video edit in words while reviewing every change before it is kept.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11108
+  },
+  {
+   "id": "forward-future-folio",
+   "title": "Folio",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/folio",
+   "links": [
+    {
+     "label": "Releases",
+     "url": "https://github.com/Forward-Future/folio-releases"
+    }
+   ],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A free PDF reader for Windows, macOS and Linux for highlighting, notes and signatures, with an optional Ask AI panel that answers questions about a document and cites the pages it drew from. It needs no Folio account.",
+   "layer": "interface",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "llm",
+    "privacy",
+    "local-inference",
+    "design"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, created Oct 2026, pushed Dec 18 2026. Ask AI is optional and can use a ChatGPT plan, Claude Code, Gemini, OpenRouter or any OpenAI-compatible endpoint, including a local Ollama server, so OpenAI is one option among several. The README itself warns that answers can be wrong and tells readers to check the cited pages. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Puts document questions next to page citations, so the reader checks the source before trusting an answer.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11109
+  },
+  {
+   "id": "forward-future-relay",
+   "title": "Relay",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/relay",
+   "links": [],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "An agent skill for coding tools that splits one task into planning by a strong model, execution by a faster cheaper model, and review by a separate strong model. It announces which model takes each role and stops if it cannot confirm that the model it asked for is really the one doing the work.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agent-skills",
+    "coding-agents",
+    "agent-harness",
+    "decision-making"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, created Jul 2026, last pushed Jul 22 2026. Model-agnostic: it uses whatever models the host coding tool (Codex, Cursor, Claude Code) exposes and makes no direct provider calls. Deployment is kept as a separate authorized step. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows how to route work by cost and capability while keeping review independent of the executor.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11110
+  },
+  {
+   "id": "forward-future-deploybot",
+   "title": "DeployBot",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/DeployBot",
+   "links": [],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A merge queue for code written by AI agents: agents prepare and review pull requests, but nothing merges until the person types the word deploy. It records who approved what in GitHub labels and comments and pauses after failures.",
+   "layer": "agents",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "coding-agents",
+    "mcp",
+    "security",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, created Jun 20 2026, pushed Jun 27 2026 (inside the window). Described as provider-neutral, working with Codex, Claude Code, Cursor or any MCP client. Its security section advises protecting the main branch with GitHub rules it cannot bypass and never running pull-request code in the privileged job. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Keeps the final merge decision with a person while agents do the preparation.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11111
+  },
+  {
+   "id": "forward-future-device-monitor",
+   "title": "Device Monitor",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/device-monitor",
+   "links": [],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A dashboard app that shows processor, graphics card, memory, temperature and power use for every machine you own in one window, including which AI models are loaded in Ollama or ComfyUI and which coding-agent sessions are using resources.",
+   "layer": "compute",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, created Oct 2026, pushed Dec 18 2026. Runs on your own network, optionally over Tailscale; the README notes that dashboard viewers can see agent task names, so access should be shared with care. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Helps people running local AI see what their own hardware is doing and what it costs in power.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11112
+  },
+  {
+   "id": "forward-future-alexs-davinci-editing-skills",
+   "title": "Alex's DaVinci Editing Skills",
+   "kind": "repo",
+   "url": "https://github.com/Forward-Future/alexs-davinci-editing-skills",
+   "links": [
+    {
+     "label": "Demos",
+     "url": "https://forwardfuture.com/alexs-davinci-editing-skills"
+    }
+   ],
+   "org": "Alex (@The_Alex), shared by Forward Future",
+   "year": 2026,
+   "summary": "Seven instruction files that teach an AI agent how to clean dialogue, make a first cut, smooth audio joins, edit interviews and screen recordings, and render final files in DaVinci Resolve. They tell the agent to inspect the project and save a recoverable copy before editing, and say sound must be checked by listening.",
+   "layer": "agents",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "agent-skills",
+    "video"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, updated Oct 29 2026. Written by Alex (@The_Alex) and published by Forward Future; the skills need a separate DaVinci Resolve connection the user sets up. The README says editing in a fresh environment has not been verified. Connected to Matthew Berman because Forward Future is his company; foundVia uses his LinkedIn URL for all Forward Future work, including repos he also starred."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Captures an expert editor's craft as reusable steps an agent can follow and a person can audit.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11113
+  },
+  {
+   "id": "forward-future-prompt-guide-agent-era",
+   "title": "Humanity's Last Prompt Engineering Guide: Built for the Agent Era",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/p/humanity-s-last-prompt-engineering-guide-built-for-the-agent-era",
+   "links": [],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A free guide to writing instructions for reasoning models and agents: state the goal, context, limits, output and what counts as done, name where the true sources are, set what the agent may do without asking, and ask for an honest report of what was skipped.",
+   "layer": "interface",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "agents",
+    "llm",
+    "education"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the guide page on forwardfuture.com (Oct 2026 edition). No paywall or sign-up shown on the page; author not named. Published by Berman's company Forward Future and featured on its home page."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches people to brief an agent with clear permissions and a definition of done.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11114
+  },
+  {
+   "id": "forward-future-personal-ai-benchmark-guide",
+   "title": "A Guide to Figuring Out Which AI Is Right for Your Work",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/stop-paying-for-the-wrong-ai-a-guide-to-figuring-out-which-ai-is-right-for-your-work",
+   "links": [
+    {
+     "label": "Newsletter copy",
+     "url": "https://briefing.forwardfuture.ai/p/stop-paying-for-the-wrong-ai-a-guide-to-figuring-out-which-ai-is-right-for-your-work"
+    }
+   ],
+   "org": "Forward Future (Nick Wentz)",
+   "year": 2026,
+   "summary": "A step-by-step method for testing AI tools on your own real tasks instead of public leaderboards: pick five representative tasks, weight them, score results, flag serious failures such as invented sources, and count total time to a usable result before deciding which subscriptions to keep.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "evaluation",
+    "decision-making",
+    "benchmark"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on briefing.forwardfuture.ai, dated Dec 14 2026, by Nick Wentz in Berman's Forward Future newsletter. The article text is free; an interactive benchmark tool it mentions is for paid members only."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Gives people a fair way to judge AI tools against the work they actually do.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11115
+  },
+  {
+   "id": "forward-future-ai-cybersecurity-guide",
+   "title": "Cybersecurity in the Age of AI: What's at Risk and How to Stay Safe",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/cybersecurity-in-the-age-of-ai-what-s-at-risk-and-how-to-stay-safe",
+   "links": [
+    {
+     "label": "Newsletter copy",
+     "url": "https://briefing.forwardfuture.ai/p/cybersecurity-in-the-age-of-ai-what-s-at-risk-and-how-to-stay-safe"
+    },
+    {
+     "label": "CISA ransomware guide",
+     "url": "https://www.cisa.gov/stopransomware/ransomware-guide"
+    }
+   ],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A plain report on how AI makes phishing, voice-clone scams and software exploits cheaper, with checklists for businesses and individuals before and after an attack, from patching known flaws and using passkeys to agreeing a family code word.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "security",
+    "privacy",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on briefing.forwardfuture.ai, dated Dec 7 2026, no paywall on the text. It cites public sources including CISA, NSA, IBM, Verizon and an arXiv phishing study; I did not check its statistics against those sources. Published by Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps people and small teams defend against AI-assisted scams and attacks.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11116
+  },
+  {
+   "id": "forward-future-build-the-loop-not-the-agent",
+   "title": "Build the Loop, Not the Agent",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/build-the-loop-not-the-agent",
+   "links": [],
+   "org": "Forward Future (guest authors Ethan Wang and Namrata Ganatra)",
+   "year": 2026,
+   "summary": "An essay arguing that teams should invest in the testing and review process that lets them rebuild an agent quickly whenever a better model arrives, staff evaluation at least as heavily as building, and ship a rough complete version before adding abstractions.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "evaluation",
+    "agents",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on forwardfuture.com, dated Jun 23 2026, free on the page. Guest essay published in Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shifts attention from one agent to the evaluation habit that keeps agents good over time.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11117
+  },
+  {
+   "id": "forward-future-prompting-new-rules",
+   "title": "Does Prompting Still Matter? The New Rules for Getting What You Want From AI",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/does-prompting-still-matter-the-new-rules-for-getting-what-you-want-from-ai",
+   "links": [
+    {
+     "label": "Newsletter copy",
+     "url": "https://briefing.forwardfuture.ai/p/does-prompting-still-matter-the-new-rules-for-getting-what-you-want-from-ai"
+    }
+   ],
+   "org": "Forward Future (Nick Wentz)",
+   "year": 2026,
+   "summary": "A guide arguing that old prompt tricks such as expert personas and telling a model to think step by step matter less with reasoning models, while framing the problem, giving context and judging the output matter more.",
+   "layer": "interface",
+   "layers": [],
+   "tags": [
+    "llm",
+    "education",
+    "reasoning"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the article on briefing.forwardfuture.ai, dated Oct 29 2026, by Nick Wentz. Most of it is free; one section on how much freedom to give the model is for paid subscribers. Published by Berman's Forward Future newsletter."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Updates prompting habits for reasoning models toward context and clear success criteria.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11118
+  },
+  {
+   "id": "forward-future-coding-agent-fleets",
+   "title": "The New Coding Agents Problem: They Don't Work Together",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/the-new-coding-agents-problem-they-don-t-work-together",
+   "links": [],
+   "org": "Forward Future (guest author Zach Lloyd, Warp)",
+   "year": 2026,
+   "summary": "An essay on what happens when a team uses several different coding agents at once: activity is hard to see in one place, permissions and secrets are managed unevenly, memory does not carry across tools, and costs are hard to forecast. It also lists the benefits of not depending on one vendor.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "security",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on forwardfuture.com, dated Jul 7 2026, free on the page. Guest essay by the CEO of Warp, which sells a related product, published in Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Names the oversight gaps that appear when many agents from many vendors work on one codebase.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11119
+  },
+  {
+   "id": "forward-future-adapt-product-for-agent-users",
+   "title": "How To Adapt Your Product for AI Agent Users",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/how-to-adapt-your-product-for-ai-agent-users",
+   "links": [],
+   "org": "Forward Future (guest author Till Dohmen, MotherDuck)",
+   "year": 2026,
+   "summary": "Practical advice for making a product usable by AI agents as well as people: offer MCP or skill files, serve plain-text documentation to agents, write task-level guides, plan for bursts of parallel requests, and test the product by running an agent through it.",
+   "layer": "agents",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "mcp",
+    "agent-skills",
+    "developer-tools"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on forwardfuture.com, dated Jul 22 2026, free on the page. Guest essay published in Berman's Forward Future newsletter."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Shows builders how to make their tools legible and safe for agents to use.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11120
+  },
+  {
+   "id": "forward-future-chatbot-file-on-you",
+   "title": "Your Chatbot Has a File on You. Three Prompts Will Show You What's in It.",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/your-chatbot-has-a-file-on-you-three-prompts-will-show-you-what-s-in-it",
+   "links": [],
+   "org": "Forward Future (Nick Wentz)",
+   "year": 2026,
+   "summary": "A short guide with three questions you can ask a chatbot to see what it has inferred about you from past conversations, and where to switch memory off in ChatGPT and Gemini, noting that switching off may not erase what was already inferred.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "privacy",
+    "consent",
+    "llm"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on forwardfuture.com, dated Jul 24 2026, free on the page. Published in Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets people see and limit what assistants remember about them.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11121
+  },
+  {
+   "id": "forward-future-gpus-scarce-and-idle",
+   "title": "Why GPUs Are Scarce and Idle at the Same Time",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/why-gpus-are-scarce-and-idle-at-the-same-time",
+   "links": [
+    {
+     "label": "Llama 3 paper",
+     "url": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+     "label": "MegaScale paper",
+     "url": "https://www.usenix.org/conference/nsdi24/presentation/jiang-ziheng"
+    }
+   ],
+   "org": "Forward Future (guest author Wayne Nelms, Ornn)",
+   "year": 2026,
+   "summary": "An explainer on why AI computing capacity can be short and wasted at once: idle hours sit under other people's contracts or in the wrong place, and busy chips spend time waiting. It recommends measuring allocation, use and real efficiency separately before buying more.",
+   "layer": "compute",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "decision-making",
+    "sovereign-ai"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the full article on forwardfuture.com, dated Dec 3 2026, free on the page. Guest author runs a company building GPU compute markets, so the market recommendations carry that interest. Published in Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps people question compute shortages by measuring how existing hardware is used.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11122
+  },
+  {
+   "id": "forward-future-ai-layoff-tracker",
+   "title": "AI Layoff Tracker",
+   "kind": "dataset",
+   "url": "https://forwardfuture.com/m/ai-layoff-tracker",
+   "links": [],
+   "org": "Forward Future",
+   "year": 2026,
+   "summary": "A public, searchable record of job cuts where a company, a filing or credible reporting cited AI as a factor, with each entry linked to its source and labelled as company-stated or press-attributed. It says plainly that entries are not proof AI alone caused the cuts.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "policy",
+    "open-data",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the tracker page on forwardfuture.com, last reviewed Jul 26 2026. No licence or download option stated; the table loaded only as placeholders in my read, so I could not count entries. Made by Berman's company and linked from its home page."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Separates claimed from reported AI job losses, each tied to a source.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11123
+  },
+  {
+   "id": "forward-future-disposable-app",
+   "title": "The Disposable App: How I Use Claude to Build Software on Demand",
+   "kind": "guide",
+   "url": "https://forwardfuture.com/newsletter/originals/the-disposable-app-how-i-use-claude-to-build-software-on-demand",
+   "links": [
+    {
+     "label": "Newsletter copy",
+     "url": "https://briefing.forwardfuture.ai/p/the-disposable-app-how-i-use-claude-to-build-software-on-demand"
+    }
+   ],
+   "org": "Forward Future (Nick Wentz)",
+   "year": 2026,
+   "summary": "A tutorial on asking an AI assistant to build a small single-use app for one decision, such as a deal pricing calculator, then checking it with sample data before relying on it and retiring it afterwards. It warns not to share internal costs with the other side.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "education",
+    "decision-making",
+    "llm"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the article on briefing.forwardfuture.ai, dated Dec 7 2026, by Nick Wentz. The method and the first example are free; the second example is for paid subscribers. Published in Berman's Forward Future newsletter."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches a quick test for when a throwaway app beats a spreadsheet, and to validate it first.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11124
+  },
+  {
+   "id": "forward-future-software-to-silicon-agent-security",
+   "title": "From Software to Silicon: Scaling Agentic AI Security",
+   "kind": "guide",
+   "url": "https://briefing.forwardfuture.ai/p/from-software-to-silicon-scaling-agentic-ai-security",
+   "links": [
+    {
+     "label": "NVIDIA agent safety blog",
+     "url": "https://developer.nvidia.com/blog/nvidia-open-agent-safety-platform-a-reference-for-continuous-in-silicon-agent-monitoring/"
+    }
+   ],
+   "org": "Forward Future (Aleksandar Kostovic)",
+   "year": 2026,
+   "summary": "A deep dive arguing that a model's own safety training is not enough to contain autonomous agents, and that controls are needed at every layer: the model, a sandbox around it, the harness that runs it, and the hardware.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "security",
+    "agent-harness",
+    "agents"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the article on briefing.forwardfuture.ai, dated Oct 28 2026. The free part covers the model and sandbox layers; the rest is for paid subscribers. It uses NVIDIA OpenShell, already in the library, as its example. Published in Berman's Forward Future newsletter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Explains why agent safety needs layered containment rather than trust in the model.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11125
+  },
+  {
+   "id": "aie-2026-state-of-the-union-why-local",
+   "title": "State of the Union: Why Local, Why Now (AI Engineer World's Fair 2026 panel)",
+   "kind": "guide",
+   "url": "https://www.ai.engineer/talks/KB41dTlX1Uc-state-union-why-local-why-now",
+   "links": [
+    {
+     "label": "Video",
+     "url": "https://www.youtube.com/watch?v=KB41dTlX1Uc"
+    }
+   ],
+   "org": "AI Engineer World's Fair (panel with NVIDIA, EXO Labs, Forward Future, Osmantic, Roboflow)",
+   "year": 2026,
+   "summary": "A 44-minute panel on running AI on your own hardware: why always-on agents make privacy, cost and control pressing, why a model that fits in memory may still be too slow, and how a large model can plan while small local models do the subtasks.",
+   "layer": "serving",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "small-model",
+    "privacy"
+   ],
+   "openness": "open-access",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the talk page on ai.engineer, which lists Matthew Berman of Forward Future as a panellist at the World's Fair (Jun 29 to Jul 2 2026, San Francisco). I read the page summary, not the full video; one performance figure from the panel was not defined and is unverified."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lays out when local AI makes sense and what still makes it hard.",
+   "foundVia": "https://www.linkedin.com/in/matthewberman/",
+   "savedIndex": 11126
+  },
+  {
+   "id": "tinyhumansai-openhuman",
+   "title": "OpenHuman",
+   "kind": "repo",
+   "url": "https://github.com/tinyhumansai/openhuman",
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://tinyhumans.gitbook.io/openhuman/"
+    },
+    {
+     "label": "Benchmarks",
+     "url": "https://github.com/tinyhumansai/openhuman-benchmarks"
+    }
+   ],
+   "org": "tinyhumans",
+   "year": 2026,
+   "summary": "An open-source agent program, offered as a desktop app and a Rust library, built to run many agents cheaply on a small server. It keeps prompts short, picks relevant memory with citations before each turn, and has an approval gate, sandboxing and a local-only privacy mode.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "agent-harness",
+    "agents",
+    "local-inference",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": "GPL-3.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: GPL-3.0 licence confirmed, pushed Dec 15 2026, labelled early beta. Works with local models through Ollama, LM Studio or MLX and with 26 cloud providers by your own key, so it does not depend on OpenAI. Its speed and cost comparisons are the makers' own published benchmarks. Found in Matthew Berman's recent GitHub stars."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Gives a lean, self-hostable agent runner with built-in approval and privacy controls.",
+   "foundVia": "https://github.com/mberman84?tab=stars",
+   "savedIndex": 11127
+  },
+  {
+   "id": "rohitg00-agentmemory",
+   "title": "AgentMemory",
+   "kind": "repo",
+   "url": "https://github.com/rohitg00/agentmemory",
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://www.agent-memory.dev/"
+    },
+    {
+     "label": "Benchmarks",
+     "url": "https://www.agent-memory.dev/benchmarks"
+    }
+   ],
+   "org": "Rohit Ghumare",
+   "year": 2026,
+   "summary": "A memory store for AI coding agents that keeps project decisions and history on your own computer, so a choice recorded in one tool can be recalled in another. Keyword search works with no account or AI key, and meaning-based search can run on a small local model.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "mcp",
+    "local-inference",
+    "privacy"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: Apache-2.0 licence confirmed, pushed Dec 21 2026. Works with Claude Code, Codex and many other agents over MCP; no provider is required. It publishes its retrieval benchmark methods, data and limitations, which are the maker's own tests. Found in Matthew Berman's recent GitHub stars."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lets agents remember past decisions locally, with sources a person can inspect.",
+   "foundVia": "https://github.com/mberman84?tab=stars",
+   "savedIndex": 11128
+  },
+  {
+   "id": "garrytan-gstack",
+   "title": "gstack",
+   "kind": "repo",
+   "url": "https://github.com/garrytan/gstack",
+   "links": [
+    {
+     "label": "Evals",
+     "url": "https://github.com/garrytan/gstack-evals"
+    }
+   ],
+   "org": "Garry Tan",
+   "year": 2026,
+   "summary": "A set of review, testing and shipping commands for coding agents, plus a guard that catches destructive shell commands. It publishes controlled tests against the same model without the skills, including losses, and removes skills that do not beat the plain model.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "agent-skills",
+    "evaluation",
+    "security"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, pushed Dec 22 2026. Works in Claude Code, Codex CLI and other agents; optional second-model review uses whichever other agent you are signed in to. Telemetry is off unless you opt in. Its measured results are its own studies with stated caveats. Found in Matthew Berman's recent GitHub stars."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Shows how to check whether agent add-ons really help, and drops the ones that do not.",
+   "foundVia": "https://github.com/mberman84?tab=stars",
+   "savedIndex": 11129
+  },
+  {
+   "id": "garrytan-gstack-evals",
+   "title": "gstack-evals",
+   "kind": "repo",
+   "url": "https://github.com/garrytan/gstack-evals",
+   "links": [
+    {
+     "label": "gstack",
+     "url": "https://github.com/garrytan/gstack"
+    }
+   ],
+   "org": "Garry Tan",
+   "year": 2026,
+   "summary": "A public research journal of preregistered tests of gstack's agent skills, with frozen results, corrections and losses. It records findings such as smaller patches fixing fewer bugs and better bug recall coming with more false alarms.",
+   "layer": "evaluation",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "evaluation",
+    "benchmark",
+    "coding-agents"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, pushed Dec 20 2026. Linked from gstack, which Matthew Berman starred; I found it through that repo, not through his stars list directly."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "A worked example of honest, preregistered evaluation of AI tooling, losses included.",
+   "foundVia": "https://github.com/mberman84?tab=stars",
+   "savedIndex": 11130
+  },
+  {
+   "id": "nazirlouis-ada-jarvis-public",
+   "title": "Ada Jarvis",
+   "kind": "repo",
+   "url": "https://github.com/nazirlouis/ada-jarvis-public",
+   "links": [],
+   "org": "Naz Louis",
+   "year": 2026,
+   "summary": "A voice-driven design workspace for a Raspberry Pi 5: talk through an idea, save a project brief and plan, keep files and a parts inventory, and optionally produce 3D models for printing. Projects and files work by mouse without any AI key.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "voice",
+    "robotics",
+    "design",
+    "on-device"
+   ],
+   "openness": "open-source",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub, pushed Nov 18 2026; no licence file or statement seen. Voice and design features need a Google Gemini key (Google is allowed); hand tracking runs locally. The README warns the server has no login and should stay on the local machine. Made by nazirlouis."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Shows a maker how a voice assistant can keep design projects, files and parts in one place.",
+   "foundVia": "https://github.com/nazirlouis",
+   "savedIndex": 11131
+  },
+  {
+   "id": "nazirlouis-ada-pi",
+   "title": "ADA Pi",
+   "kind": "repo",
+   "url": "https://github.com/nazirlouis/ada-pi",
+   "links": [],
+   "org": "Naz Louis",
+   "year": 2026,
+   "summary": "A voice desk assistant for a Raspberry Pi 5 with a camera and animated face that you can interrupt mid-sentence and ask about what it sees, with optional habit coaching for posture and screen time and Home Assistant controls.",
+   "layer": "interface",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "voice",
+    "on-device",
+    "robotics"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, pushed Aug 31 2026. It cannot run without Google's Gemini Live service and says so plainly; Google is not an excluded provider, so it is kept. Pose and object detection run locally and only confirmation frames go to Gemini. Google may bill API use. Made by nazirlouis."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "A clear build guide for a camera-aware voice assistant that says what leaves the device.",
+   "foundVia": "https://github.com/nazirlouis",
+   "savedIndex": 11132
+  },
+  {
+   "id": "nazirlouis-digit",
+   "title": "Digit",
+   "kind": "repo",
+   "url": "https://github.com/nazirlouis/digit",
+   "links": [
+    {
+     "label": "Gemini robotics streaming docs",
+     "url": "https://ai.google.dev/gemini-api/docs/robotics-streaming"
+    }
+   ],
+   "org": "Naz Louis",
+   "year": 2026,
+   "summary": "A small tracked robot that sees, listens and reacts with animated eyes, using Google's Gemini robotics model for planning while its own microcontroller enforces safety. It must look before it moves, has limits on each turn and distance, and the cloud model cannot switch off its safety checks.",
+   "layer": "applications",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "robotics",
+    "on-device",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "unknown",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub, pushed Oct 14 2026; no licence statement seen. Needs a Gemini key with access to a robotics preview model (Google is allowed). Setup has a preview-only mode where the model can decide but no motor commands are sent. Made by nazirlouis."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "A worked example of bounding what an AI may do in the physical world.",
+   "foundVia": "https://github.com/nazirlouis",
+   "savedIndex": 11133
+  },
+  {
+   "id": "nazirlouis-ada-si",
+   "title": "Ada-SI",
+   "kind": "repo",
+   "url": "https://github.com/nazirlouis/Ada-SI",
+   "links": [],
+   "org": "Naz Louis",
+   "year": 2026,
+   "summary": "An experimental assistant that can write, test and install new Python tools for itself at runtime, with a person approving each plan and package. Its README is unusually frank that approval steps reduce accidents but are not a security barrier.",
+   "layer": "agents",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "agents",
+    "security",
+    "agent-harness"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: MIT licence confirmed, pushed Jul 3 2026. Routes models through LiteLLM to OpenAI, Anthropic, Gemini or Groq, so OpenAI is one option. The author warns against running it unless you understand the risks: it has no login and forged tools can read API keys. Made by nazirlouis."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Shows the real risks of self-extending agents and why approval is not a sandbox.",
+   "foundVia": "https://github.com/nazirlouis",
+   "savedIndex": 11134
+  },
+  {
+   "id": "nazirlouis-ada",
+   "title": "A.D.A. (Advanced Digital Assistant)",
+   "kind": "repo",
+   "url": "https://github.com/nazirlouis/ada",
+   "links": [
+    {
+     "label": "Video tutorial",
+     "url": "https://www.youtube.com/watch?v=aooylKf-PeA"
+    }
+   ],
+   "org": "Naz Louis",
+   "year": 2026,
+   "summary": "A desktop voice assistant that can see your webcam or screen, search the web, run Python and manage files, built on Google's Gemini live model with ElevenLabs speech. It is the earlier, simpler member of the author's Ada series.",
+   "layer": "interface",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "voice",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "unknown",
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README on GitHub: created Sep 2025, last pushed Aug 28 2026 (inside the window); no licence statement seen. Needs Gemini and ElevenLabs keys, neither an excluded provider. Its file and code tools act on your computer, so use with care. Made by nazirlouis."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "A starting point for learning how live voice and screen sharing connect to tools.",
+   "foundVia": "https://github.com/nazirlouis",
+   "savedIndex": 11135
+  },
+  {
+   "id": "blacksky-algorithms-atproto",
+   "title": "Blacksky AppView (Blacksky fork of atproto)",
+   "kind": "repo",
+   "url": "https://github.com/blacksky-algorithms/atproto",
+   "links": [
+    {
+     "label": "Upstream AT Protocol implementation",
+     "url": "https://github.com/bluesky-social/atproto"
+    },
+    {
+     "label": "rsky (Rust indexer used with it)",
+     "url": "https://github.com/blacksky-algorithms/rsky"
+    }
+   ],
+   "org": "Blacksky Algorithms",
+   "year": 2026,
+   "summary": "The code that runs Blacksky's own AppView, the service that assembles timelines, threads and feeds for its members, published so other communities can see how a community-run AppView is operated at network scale. Its README documents speed fixes, a separate store for members-only community posts, how moderation labels are taken in, hardware needs, and the failures the team hit and fixed.",
+   "layer": "serving",
+   "layers": [
+    "data",
+    "governance"
+   ],
+   "tags": [
+    "atproto",
+    "community-governance",
+    "self-hosted",
+    "moderation"
+   ],
+   "openness": "open-source",
+   "license": "MIT or Apache-2.0 (dual, inherited from upstream)",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README and LICENSE.txt at the source; pushed 2026-12-22. Made by Blacksky Algorithms, the organisation Rudy Fraser founded and leads. Published for transparency only: it accepts no contributions, and a full AppView needs large servers (the README lists 10 TB or more of fast storage), though a members-only partial index scales down."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows a community how to run the service that builds its own timelines instead of renting one.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11136
+  },
+  {
+   "id": "blackskyweb-peoples-assembly-democratic-tooling",
+   "title": "What Happens When You Have a Choice? A Breakdown of The People's Assembly and Blacksky's Vision for Democratic Tooling",
+   "kind": "guide",
+   "url": "https://blackskyweb.xyz/what-happens-when-you-have-a-choice-a-breakdown-of-the-peoples-assembly-and-blackskys-vision-for-democratic-tooling/",
+   "links": [
+    {
+     "label": "People's Assembly code",
+     "url": "https://github.com/blacksky-algorithms/assembly.blacksky.community"
+    }
+   ],
+   "org": "Blacksky Algorithms (Dr. KaLyn Coghill)",
+   "year": 2026,
+   "summary": "An explainer on the People's Assembly, Blacksky's tool where any member can open a question, add statements and let others vote toward consensus. It describes how the community has used it to set moderation labels, write its guidelines and discuss how AI should be handled in the app.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "community-governance",
+    "decision-making",
+    "atproto",
+    "moderation"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the post at its source, published 2026-09-28 on Blacksky's own blog. The article is self-reported: it gives no outcome data and does not say how statements are moderated or weighted. The Assembly code itself is already in the library."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows how a community can decide its own moderation and AI rules by structured vote.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11137
+  },
+  {
+   "id": "blackskyweb-building-a-culture-of-digital-safety",
+   "title": "Building a Culture of (Digital) Safety",
+   "kind": "guide",
+   "url": "https://blackskyweb.xyz/building-a-culture-of-digital-safety/",
+   "links": [],
+   "org": "Blacksky Algorithms (JD Lauwerends)",
+   "year": 2026,
+   "summary": "A memo arguing that mainstream platforms' automated and human moderation often fails Black users, citing research that posts describing racism get flagged as toxic, and describing how Blacksky instead lets its members vote on new moderation labels such as one for digital blackface.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "moderation",
+    "community-governance",
+    "ethics",
+    "atproto"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read at the source, published 2026-09-21 on Blacksky's blog. It cites outside studies (for example Lee et al., 2024) that were not opened here, so treat those figures as the memo's claims."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Warns that automated moderation can punish the very people describing harm, and offers an alternative.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11138
+  },
+  {
+   "id": "mit-aha-who-moderates-community-automated-moderation",
+   "title": "Who Moderates? Community Control of Automated Content Moderation (AHA Seminar)",
+   "kind": "guide",
+   "url": "https://www.media.mit.edu/events/aha-seminar-rishi-balakrishnan/",
+   "links": [],
+   "org": "MIT Media Lab Advancing Humans with AI program; speaker Rishi Balakrishnan of Blacksky Algorithms",
+   "year": 2026,
+   "summary": "A September 2026 seminar by Blacksky's founding engineer on how the community automated enforcement of its own written guidelines for members-only posts, offered as an example of local, community-governed AI rather than one-size-fits-all moderation.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "moderation",
+    "community-governance",
+    "ethics",
+    "atproto"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "unverified",
+    "date": "2026-12-22",
+    "note": "Read the event page; the page says talks are recorded and posted to an AHA playlist, but the recording was not found or watched, and no paper is linked. Listed on Blacksky's blog as part of its in-window work; the speaker is Rudy Fraser's colleague at Blacksky."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A worked case of a community setting the rules its moderation AI enforces.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11139
+  },
+  {
+   "id": "blackskyweb-community-building-as-praxis",
+   "title": "Community Building as Praxis (Part One) and How to Build Community on Blacksky: A Practical Guide (Part Two)",
+   "kind": "guide",
+   "url": "https://blackskyweb.xyz/part-one-community-building-as-praxis-lessons-from-community-stewards/",
+   "links": [
+    {
+     "label": "Part two: practical guide",
+     "url": "https://blackskyweb.xyz/part-two-how-to-build-community-on-blacksky-a-practical-guide/"
+    }
+   ],
+   "org": "Blacksky Algorithms (Marisa Rando)",
+   "year": 2026,
+   "summary": "A two-part series: lessons from community stewards on sustaining an online community (share the work, invite members into decisions, meet conflict with curiosity), then the practical setup on Blacksky, including feeds, a community moderation labeler, polls for collective decisions and keeping data on a server the community controls.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "community-governance",
+    "moderation",
+    "atproto"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read both parts at the source, published 2026-12-16 and 2026-12-17. Part two leans on Acorn, Blacksky's paid community platform; part one is general and free to apply anywhere."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches the human side of running a self-governed space, not just the software.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11140
+  },
+  {
+   "id": "atproto-spaces-permissioned-data",
+   "title": "AT Protocol Spaces (permissioned data), public beta",
+   "kind": "guide",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "links": [
+    {
+     "label": "Spaces spec",
+     "url": "https://atproto.com/specs/space"
+    },
+    {
+     "label": "Spaces guide",
+     "url": "https://atproto.com/guides/spaces"
+    },
+    {
+     "label": "rsky (includes rsky-space)",
+     "url": "https://github.com/blacksky-algorithms/rsky"
+    }
+   ],
+   "org": "Bluesky Social PBC with the AT Protocol developer community",
+   "year": 2026,
+   "summary": "The AT Protocol's new way to share data with a chosen group instead of the whole public internet, while each person's data still sits on their own server. It is the base for members-only posts, group chats and private community spaces.",
+   "layer": "data",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "atproto",
+    "privacy",
+    "data-governance",
+    "community-governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the announcement at its source, dated 2026-12-01; it lists Blacksky among networks with spaces enabled, and Blacksky reposted it on its blog the same day. Rudy Fraser's 2026 Mozilla Fellowship is for adding permissioned posts to the protocol, and rsky now ships rsky-space primitives. The spec and guide pages were seen as links but not read. Still a beta."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets a community keep some conversations among members without giving up data portability.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11141
+  },
+  {
+   "id": "atmosphere-groups-spec",
+   "title": "Atmosphere Groups specification",
+   "kind": "guide",
+   "url": "https://www.atmospheregroups.org/spec/",
+   "links": [],
+   "org": "Atmosphere Community working group (repository operated by Bluesky PBC)",
+   "year": 2026,
+   "summary": "A draft open standard for groups on the AT Protocol whose membership, roles, moderation queue, reports and appeals work across many apps, so a community is not tied to one company's app.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "atproto",
+    "community-governance",
+    "moderation"
+   ],
+   "openness": "open-access",
+   "license": "CC BY 4.0 (text), MIT (schemas and scripts)",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the spec page; status beta, commit dated 2026-12-01. Connection is indirect: it is linked from the Spaces announcement that Blacksky shared, and the page does not name Blacksky or Rudy Fraser as authors."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Gives communities a shared rulebook for membership and moderation that no single app owns.",
+   "foundVia": "https://www.linkedin.com/in/rudy-fraser/",
+   "savedIndex": 11142
+  },
+  {
+   "id": "lauramorinigo-ethics-applied",
+   "title": "Fairness Implementation Playbook",
+   "kind": "guide",
+   "url": "https://github.com/lauramorinigo/ethics-applied",
+   "links": [],
+   "org": "Laura Morinigo",
+   "year": 2026,
+   "summary": "A set of chapters and checklists for making fairness part of how AI teams actually work: fairness criteria in user stories and the definition of done, named owners and escalation, methods for specific model types such as language models and recommenders, mapping of the EU AI Act, GDPR and Canada's proposed AIDA to engineering tasks, and an independent testing step before release.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "ethics",
+    "governance",
+    "ai-act",
+    "evaluation",
+    "decision-making"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README, introduction, overview, scrum, architecture, regulatory, case-study and validation chapters, and the MIT licence at the source; last pushed 2026-10-15 by GitHub user lauramorinigo. It links two companion playbooks in a TuringCollegeSubmissions account that could not be reached, so it appears to come from a course (inferred). The case study company is illustrative, and some figures (such as a 30 percent drop in compliance effort) are not sourced."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Turns fairness from a principle into gates, owners and tests a team can audit.",
+   "foundVia": "https://www.linkedin.com/in/laurasmorinigo/",
+   "savedIndex": 11143
+  },
+  {
+   "id": "alindnbrg-loop-engineering-canvas",
+   "title": "Loop Engineering Canvas",
+   "kind": "guide",
+   "url": "https://github.com/alindnbrg/loop-engineering-canvas",
+   "links": [],
+   "org": "André Lindenberg",
+   "year": 2026,
+   "summary": "A one-page template for thinking through an AI agent that runs on its own in a repeating loop before anyone builds it: what counts as done and who checks it, what the agent may touch, what it remembers, when it must stop, and how each run can be traced afterward. Five worked examples (dependency upgrades, incident tickets, security bug hunting, test writing, COBOL migration) show the same pattern of a reliable tool doing the work while the model only steers.",
+   "layer": "agents",
+   "layers": [
+    "evaluation",
+    "governance"
+   ],
+   "tags": [
+    "agent-harness",
+    "agents",
+    "evaluation",
+    "coding-agents",
+    "decision-making"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0 (code), CC BY 4.0 (content)",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README, licence and all five example files at the source; created 2026-06-28, last pushed 2026-08-04. Made by André Lindenberg. Identity: the repo licence names André Lindenberg as author and a search result title for the LinkedIn handle reads André Lindenberg, so the match is strong, but the LinkedIn profile itself could not be read."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Makes you define the check, the limits and the human hand-off before you hand work to an agent loop.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11144
+  },
+  {
+   "id": "lulla-loop-engineering-building-blocks",
+   "title": "Loop Engineering: Building Blocks, Adoption, and Impact",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2608.21884",
+   "links": [
+    {
+     "label": "HTML version",
+     "url": "https://arxiv.org/html/2608.21884"
+    },
+    {
+     "label": "Supplementary material (Zenodo)",
+     "url": "https://doi.org/10.5281/zenodo.21540692"
+    }
+   ],
+   "org": "Jai Lal Lulla, Vahram Nersesyan, Seyedmoein Mohsenimofidi, Christoph Treude, Sebastian Baltes",
+   "year": 2026,
+   "summary": "A research paper that reviews what practitioners claim about AI agent loops, then checks 217 open-source projects that use them. It finds broad agreement on the parts of a loop but no solid evidence yet for the promised benefits, and that almost no projects save the state files the advice recommends.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agents",
+    "agent-harness",
+    "coding-agents",
+    "evaluation"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the HTML at arXiv (v3, 2026-10-22). It cites André Lindenberg's two LinkedIn newsletter articles from June and July 2026 several times, which is the connection to this account; he did not write it. The Zenodo package was seen as a reference but not opened. Licence not checked."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Separates what is known about agent loops from what is only claimed.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11145
+  },
+  {
+   "id": "cloudflare-build-your-own-vulnerability-harness",
+   "title": "Build your own vulnerability harness",
+   "kind": "guide",
+   "url": "https://blog.cloudflare.com/build-your-own-vulnerability-harness/",
+   "links": [
+    {
+     "label": "security-audit skill",
+     "url": "https://github.com/cloudflare/security-audit-skill"
+    }
+   ],
+   "org": "Cloudflare (Dan Jones, Alexandra Godoi, Grant Bourzikas)",
+   "year": 2026,
+   "summary": "Cloudflare's account of the multi-stage system it uses to have AI agents hunt for security bugs in its own code: each claim must state the attacker and come with a proof that runs in a sandbox, a separate agent tries to disprove it, and a person reviews every fix before it is merged.",
+   "layer": "governance",
+   "layers": [
+    "agents",
+    "evaluation"
+   ],
+   "tags": [
+    "security",
+    "agent-harness",
+    "evaluation",
+    "coding-agents"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read at the source, dated 2026-06-18 (three days before the window). It is the main source for the vulnerability example in André Lindenberg's canvas (June to August 2026). The post says the design is model-agnostic; only the first skill is released, which is already in the library."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows how to make an agent prove its findings and let a second check try to knock them down.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11146
+  },
+  {
+   "id": "cloudflare-project-glasswing-mythos",
+   "title": "Project Glasswing: what Mythos showed us",
+   "kind": "guide",
+   "url": "https://blog.cloudflare.com/cyber-frontier-models/",
+   "links": [],
+   "org": "Cloudflare (Grant Bourzikas and colleagues)",
+   "year": 2026,
+   "summary": "Cloudflare's report on testing a restricted, security-capable Anthropic preview model against more than fifty of its own code repositories: what the model could do, where its refusals were inconsistent, how much noise it produced, and why narrow tasks, an independent checker and regression tests mattered more than the raw model.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "security",
+    "evaluation",
+    "agent-harness"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read at the source, dated 2026-05-18, before the window; cited as a source in the canvas example that André Lindenberg published in the window. The model it tested is not generally available, so the lessons transfer but the tool does not."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A sober field report on what a strong model adds and what still needs human checks.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11147
+  },
+  {
+   "id": "itbench-hub-itbench",
+   "title": "ITBench",
+   "kind": "repo",
+   "url": "https://github.com/itbench-hub/ITBench",
+   "links": [
+    {
+     "label": "ITBench-AA evaluation",
+     "url": "https://artificialanalysis.ai/evaluations/itbench-aa"
+    }
+   ],
+   "org": "IBM Research",
+   "year": 2026,
+   "summary": "An open benchmark that tests AI agents on realistic IT operations work, such as handling service outages, compliance checks and cloud cost tasks, in set-up environments. It shows how far agents still are from doing this work end to end.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "benchmark",
+    "evaluation",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README at the source; Apache-2.0, pushed 2026-12-21. The baseline agents can use watsonx, Azure or a local vLLM server, so it is not tied to one closed provider. André Lindenberg's canvas cites its result that the best models resolve only a small share of incident scenarios, as the reason to keep loops scoped."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives a reality check on how much IT work agents can really finish alone.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11148
+  },
+  {
+   "id": "openrewrite-rewrite",
+   "title": "OpenRewrite",
+   "kind": "tool",
+   "url": "https://github.com/openrewrite/rewrite",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://docs.openrewrite.org/"
+    }
+   ],
+   "org": "OpenRewrite (managed by Moderne)",
+   "year": 2026,
+   "summary": "An open-source engine that rewrites source code by rule, for example to move a project to a new library version, using repeatable recipes rather than guesswork. In an agent loop it does the reliable bulk of the work while a model only writes or adjusts the recipe.",
+   "layer": "applications",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "developer-tools",
+    "coding-agents",
+    "agent-harness"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the README and licence badge at the source; pushed 2026-12-21. Not an AI tool itself; included because André Lindenberg's canvas uses it as the model for a good loop, where a deterministic tool does the work and the model steers."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A dependable tool for the model to steer, so changes stay repeatable and checkable.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11149
+  },
+  {
+   "id": "meta-ach-mutation-guided-test-generation",
+   "title": "Mutation-Guided LLM-based Test Generation at Meta",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2501.12862",
+   "links": [],
+   "org": "Meta (Christopher Foster, Mark Harman and colleagues)",
+   "year": 2025,
+   "summary": "A paper on Meta's system that plants small deliberate faults in code and keeps an AI-written test only if it catches the fault, which stops the model from writing tests that pass but check nothing. Engineers accepted most of the tests it proposed.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "evaluation",
+    "coding-agents",
+    "developer-tools"
+   ],
+   "openness": "open-access",
+   "license": "CC BY 4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2026-12-22",
+    "note": "Read the arXiv abstract page; CC BY 4.0, submitted 2025-01-22. A paper, not a tool, so the provider rule does not apply. Cited in the test-factory example of André Lindenberg's canvas (2026)."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Shows a hard, outside check that keeps AI-written tests honest.",
+   "foundVia": "https://www.linkedin.com/in/alindnbrg/",
+   "savedIndex": 11150
   }
  ]
 }

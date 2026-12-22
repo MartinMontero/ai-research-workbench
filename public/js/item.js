@@ -125,7 +125,7 @@ export function openItem(id, after) {
         disclose("Judge it yourself", judge(it), { icon: "judgment" }),
         disclose(ct, [el("p", { text: c.note || "No note." }), c.date && el("p", { class: "hint", text: "Checked on " + c.date })], { icon: ci }),
         disclose("Details and links", [dl,
-          el("ul", { class: "links" }, more.map(l => el("li", null, extLink(safeUrl(l.url), l.label || "Link"))), found && el("li", null, extLink(found, "Where it was found (" + (/^https:\/\/github\.com\//.test(found) ? "GitHub" : "LinkedIn") + ")"))),
+          el("ul", { class: "links" }, more.map(l => el("li", null, extLink(safeUrl(l.url), l.label || "Link"))), found && el("li", null, extLink(found, /^https:\/\/github\.com\//.test(found) ? "Where it was found (GitHub)" : /^https:\/\/www\.linkedin\.com\/(in|company)\//.test(found) ? "Whose work it came from (LinkedIn profile)" : "Where it was found (LinkedIn)"))),
           el("div", { class: "chips" }, (it.tags || []).map(t => el("button", { type: "button", class: "chip", text: t, "aria-label": "Show items about " + t, onclick: () => go("explore?tags=" + encodeURIComponent(t)) })))], { icon: "docs" }),
         rel.length ? disclose("Connected items", el("ul", { class: "linklist" }, rel.map(o => el("li", null, el("button", { type: "button", onclick: () => { draw(o); d.scrollTop = 0; $("h2", d).focus(); } }, icon(o.kind), el("span", { class: "grow", text: o.title }), el("span", { class: "hint", text: D.layer[o.layer].short }))))), { icon: "learn", count: rel.length }) : null));
     if (!d.dataset.ready) { d.dataset.ready = "1"; head.focus(); }
