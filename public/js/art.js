@@ -48,7 +48,8 @@ export function systemMap(o) {
     if (near.has(l)) cls.push("near");
     if (o.have) cls.push(o.have.has(l) ? "have" : o.missing && o.missing.has(l) ? "missing" : "idle");
     if ((o.thin || []).includes(l)) cls.push("thin");
-    const says = layerName(l) + (n != null ? ", " + plural(n, "item") : "") + ((o.thin || []).includes(l) ? ", thin" : "") + (o.have ? (o.have.has(l) ? ", in your build" : o.missing && o.missing.has(l) ? ", missing" : ", not in your build") : "");
+    // The spoken name starts with what the circle shows (its short label and count), so voice control and screen readers match what people see.
+    const says = layerShort(l) + (n != null ? ", " + plural(n, "item") : "") + (layerName(l) !== layerShort(l) ? ". " + layerName(l) : "") + ((o.thin || []).includes(l) ? ", thin" : "") + (o.have ? (o.have.has(l) ? ", in your build" : o.missing && o.missing.has(l) ? ", missing" : ", not in your build") : "");
     const act = o.pick && (() => o.pick(l));
     root.append(svg("g", {
       class: cls.join(" "), "data-layer": l, tabindex: act ? 0 : null, role: act ? "button" : null, "aria-pressed": act ? String(o.sel === l) : null, "aria-label": act ? says : null,
