@@ -60,7 +60,7 @@ function system(root) {
   // The technical reading of one part, and what it asks of the person directing the work.
   function depth(id) {
     const d = D.depth.layers[id], ins = D.meta.flows.filter(f => f[1] === id), outs = D.meta.flows.filter(f => f[0] === id);
-    const links = (f, i) => el("ul", { class: "flowlist" }, f.map(x => el("li", null, icon(x[i]), el("span", null, el("strong", { text: layerShort(x[i]) + ". " + x[2] + "." }), " " + D.depth.flows[x[0] + ">" + x[1]]))));
+    const links = (f, i) => el("ul", { role: "list", class: "flowlist" }, f.map(x => el("li", null, icon(x[i]), el("span", null, el("strong", { text: layerShort(x[i]) + ". " + x[2] + "." }), " " + D.depth.flows[x[0] + ">" + x[1]]))));
     return [el("h2", { tabindex: -1, text: "How it works: " + layerName(id) }), el("p", { class: "prose", text: d.how }),
       el("div", { class: "two" },
         el("div", { class: "panel" }, el("h3", null, icon("interface"), "You decide"), el("p", { text: d.decide })),
@@ -76,7 +76,7 @@ function insights(root) {
   const done = progress().insights, list = D.meta.patterns;
   root.append(el("h1", { tabindex: -1, text: ["Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen","Twenty"][list.length] + " insights" }),
     el("p", { class: "prose", text: D.meta.patternsIntro }),
-    el("ul", { class: "insights" }, list.map((p, i) => el("li", null, el("a", { class: "insight", href: "#learn/insights/" + (i + 1) },
+    el("ul", { role: "list", class: "insights" }, list.map((p, i) => el("li", null, el("a", { class: "insight", href: "#learn/insights/" + (i + 1) },
       giftTag(p.gift), el("strong", { text: D.guide.insights[p.title].hook }), el("span", { class: "hint", text: p.title }), done[p.title] ? el("span", { class: "done" }, icon("check"), "Practised") : null)))));
 }
 function insight(root, i) {
@@ -104,7 +104,7 @@ function insight(root, i) {
       }),
       el("p", { class: "hint", text: "Saved in this browser. Your answers come with you when you export a build." }),
       el("div", { class: "row" }, btn("filled", "Next insight", null, { href: "#learn/insights/" + (i + 1 < all.length ? i + 2 : 1), after: "next" }), btn("text", "Open these items as a build", apply))),
-    disclose("The evidence", el("ul", { class: "linklist" }, ids.map(id => { const it = D.byId[id]; return el("li", null, el("button", { type: "button", onclick: () => openItem(id) }, icon(it.kind), el("span", { class: "grow", text: it.title }), el("span", { class: "hint", text: layerShort(it.layer) }))); })), { icon: "docs", count: ids.length }));
+    disclose("The evidence", el("ul", { role: "list", class: "linklist" }, ids.map(id => { const it = D.byId[id]; return el("li", null, el("button", { type: "button", onclick: () => openItem(id) }, icon(it.kind), el("span", { class: "grow", text: it.title }), el("span", { class: "hint", text: layerShort(it.layer) }))); })), { icon: "docs", count: ids.length }));
 }
 
 /* ---------- practice ---------- */
@@ -168,7 +168,7 @@ function numbers(root) {
       simple("By kind", "kind", "kinds", "tool"), simple("How open", "openness", null, "open"), simple("Runs on your own machine", "runsLocally", null, "laptop"), simple("Cost", "cost", null, "cost"), simple("Stage", "maturity", null, "stage"),
       disclose("Most common topics", bars(tags, top(tags, 15), k => k, k => explore("tags", k)), { icon: "docs" }),
       disclose("Topics that appear together", bars(pairs, top(pairs, 12, 2), k => k), { icon: "link" }),
-      disclose("Bridges: items that span parts", [el("p", { text: "These connect parts of the system, so they are often the best place to start learning or building." }), el("ul", { class: "linklist" }, bridges.map(it => el("li", null, el("button", { type: "button", onclick: () => openItem(it.id) }, icon(it.kind), el("span", { class: "grow", text: it.title }), el("span", { class: "hint", text: [it.layer, ...it.layers].map(layerShort).join(" → ") })))))], { icon: "learn" }),
+      disclose("Bridges: items that span parts", [el("p", { text: "These connect parts of the system, so they are often the best place to start learning or building." }), el("ul", { role: "list", class: "linklist" }, bridges.map(it => el("li", null, el("button", { type: "button", onclick: () => openItem(it.id) }, icon(it.kind), el("span", { class: "grow", text: it.title }), el("span", { class: "hint", text: [it.layer, ...it.layers].map(layerShort).join(" → ") })))))], { icon: "learn" }),
       disclose("Makers who appear more than once", bars(orgs, top(orgs, 12, 2), k => k, k => explore("q", k)), { icon: "interface" }),
       disclose("By year", bars(years, Object.keys(years).sort(), k => k), { icon: "stage" })));
 }

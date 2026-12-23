@@ -19,11 +19,11 @@ function count() {
   return el("p", { class: "tallyline" }, icon("dataset"), el("span", null, "In this library, ", el("strong", { text: n("open-weights") + " of " + m.length + " models" }), " are listed as open weights. Only ", el("strong", { text: String(n("open-source")) }), " are listed as open source."));
 }
 function routes(r) {
-  const side = ([name, steps], ic, cls) => el("div", { class: "panel route " + cls }, el("h4", null, icon(ic), name), el("ol", null, steps.map(s => el("li", { text: s }))));
+  const side = ([name, steps], ic, cls) => el("div", { class: "panel route " + cls }, el("h4", null, icon(ic), name), el("ol", { role: "list" }, steps.map(s => el("li", { text: s }))));
   return el("div", { class: "routes" }, el("h3", { text: r.title }), el("div", { class: "pairing" }, side(r.a, "interface", "by-hand"), side(r.b, "agents", "by-ai")));
 }
 const care = c => el("div", { class: "panel care" }, el("h3", null, icon("alert"), c.title), el("p", { class: "prose", text: c.text }),
-  el("ol", { class: "first" }, c.steps.map(([t, d]) => el("li", null, el("strong", { text: t }), el("span", { text: d })))));
+  el("ol", { role: "list", class: "first" }, c.steps.map(([t, d]) => el("li", null, el("strong", { text: t }), el("span", { text: d })))));
 
 function part(p) {
   const h = "choice-" + p.id, date = new Date(D.choices.checked + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -35,13 +35,13 @@ function part(p) {
     el("div", { class: "panel" }, el("h3", null, icon("agents"), "Ask your AI"), el("p", { class: "prose", text: p.ask }),
       el("div", { class: "row" }, btn("tonal", "Copy this request", () => copyText(p.ask, "Copied. Paste it into your AI assistant."), { icon: "copy" }))),
     el("div", { class: "two" },
-      library.length ? el("div", null, el("h3", { text: "In the library" }), el("ul", { class: "linklist" }, library.map(it => el("li", null,
+      library.length ? el("div", null, el("h3", { text: "In the library" }), el("ul", { role: "list", class: "linklist" }, library.map(it => el("li", null,
         el("button", { type: "button", onclick: () => openItem(it.id) }, icon(it.kind), el("span", { class: "grow", text: it.title }), el("span", { class: "hint", text: layerShort(it.layer) })))))) : null,
-      el("div", null, el("h3", { text: "Sources, checked " + date }), el("ul", { class: "links" }, p.sources.map(([t, u]) => el("li", null, extLink(u, t)))))));
+      el("div", null, el("h3", { text: "Sources, checked " + date }), el("ul", { role: "list", class: "links" }, p.sources.map(([t, u]) => el("li", null, extLink(u, t)))))));
 }
 
 // The four questions as links, used here and on Start.
-export const choiceLinks = () => el("ul", { class: "choice-links" }, D.choices.parts.map(p => el("li", null,
+export const choiceLinks = () => el("ul", { role: "list", class: "choice-links" }, D.choices.parts.map(p => el("li", null,
   el("a", { href: "#learn/choices/" + p.id }, icon(p.icon), el("strong", { text: p.nav }), icon("next")))));
 
 export function renderChoices(root, at) {

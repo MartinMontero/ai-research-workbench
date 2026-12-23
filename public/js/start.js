@@ -16,7 +16,7 @@ export function startRecipe(r) {
   saveWb(w);
   location.hash = "build/rules";
 }
-export const recipeTiles = () => el("ul", { class: "goals" }, D.guide.recipes.map(r => el("li", null,
+export const recipeTiles = () => el("ul", { role: "list", class: "goals" }, D.guide.recipes.map(r => el("li", null,
   el("button", { type: "button", class: "goal", onclick: () => startRecipe(r) }, icon(r.icon), el("strong", { text: r.title }), el("span", { text: r.line })))));
 
 // Who does what. Shown on Start and About, because everything else here depends on it.

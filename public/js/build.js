@@ -14,7 +14,7 @@ export function renderBuild(root, parts) {
   const ready = { goal: !!b.goal, rules: i > 1 && !!b.goal, pieces: pieces(b).length > 0, check: !!b.decision, take: false };
   root.append(
     el("div", { class: "row between" }, el("p", { class: "board-name" }, icon("build"), el("span", { text: b.name })), el("button", { type: "button", class: "btn btn-text", onclick: boards }, icon("more"), el("span", { text: "My builds" }))),
-    el("nav", { class: "steps", "aria-label": "Build steps" }, el("ol", null, STEPS.map(([k, t], n) => el("li", null, el("a", { href: "#build/" + k, "aria-current": k === step ? "step" : null, class: ready[k] && k !== step ? "done" : null }, el("span", { class: "dot" }, ready[k] && k !== step ? icon("check") : String(n + 1)), t))))));
+    el("nav", { class: "steps", "aria-label": "Build steps" }, el("ol", { role: "list" }, STEPS.map(([k, t], n) => el("li", null, el("a", { href: "#build/" + k, "aria-current": k === step ? "step" : null, class: ready[k] && k !== step ? "done" : null }, el("span", { class: "dot" }, ready[k] && k !== step ? icon("check") : String(n + 1)), t))))));
   ({ goal, rules, pieces: choose, check, take }[step])(root, b);
 }
 function nextBar(root, text, to, back) {
@@ -68,7 +68,7 @@ function choose(root, b) {
   });
   if (rest.length) box.append(el("section", { class: "panel" }, el("h2", { text: slots.length ? "Also in this build" : "In this build" }), rest.map(it => piece(it, b, again))));
   const have = new Set(pieces(b).flatMap(it => values(it, "layer")));
-  root.append(disclose("Every part of the system", el("ul", { class: "parts" }, D.meta.layers.map(l => { const n = total({ layer: l.id }); return el("li", null, el("a", { href: "#explore?layer=" + l.id }, icon(l.id), el("span", { class: "grow" }, el("strong", { text: l.name }), el("span", { class: "hint", text: l.q })), el("span", { class: "hint", text: have.has(l.id) ? "In build" : String(n) }))); })), { icon: "learn", open: !slots.length }));
+  root.append(disclose("Every part of the system", el("ul", { role: "list", class: "parts" }, D.meta.layers.map(l => { const n = total({ layer: l.id }); return el("li", null, el("a", { href: "#explore?layer=" + l.id }, icon(l.id), el("span", { class: "grow" }, el("strong", { text: l.name }), el("span", { class: "hint", text: l.q })), el("span", { class: "hint", text: have.has(l.id) ? "In build" : String(n) }))); })), { icon: "learn", open: !slots.length }));
   nextBar(root, "Next: check the plan", "check", "rules");
 }
 function piece(it, b, after) {
@@ -93,7 +93,7 @@ function check(root, b) {
       el("div", { class: "map" }, systemMap({ have, missing, label: "Your build on the system map", pick: l => { location.hash = "explore?layer=" + l; } }),
         el("p", { class: "hint key" }, el("span", { class: "solid" }), "In your build", missing.size ? [el("span", { class: "dash" }), "Missing"] : null)),
       el("div", { class: "panel" }, el("h2", { text: n ? "To look at" : "Covered" }),
-        n ? el("ul", { class: "fixes" }, miss.map(g => el("li", null, icon(g.layer || g.gift), el("div", { class: "grow" }, el("strong", { text: g.layer ? "No " + needName(g) : g.gift === "judgment" ? "No way to judge it" : "Nothing that teaches the craft" }), el("p", { text: g.why })), btn("tonal", "Find one", () => finder(g), { label: "Find a piece for: " + (g.layer ? layerName(g.layer) : giftName(g.gift)) }))),
+        n ? el("ul", { role: "list", class: "fixes" }, miss.map(g => el("li", null, icon(g.layer || g.gift), el("div", { class: "grow" }, el("strong", { text: g.layer ? "No " + needName(g) : g.gift === "judgment" ? "No way to judge it" : "Nothing that teaches the craft" }), el("p", { text: g.why })), btn("tonal", "Find one", () => finder(g), { label: "Find a piece for: " + (g.layer ? layerName(g.layer) : giftName(g.gift)) }))),
           broken.map(it => el("li", null, icon("alert"), el("button", { type: "button", class: "open grow", onclick: () => openItem(it.id), text: it.title + " is " + ruleBreaks(it, b.rules).join(", ") }), btn("tonal", "Remove", () => { toggleItem(it.id); dispatchEvent(new Event("refresh")); }, { label: "Remove " + it.title })))) : el("p", { class: "verdict" }, icon("check"), "Nothing missing, no rules broken."),
         el("h3", { class: "eyebrow", text: "Balance of this build" }), giftSplit(got), el("p", { class: "hint", text: "This checks that the parts are there. Whether they work well together is for your tests, and your judgment, to show." }))),
     el("section", { class: "panel apply" }, el("h2", null, icon("judgment"), "What will a person always decide?"),
@@ -127,7 +127,7 @@ function take(root, b) {
   root.append(el("div", { class: "panel take" },
     el("div", { class: "row" }, btn("filled", "Copy the brief", () => copyText(brief(b), "Brief copied. Paste it into your AI assistant."), { icon: "copy" }),
       btn("tonal", "Download the plan", () => download(b.name + ".md", markdown(b), "text/markdown"), { icon: "download" })),
-    el("ol", { class: "first" }, [["Agree the design", "Ask for two or three ways to build it and what each one costs you. Choose one and say why."], ["Build the smallest version", "Try it on something that does not matter, with copies of your files."], ["Test it against your standard", "Use your own description of good. Open the sources. Try to break it."], ["Show someone it affects", "Watch them use it without helping. Then decide what changes."]].map(([t, s]) => el("li", null, el("strong", { text: t }), el("span", { text: s }))))),
+    el("ol", { role: "list", class: "first" }, [["Agree the design", "Ask for two or three ways to build it and what each one costs you. Choose one and say why."], ["Build the smallest version", "Try it on something that does not matter, with copies of your files."], ["Test it against your standard", "Use your own description of good. Open the sources. Try to break it."], ["Show someone it affects", "Watch them use it without helping. Then decide what changes."]].map(([t, s]) => el("li", null, el("strong", { text: t }), el("span", { text: s }))))),
     disclose("See the brief", el("pre", { tabindex: 0, text: brief(b) }), { icon: "docs" }),
     disclose("See the plan", el("pre", { tabindex: 0, text: markdown(b) }), { icon: "docs" }),
     disclose("Share or back up", [el("p", { text: "A backup file lets someone else open this build here, or lets you move it to another browser." }), btn("tonal", "Download a backup", () => download(b.name + ".json", JSON.stringify(b, null, 2), "application/json"), { icon: "download" })], { icon: "upload" }));
@@ -189,7 +189,7 @@ function boards() {
   draw();
   function draw() {
     const w = wb();
-    body.replaceChildren(el("ul", { class: "boards" }, w.boards.map((b, i) => el("li", { class: i === w.current ? "on" : null },
+    body.replaceChildren(el("ul", { role: "list", class: "boards" }, w.boards.map((b, i) => el("li", { class: i === w.current ? "on" : null },
       el("button", { type: "button", class: "grow pick", "aria-current": i === w.current ? "true" : null, onclick: () => { const x = wb(); x.current = i; saveWb(x); d.close(); location.hash = "build/" + (b.step || "goal"); } }, el("strong", { text: b.name }), el("span", { class: "hint", text: plural(pieces(b).length, "piece") + (i === w.current ? ", open now" : "") })),
       iconBtn("edit", "Rename " + b.name, async () => { const n = await ask({ title: "Rename build", value: b.name }); if (!n) return; const x = wb(); x.boards[i].name = n; saveWb(x); draw(); }),
       w.boards.length > 1 ? iconBtn("trash", "Delete " + b.name, async () => { if (!await ask({ title: "Delete “" + b.name + "”?", text: "Its pieces and notes will be removed from this browser. This cannot be undone.", ok: "Delete", danger: true })) return; const x = wb(); x.boards.splice(i, 1); if (x.current > i || x.current >= x.boards.length) x.current = Math.max(0, x.current - 1); saveWb(x); draw(); }) : null))));

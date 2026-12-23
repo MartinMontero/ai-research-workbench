@@ -19,7 +19,7 @@ function quickFacts(it) {
   else if (it.openness === "closed") f.push(["closed", "Closed"]);
   return f;
 }
-export const factRow = it => el("ul", { class: "facts" }, quickFacts(it).map(([i, t]) => el("li", null, icon(i), t)));
+export const factRow = it => el("ul", { role: "list", class: "facts" }, quickFacts(it).map(([i, t]) => el("li", null, icon(i), t)));
 
 export function addBtn(it, after) {
   const b = el("button", { type: "button", class: "add" });
@@ -117,7 +117,7 @@ export function openItem(id, after) {
       el("div", { class: "sheet-body" },
         head,
         el("p", { class: "lead", text: it.giftWhy }),
-        el("ul", { class: "tiles" }, [["laptop", "Runs", label("runsLocally", it.runsLocally)], ["cost", "Cost", label("cost", it.cost)], [it.openness === "closed" ? "closed" : "open", "Openness", label("openness", it.openness)], ["stage", "Stage", label("maturity", it.maturity)]]
+        el("ul", { role: "list", class: "tiles" }, [["laptop", "Runs", label("runsLocally", it.runsLocally)], ["cost", "Cost", label("cost", it.cost)], [it.openness === "closed" ? "closed" : "open", "Openness", label("openness", it.openness)], ["stage", "Stage", label("maturity", it.maturity)]]
           .map(([i, k, v]) => el("li", null, icon(i), el("span", { class: "k", text: k }), el("span", { text: v })))),
         el("div", { class: "row" }, main, url && el("a", { class: "btn btn-text", href: url, target: "_blank", rel: "noopener noreferrer" }, el("span", { text: "Visit its page" }), icon("external"), el("span", { class: "sr", text: "(opens in a new tab)" }))),
         disclose("What it does", [el("p", { text: it.summary }), it.whyItMatters && el("p", { text: it.whyItMatters }), placeStrip(it.layer, it.layers || []), el("p", { class: "hint", text: layerName(it.layer) + ". " + D.layer[it.layer].q })], { icon: "info", open: true }),
@@ -125,9 +125,9 @@ export function openItem(id, after) {
         disclose("Judge it yourself", judge(it), { icon: "judgment" }),
         disclose(ct, [el("p", { text: c.note || "No note." }), c.date && el("p", { class: "hint", text: "Checked on " + c.date })], { icon: ci }),
         disclose("Details and links", [dl,
-          el("ul", { class: "links" }, more.map(l => el("li", null, extLink(safeUrl(l.url), l.label || "Link"))), found && el("li", null, extLink(found, /^https:\/\/github\.com\//.test(found) ? "Where it was found (GitHub)" : /^https:\/\/www\.anthropic\.com\//.test(found) ? "Where it was found (Anthropic)" : /^https:\/\/bc-ai\.ca\//.test(found) ? "Where it was found (BC + AI)" : /^https:\/\/www\.linkedin\.com\/newsletters\//.test(found) ? "Where it was found (LinkedIn newsletter)" : /^https:\/\/www\.linkedin\.com\/(in|company)\//.test(found) ? "Whose work it came from (LinkedIn profile)" : "Where it was found (LinkedIn)"))),
+          el("ul", { role: "list", class: "links" }, more.map(l => el("li", null, extLink(safeUrl(l.url), l.label || "Link"))), found && el("li", null, extLink(found, /^https:\/\/github\.com\//.test(found) ? "Where it was found (GitHub)" : /^https:\/\/www\.anthropic\.com\//.test(found) ? "Where it was found (Anthropic)" : /^https:\/\/bc-ai\.ca\//.test(found) ? "Where it was found (BC + AI)" : /^https:\/\/www\.linkedin\.com\/newsletters\//.test(found) ? "Where it was found (LinkedIn newsletter)" : /^https:\/\/www\.linkedin\.com\/(in|company)\//.test(found) ? "Whose work it came from (LinkedIn profile)" : "Where it was found (LinkedIn)"))),
           el("div", { class: "chips" }, (it.tags || []).map(t => el("button", { type: "button", class: "chip", text: t, "aria-label": "Show items about " + t, onclick: () => go("explore?tags=" + encodeURIComponent(t)) })))], { icon: "docs" }),
-        rel.length ? disclose("Connected items", el("ul", { class: "linklist" }, rel.map(o => el("li", null, el("button", { type: "button", onclick: () => { draw(o); d.scrollTop = 0; $("h2", d).focus(); } }, icon(o.kind), el("span", { class: "grow", text: o.title }), el("span", { class: "hint", text: D.layer[o.layer].short }))))), { icon: "learn", count: rel.length }) : null));
+        rel.length ? disclose("Connected items", el("ul", { role: "list", class: "linklist" }, rel.map(o => el("li", null, el("button", { type: "button", onclick: () => { draw(o); d.scrollTop = 0; $("h2", d).focus(); } }, icon(o.kind), el("span", { class: "grow", text: o.title }), el("span", { class: "hint", text: D.layer[o.layer].short }))))), { icon: "learn", count: rel.length }) : null));
     if (!d.dataset.ready) { d.dataset.ready = "1"; head.focus(); }
   }
 }
