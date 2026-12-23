@@ -2,7 +2,8 @@
 import { D, el, icon, btn, disclose, wb, saveWb, newBoard, pieces, snack, plural } from "./core.js";
 import { partnerArt } from "./art.js";
 import { choiceLinks } from "./choices.js";
-import { storyLead, giftSpread, howRead, figures, renderStory, firstSentence } from "./story.js";
+import { storyLead, giftSpread, howRead, figures, renderStory } from "./story.js";
+import { firstSentence, stepsFrom } from "./text.js";
 
 export const STEPS = [["goal", "Goal"], ["rules", "Rules"], ["pieces", "Pieces"], ["check", "Check"], ["take", "Take it"]];
 
@@ -26,15 +27,14 @@ export function roles(h = "h3") {
     asks(r.asks), el("p", { class: "note prose" }, icon("alert"), el("span", { text: r.limit }))];
 }
 // "...as a staff engineer would: give clear direction, break it into small steps, ... and ask why." becomes a short numbered list.
-// If the sentence is ever rewritten without that shape, it is shown as a plain paragraph.
+// If the sentence is ever rewritten without that shape, it is shown as a plain paragraph, and npm run check warns about it.
 function asks(text) {
-  const [, rest] = firstSentence(text), [second, tail] = firstSentence(rest), m = /^(.+?:)\s+(.+)\.$/.exec(tail);
-  if (!m || !second) return el("p", { class: "prose", text });
-  const steps = m[2].split(/,\s+(?:and\s+)?/).map(t => t.charAt(0).toUpperCase() + t.slice(1));
+  const s = stepsFrom(text);
+  if (!s) return el("p", { class: "prose", text });
   return el("div", { class: "callout" },
-    el("p", { text: firstSentence(text)[0] + " " + second }),
-    el("p", { class: "callout-lead", text: m[1] }),
-    el("ol", { class: "steps-list" }, steps.map(t => el("li", { text: t }))));
+    el("p", { text: s.intro }),
+    el("p", { class: "callout-lead", text: s.lead }),
+    el("ol", { class: "steps-list", role: "list" }, s.steps.map(t => el("li", { text: t }))));
 }
 
 export function renderStart(root) {
@@ -65,7 +65,7 @@ export function renderStart(root) {
       el("figure", { class: "hero-side" }, partnerArt(), el("figcaption", { class: "hint", text: "Your mind and will are the source. Each turn of this loop makes the result more yours." }))),
     storyLead(),
     el("section", null, el("h2", { text: "What this site helps you do" }),
-      el("ol", { class: "trio" },
+      el("ol", { class: "trio", role: "list" },
         does(1, "learn", "Understand", "See the eleven parts of an AI system, how each one works, and where builds break. Then read eighteen insights from the whole collection: what keeps happening, why, where a small push helps, and what could go wrong.", "enough of the mechanics to question what an AI tells you.", "#learn", "Learn how it works"),
         does(2, "judgment", "Judge", "Compare items by what they give people, how open they are, what they cost, where they run and how finished they are. Each one shows what was checked, when, and what could not be confirmed.", "reasons for choosing a piece, and reasons for refusing one.", "#explore", "Explore " + D.items.length + " items"),
         does(3, "build", "Build", "Go from a goal to a plan: your rules, your standard for good, the pieces, the gaps between them, and the decision only a person may make.", "a brief that tells your AI developer what to build and how to work with you.", "#build/goal", "Plan a build"))),

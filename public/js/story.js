@@ -2,6 +2,7 @@
 // Every number is counted from the data when the page opens, so the story cannot drift from the library.
 import { D, GIFTS, el, svg, icon, btn, disclose, label, layerName, giftName, tally, plural } from "./core.js";
 import { openItem } from "./item.js";
+import { firstSentence } from "./text.js";
 
 const WORDS = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
 const say = n => WORDS[n] || String(n);
@@ -108,12 +109,6 @@ function cover(tag, more) {
 }
 // The lead package on Start.
 export const storyLead = () => el("section", { class: "story lead-story" }, cover("h2", btn("paper", "Read the full story", null, { href: "#story", after: "next" })), nameSpread("h3"));
-
-// The first sentence of a passage, and the rest. Used to keep the overview short and put the "why" one tap away.
-export function firstSentence(text) {
-  const m = /^(.+?[.!?])\s+(\S[\s\S]*)$/.exec(text || "");
-  return m ? [m[1], m[2]] : [text, ""];
-}
 
 // compact: the overview on Start, with the second half of each description behind "Why it matters". The story shows all of it.
 export function giftSpread(h = "h3", compact = false) {

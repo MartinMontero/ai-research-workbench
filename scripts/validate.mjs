@@ -2,7 +2,7 @@
 // Exits with code 1 and lists every problem if anything is wrong.
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "public", "data");
 const meta = JSON.parse(readFileSync(join(root, "meta.json"), "utf8"));
 const raw = JSON.parse(readFileSync(join(root, "items.json"), "utf8"));
@@ -49,5 +49,14 @@ for (const p of choices.parts) {
   for (const id of p.items) if (!ids.has(id)) problems.push(`choices.json: "${p.id}" uses unknown item "${id}"`);
   for (const [, u] of p.sources) if (!/^https:\/\//.test(u)) problems.push(`choices.json: "${p.id}" source must start with https://`);
 }
+// Start reshapes two passages by their sentences, using the same code as the site. These do not block a deploy:
+// the page still shows the text, only in a plainer layout, so they are warnings.
+const { firstSentence, stepsFrom } = await import(pathToFileURL(join(root, "..", "js", "text.js")).href);
+const warnings = [];
+const asksSteps = stepsFrom(depth.roles?.asks);
+if (!asksSteps) warnings.push('depth.json roles.asks no longer reads as "intro. Lead-in: one, two, and three." Start will show it as a plain paragraph instead of numbered steps.');
+for (const g of Object.keys(meta.giftText || {})) if (!firstSentence(meta.giftText[g].text)[1]) warnings.push(`meta.json giftText.${g} has one sentence, so Start shows it with no "Why it matters" row.`);
+if (warnings.length) console.warn(warnings.map(w => "WARNING: " + w).join("\n"));
+else console.log(`OK: Start's staff-engineer passage reads as ${asksSteps.steps.length} steps.`);
 if (problems.length) { console.error(problems.join("\n")); console.error(`\n${problems.length} problem(s) in ${items.length} items.`); process.exit(1); }
 console.log(`OK: ${items.length} items, ${(meta.patterns || []).length} patterns.`);
