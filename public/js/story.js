@@ -2,6 +2,7 @@
 // Every number is counted from the data when the page opens, so the story cannot drift from the library.
 import { D, GIFTS, el, svg, icon, btn, disclose, label, layerName, giftName, tally, plural } from "./core.js";
 import { openItem } from "./item.js";
+import { firstSentence } from "./text.js";
 
 const WORDS = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
 const say = n => WORDS[n] || String(n);
@@ -109,14 +110,21 @@ function cover(tag, more) {
 // The lead package on Start.
 export const storyLead = () => el("section", { class: "story lead-story" }, cover("h2", btn("paper", "Read the full story", null, { href: "#story", after: "next" })), nameSpread("h3"));
 
-export function giftSpread(h = "h3") {
+// compact: the overview on Start, with the second half of each description behind "Why it matters". The story shows all of it.
+export function giftSpread(h = "h3", compact = false) {
   const f = figures();
-  return el("ul", { class: "gift-spread story" }, GIFTS.map(g => el("li", { class: "g-" + g },
-    el("p", { class: "numeral", "aria-hidden": "true", text: f.gift[g] }),
-    el(h, null, icon(g), label("gift", g)),
-    el("p", { text: D.meta.giftText[g].text }),
-    el("p", { class: "question", text: D.meta.giftText[g].ask }),
-    el("a", { class: "more", href: "#explore?gift=" + g }, `${f.gift[g]} mainly do this, ${f.anyGift[g]} do it at all`, icon("next")))));
+  return el("ul", { class: "gift-spread story" + (compact ? " compact" : "") }, GIFTS.map(g => {
+    const t = D.meta.giftText[g], [lead, rest] = compact ? firstSentence(t.text) : [t.text, ""];
+    const question = el("p", { class: "question", text: t.ask });
+    return el("li", { class: "g-" + g },
+      el("p", { class: "numeral", "aria-hidden": "true", text: f.gift[g] }),
+      el(h, null, icon(g), label("gift", g)),
+      compact ? question : null,
+      el("p", { class: "gift-text", text: lead }),
+      rest ? el("details", { class: "why" }, el("summary", null, el("span", { text: "Why it matters" }), icon("down", "chev")), el("p", { text: rest })) : null,
+      compact ? null : question,
+      el("a", { class: "more", href: "#explore?gift=" + g }, `${f.gift[g]} mainly do this, ${f.anyGift[g]} do it at all`, icon("next")));
+  }));
 }
 
 // One item seen two ways: which layer it sits in, and which gift it carries.
@@ -126,7 +134,10 @@ function lensArt() {
     lens(104, "Layer", "where it sits", Array.from({ length: 11 }, (_, i) => { const y = 45 + i * 11, w = Math.sqrt(68 * 68 - (y - 100) ** 2); return svg("path", { d: `M${(104 - w).toFixed(1)} ${y}H${(104 + w).toFixed(1)}`, class: i === 4 ? "a-line on" : "a-line" }); })),
     lens(312, "Gift", "what it gives people", [put("fire", 288, 34, 48, "i-fire"), put("training", 254, 98, 48, "i-training"), put("judgment", 322, 98, 48, "i-judgment")]));
 }
-export const howRead = h => el("div", { class: "how-read story" }, el("figure", null, lensArt()), el("div", null, el(h, { text: "How it is read" }), el("p", { text: D.meta.about[1] })));
+export function howRead(h) {
+  const [lead, rest] = firstSentence(D.meta.about[1]);
+  return el("div", { class: "how-read story" }, el("figure", null, lensArt()), el("div", null, el(h, { text: "How it is read" }), el("p", { class: "lead-line", text: lead }), rest ? el("p", { text: rest }) : null));
+}
 
 function strata() {
   const n = figures().layer, rows = [...D.meta.layers].reverse();
