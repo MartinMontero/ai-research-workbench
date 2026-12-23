@@ -46,7 +46,7 @@ export function renderStart(root) {
     storyLead(),
     el("section", null, el("h2", { text: "What this site helps you do" }),
       el("ul", { class: "trio" },
-        does("learn", "Understand", "See the eleven parts of an AI system, how each one works, and where builds break. Then read sixteen insights from the whole collection: what keeps happening, why, where a small push helps, and what could go wrong.", "enough of the mechanics to question what an AI tells you.", "#learn", "Learn how it works"),
+        does("learn", "Understand", "See the eleven parts of an AI system, how each one works, and where builds break. Then read eighteen insights from the whole collection: what keeps happening, why, where a small push helps, and what could go wrong.", "enough of the mechanics to question what an AI tells you.", "#learn", "Learn how it works"),
         does("judgment", "Judge", "Compare items by what they give people, how open they are, what they cost, where they run and how finished they are. Each one shows what was checked, when, and what could not be confirmed.", "reasons for choosing a piece, and reasons for refusing one.", "#explore", "Explore " + D.items.length + " items"),
         does("build", "Build", "Go from a goal to a plan: your rules, your standard for good, the pieces, the gaps between them, and the decision only a person may make.", "a brief that tells your AI developer what to build and how to work with you.", "#build/goal", "Plan a build"))),
     el("section", { class: "reading" }, howRead("h2"), giftSpread()),

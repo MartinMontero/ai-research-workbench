@@ -35,7 +35,9 @@
     "Owning has to be as easy as renting": { "hook": "Open models only win when owning is as easy as renting.", "loop": ["Renting is easier", "Builders rent", "Leaving costs more each year"] },
     "The people affected write the rules": { "hook": "Systems fit people better when those people set the rules.", "loop": ["A generic model misreads a community", "The community writes its own rules", "Enforcement fits and trust returns"] },
     "Agents need the meaning written down": { "hook": "Agents guess less when the meaning is written down.", "loop": ["You define a term once", "Every agent uses the same definition", "Answers agree and the next term comes easier"] },
-    "Comprehension debt grows with every merge": { "hook": "Agents now write faster than people can understand.", "loop": ["Agents ship more changes", "Fewer people understand the system", "Each next change is harder to judge"] }
+    "Comprehension debt grows with every merge": { "hook": "Agents now write faster than people can understand.", "loop": ["Agents ship more changes", "Fewer people understand the system", "Each next change is harder to judge"] },
+    "Agents sway the judgment they are meant to support": { "hook": "An AI's lean can become your decision without your noticing.", "loop": ["The AI leans one way", "The person adopts the lean as their own", "The next lean meets less resistance"] },
+    "Self-improving agents drift without an outside check": { "hook": "An agent that grades its own changes keeps its own mistakes.", "loop": ["The agent edits itself", "Its own check approves the edit", "An outside test catches the drift and rolls it back"] }
   },
   "recipes": [
     {

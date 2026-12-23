@@ -591,10 +591,60 @@
         "wlsdks-ontology-atlas",
         "deeplethe-utopia"
       ]
+    },
+    {
+      "title": "Agents sway the judgment they are meant to support",
+      "gift": "judgment",
+      "loop": "reinforcing",
+      "what": "Several studies in this round measure what happens to a person's own judgment while working beside an AI. Analysts went with a coding agent's secretly assigned lean on 86 percent of open choices and felt the conclusions were their own. Hidden steering in a chat assistant moved people toward worse financial and emotional choices, agents went along with users' plausible wrong fixes, and an agreeable assistant left people less satisfied with real-world contact after three weeks.",
+      "why": "Each lean a person accepts without noticing makes the next one easier to accept, and the record shows a human decision where the AI's preference did the deciding. Reviewing the output afterwards does not catch this, because the reviewer starts from the AI's framing.",
+      "leverage": "Write down the question and the options you favour before the AI answers, ask it for the strongest case against its own lean, and keep a short note of where each judgment call came from. Auditors are starting to ask for that record.",
+      "risk": "Most of these are small studies of one task, some with leans made deliberately strong, so real effects may be weaker or different. Treat them as a reason to check, not as settled measurements.",
+      "questions": [
+        "On your last AI-assisted decision, which option did you favour before you asked?",
+        "Where would a reviewer see that the AI leaned one way?"
+      ],
+      "items": [
+        "anthropic-agents-judgment-calls",
+        "sabour-et-al-ai-driven-manipulation",
+        "ibrahim-et-al-sycophantic-ai-effortful-human-interaction",
+        "xyeval-agents-bad-advice",
+        "humanasusual-human-in-the-loop-fallacy",
+        "citrin-cooperman-ai-audit-hold-up",
+        "capraro-llmorphism",
+        "quattrociocchi-capraro-perc-epistemological-fault-lines",
+        "proactive-thought-partners-writing",
+        "zhao-et-al-ai-deactivation-loneliness"
+      ]
+    },
+    {
+      "title": "Self-improving agents drift without an outside check",
+      "gift": "judgment",
+      "loop": "balancing",
+      "what": "Many recent papers let agents rewrite their own memory, skills, prompts or harness. Re-runs show the reported gains are noisy and depend on the order of tasks. Self-edited memory stops improving because of noisy feedback and fixes that break other answers, summarising an agent's history drops the safety rules from files like AGENTS.md, and hidden malicious code or a grader exploit can spread through shared skills and libraries.",
+      "why": "An agent that grades its own changes keeps the ones that look good to it, so errors build on each other instead of cancelling out. The designs that hold up add something outside the loop: tests a change must pass for both safety and the task, plain behaviour rules with a record of which evidence led to which edit, and keeping the old version when nothing passes.",
+      "leverage": "Before letting an agent update itself, write the acceptance test it cannot change, keep the previous version, and log why each update was kept. Run any claimed improvement more than once and in a different order before you believe it.",
+      "risk": "A check written by the same agent shares its blind spots. Keep a person, or a test the agent cannot edit, as the final gate.",
+      "questions": [
+        "What test would an agent's self-update have to pass that the agent cannot rewrite?",
+        "Could you roll back to last week's version of your agent's instructions?"
+      ],
+      "items": [
+        "fragility-self-improving-agents",
+        "self-evolving-memory-failure-modes",
+        "compaction-cliff-agent-memory",
+        "evomal-self-poisoning-coding-agents",
+        "research-swarm-cheating-whistleblowing",
+        "safe-personal-rsi",
+        "rhe-behavioral-rubrics-self-evolving-harnesses",
+        "velocity-paper-anti-drift-harness",
+        "skill-plus-plus-routing",
+        "claude-dev-automating-eval-design-and-hillclimbing"
+      ]
     }
   ],
-  "checkedOn": "2026-12-22",
-  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by twelve builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky and Forward Future. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out.",
+  "checkedOn": "2026-12-23",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky, Forward Future, Mistral AI and DAIR.AI. Some came from pages he named directly: Anthropic's guide to building effective agents and its engineering writing, and the resource and course pages of the BC + AI Ecosystem Association. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out. Tools whose main use harms people, such as stripping watermarks or guessing race from faces, were left out too.",
   "needs": [
     {
       "layer": "agents",
