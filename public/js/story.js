@@ -94,10 +94,10 @@ const NAME = [
   ["promethean", "Promethean", "Prometheus gave people fire. Fire was not enough.", "In Plato's telling, people had fire and the skill to use it, but could not live together until they were also given justice and respect. AI is a fire like that. It needs craft, and it needs judgment that belongs to everyone."],
   ["workbench", "Workbench", "A place to make something, not only to read about it.", "Bring a goal and your own rules. Choose the pieces, see what is missing, and leave with a plan your AI developer can build from."]];
 const nameSpread = h => el("div", { class: "name-spread" }, el(h, { text: "Why it is called that" }),
-  el("ul", null, NAME.map(([id, word, line, text]) => el("li", { class: "n-" + id }, NAME_ART[id](), el(h === "h2" ? "h3" : "h4", { text: word }), el("p", { class: "name-line", text: line }), el("p", { text })))));
+  el("ul", { role: "list" }, NAME.map(([id, word, line, text]) => el("li", { class: "n-" + id }, NAME_ART[id](), el(h === "h2" ? "h3" : "h4", { text: word }), el("p", { class: "name-line", text: line }), el("p", { text })))));
 
 /* ---------- pieces shared with Start ---------- */
-const giftKey = () => el("ul", { class: "story-key" }, GIFTS.map(g => el("li", null, el("span", { class: "swatch b-" + g }), giftName(g))));
+const giftKey = () => el("ul", { role: "list", class: "story-key" }, GIFTS.map(g => el("li", null, el("span", { class: "swatch b-" + g }), giftName(g))));
 function cover(tag, more) {
   return el("div", { class: "cover" },
     el("div", { class: "cover-text" },
@@ -113,7 +113,7 @@ export const storyLead = () => el("section", { class: "story lead-story" }, cove
 // compact: the overview on Start, with the second half of each description behind "Why it matters". The story shows all of it.
 export function giftSpread(h = "h3", compact = false) {
   const f = figures();
-  return el("ul", { class: "gift-spread story" + (compact ? " compact" : "") }, GIFTS.map(g => {
+  return el("ul", { role: "list", class: "gift-spread story" + (compact ? " compact" : "") }, GIFTS.map(g => {
     const t = D.meta.giftText[g], [lead, rest] = compact ? firstSentence(t.text) : [t.text, ""];
     const question = el("p", { class: "question", text: t.ask });
     return el("li", { class: "g-" + g },
@@ -141,7 +141,7 @@ export function howRead(h) {
 
 function strata() {
   const n = figures().layer, rows = [...D.meta.layers].reverse();
-  return el("ol", { class: "strata" }, rows.map((l, i) => {
+  return el("ol", { role: "list", class: "strata" }, rows.map((l, i) => {
     const c = n[l.id] || 0, cols = 23;
     return el("li", { style: `--depth:${Math.round(i / (rows.length - 1) * 100)}%` }, el("a", { href: "#explore?layer=" + l.id },
       icon(l.id), el("span", { class: "what" }, el("strong", { text: l.name }), el("span", { text: l.q })),
@@ -152,7 +152,7 @@ function strata() {
 // What happened to every saved post, as four large counts.
 function trail() {
   const f = figures();
-  return el("ol", { class: "trail" }, [["note", f.total, "items saved", "Each one began as a saved LinkedIn post, a GitHub star or repository, the recent work of a person or organisation the curator follows, or a resource page he named."], ["check", f.found, "found at their source", "The paper, repository or product page was read."], ["swap", f.moved, "had moved", "A new address, a new name or a replacement."], ["alert", f.unsure, "not confirmed", "Kept, and labelled so you know."]]
+  return el("ol", { role: "list", class: "trail" }, [["note", f.total, "items saved", "Each one began as a saved LinkedIn post, a GitHub star or repository, the recent work of a person or organisation the curator follows, or a resource page he named."], ["check", f.found, "found at their source", "The paper, repository or product page was read."], ["swap", f.moved, "had moved", "A new address, a new name or a replacement."], ["alert", f.unsure, "not confirmed", "Kept, and labelled so you know."]]
     .map(([ic, n, what, why]) => el("li", null, icon(ic), el("strong", { class: "numeral", text: n }), el("span", { class: "trail-what", text: what }), el("span", { text: why }))));
 }
 // A real item, with each label explained beside it.
@@ -179,7 +179,7 @@ export function renderStory(root, extras) {
     step("count", "There is far more fire than training", `Of the ${f.total}, ${f.gift.fire} mainly hand people a new capability. Another ${f.gift.judgment} mainly help people judge what that capability does. Only ${f.gift.training} mainly teach anyone to use it.`, `That is about ${Math.round(f.gift.fire / f.gift.training)} items of power for each one of instruction. It is the reason this site is a workbench and not only a list.`),
     step("hold", "Some of it can be truly yours", "A capability you rent can be repriced or withdrawn. So ask three things: is it free, is it open, and can it run on a machine you own?", `${f.hold} of the ${f.total} pass all three. The others cost money, stay closed, depend on someone else's computers or do not say. Some are papers and guides, which you read and do not run.`)];
   const unsure = D.items.filter(it => it.check.status !== "ok" && it.check.status !== "moved"), moved = D.items.filter(it => it.check.status === "moved");
-  const receipts = list => el("ul", { class: "receipts" }, list.map(it => el("li", null, el("button", { type: "button", onclick: () => openItem(it.id) }, el("span", { text: it.title }), icon("next")))));
+  const receipts = list => el("ul", { role: "list", class: "receipts" }, list.map(it => el("li", null, el("button", { type: "button", onclick: () => openItem(it.id) }, el("span", { text: it.title }), icon("next")))));
   const column = (title, ...ps) => el("div", { class: "column" }, el("h2", { text: title }), ps.map(text => el("p", { text })));
 
   root.append(el("article", { class: "story" },

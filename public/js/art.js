@@ -122,7 +122,7 @@ function wrap(t, max) {
 
 export function bars(counts, keys, name, pick, thin) {
   const max = Math.max(...keys.map(k => counts[k] || 0), 1);
-  return el("ul", { class: "bars" }, keys.map(k => {
+  return el("ul", { role: "list", class: "bars" }, keys.map(k => {
     const n = counts[k] || 0, low = (thin || []).includes(k);
     const inner = [el("span", { class: "bar-name", text: name(k) }), el("span", { class: "bar-track" }, el("span", { class: "bar" + (low ? " thin" : "") + (GIFTS.includes(k) ? " g-" + k : ""), style: `width:${Math.max(1, n / max * 100)}%` })), el("span", { class: "bar-n", text: n + (low ? " thin" : "") })];
     return el("li", null, pick ? el("button", { type: "button", class: "bar-row", onclick: () => pick(k) }, inner) : el("div", { class: "bar-row" }, inner));
