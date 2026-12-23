@@ -67,3 +67,7 @@ load().then(() => {
 }).catch(e => {
   view.replaceChildren(el("div", { class: "empty" }, icon("alert"), el("h1", { text: "The library did not load" }), el("p", { text: "Check your connection and try again. (" + e.message + ")" }), btn("filled", "Try again", () => location.reload())));
 });
+
+// The phone navigation can wrap onto two rows when text is enlarged. Its real height keeps focused items and the end of the page clear of it.
+const rail = document.querySelector(".rail");
+if (rail && "ResizeObserver" in window) new ResizeObserver(() => document.documentElement.style.setProperty("--rail-h", rail.offsetHeight + "px")).observe(rail);
