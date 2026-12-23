@@ -277,6 +277,7 @@ article.story { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(-
 .gift-spread.compact .more { margin-top: auto; padding-top: var(--space-1); border-top: var(--border) solid color-mix(in srgb, currentColor 35%, transparent); }
 .why { font-family: var(--font); }
 .why > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-1); min-height: var(--target); font-size: var(--type-label); font-weight: 600; list-style: none; border-radius: var(--radius-sm); }
+.why > summary:focus-visible { outline-offset: var(--space-1); }
 .why > summary:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .why > summary .icon { width: 1.25rem; height: 1.25rem; }
 .why > p { padding-bottom: var(--space-1); font-size: var(--type-body); line-height: var(--leading-prose); }
