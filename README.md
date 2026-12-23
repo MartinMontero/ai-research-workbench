@@ -1,64 +1,126 @@
-# Augmented Intelligence and Promethean Workbench
+# Augmented Intelligence & Promethean Workbench
 
-A library and workbench for people who build with AI by directing it. The person is the architect: they hold the purpose, the taste and the judgment. AI is the developer: it writes, runs, tests and explains the code. Behind it is a library of 2,063 AI papers, tools, models, datasets and guides, each with a record of its source check.
+A plain-language library and planning workbench for people who build with AI by directing it—no coding background required.
 
-It is a static site: HTML, CSS and JavaScript plus five JSON data files. It makes no requests to any other server, needs no account or key, and fits Cloudflare Workers' free static-asset serving.
+**Open the live workbench:** [fire.wecanjustbuildthings.dev](https://fire.wecanjustbuildthings.dev)  
+*Free to use. No account, no API key, and no software to install.*
 
-## The journey
+![The Start page of the Augmented Intelligence and Promethean Workbench, showing the opening orientation, role breakdown, and six starting goals](fire-start-screenshot.jpg)
 
-- **Start:** what this is, the opening of the story, what the site helps you do, who does what, and six goals to begin from.
-- **Story:** an illustrated feature on what this is and how to read the library. Its numbers are counted from the data when the page opens. It opens with what the site is and why it has its name, then sets the curator's About text as illustrated chapters.
-- **Learn:** a map of the eleven parts of an AI system with a guided tour and a technical reading of each part, a plain-English guide to four choices (open source or open weights, local or cloud, free or paid, chatbot or local harness), eighteen insights drawn as loops, a five-question practice round, and the collection in numbers.
-- **Explore:** search and filter every item. Each item opens to a short answer first, with the source check, licence, links and connections one tap further.
-- **Build:** goal, rules, pieces, check, take it. The check step uses the same map to show what is missing. The result is a brief to paste into an AI assistant, a Markdown plan, or a backup file.
+---
 
-Builds, notes and answers stay in the browser. Links and saved boards from the first version still work.
+## Why This Exists
 
-## Files
+Most AI resources are either written for machine-learning engineers or buried in marketing hype. If you have a real problem to solve and want to direct an AI assistant to build it, you do not need to memorize syntax—you need clear mental models, trustworthy references, and a structured way to hand off what you want built.
 
+This workbench is built around a straightforward division of labor:
+
+* **You are the architect.** You hold the purpose, the taste, and the judgment.
+* **AI is the developer.** It writes, runs, tests, and explains the code.
+
+Behind the interface sits a curated library of **2,063 AI papers, tools, models, datasets, and guides**, each carrying a dated record showing when its source link was last verified.
+
+---
+
+## How to Use the Workbench
+
+The site is organized as a five-part journey. You can move through it in order or jump straight to the view you need.
+
+### 1. Start — Get your bearings
+A quick orientation to what the workbench is, how the human-and-AI roles split, and six concrete goals you can pick to jump straight into building.
+
+### 2. Story — Understand the framework
+An illustrated, chapter-by-chapter read explaining why the library exists, how its three core themes (*fire*, *training*, and *judgment*) fit together, and how to read the collection. All collection counts calculate live from the underlying data.
+
+### 3. Learn — Build your mental model
+Plain-English reference material designed to help you make informed decisions before you prompt:
+* **System Map:** A guided tour and deeper reading of the eleven parts of an AI system.
+* **Four Practical Choices:** Clear trade-offs on open source vs. open weights, local vs. cloud, free vs. paid, and chat interfaces vs. local harnesses.
+* **Eighteen Insights & Practice:** Core engineering ideas drawn as visual loops, followed by a five-question practice round and the collection in numbers.
+
+### 4. Explore — Search the library
+Search and filter all 2,063 items without getting buried in jargon. Every item opens to a plain, short summary first; its source-check status, license, links, and related concepts sit one tap deeper.
+
+### 5. Build — Leave with a working brief
+A five-step guided workspace (**Goal → Rules → Pieces → Check → Take it**) that maps your plan against the eleven-part system diagram to flag anything you may have overlooked. When you finish, export a clean brief ready to paste into an AI assistant, a Markdown plan, or a local backup file.
+
+---
+
+## Private and Lightweight by Design
+
+* **Your work stays on your device.** Saved builds, notes, and practice answers live in your browser—nothing is uploaded to a remote database.
+* **No tracking or third-party servers.** The workbench is a self-contained static site (HTML, CSS, JavaScript, and five JSON data files) hosted on Cloudflare Workers.
+* **Built for comfortable reading.** Automatically adapts to your device's light or dark theme, supports full keyboard navigation, and meets WCAG 2.2 AA accessibility standards across desktop, tablet, and phone screens.
+
+---
+
+## Running or Deploying Your Own Copy
+
+You do not need to touch code to use the site. If you want to run a local copy, customize the library, or deploy your own version to Cloudflare Workers (free static-asset tier), you will need [Node.js 20 or newer](https://nodejs.org/).
+
+```bash
+# 1. Verify that all 2,063 library records and formatting checks pass
+npm run check
+
+# 2. Preview the site locally at http://localhost:8787
+npx wrangler dev
 ```
-public/index.html       page shell
-public/tokens.css       design tokens: the only place raw colours and sizes live
-public/app.css          components
-public/js/main.js       navigation
-public/js/story.js      the feature story and its drawings
-public/js/core.js       shared helpers, data, saved state, dialogs
-public/js/art.js        the drawings: system map, gifts, loops, bars
-public/js/start.js, learn.js, choices.js, explore.js, build.js, item.js   the views
-public/js/icons.js      Lucide icons (ISC licence)
-public/data/items.json  the library
-public/data/meta.json   layers, links between them, labels, insights
-public/data/guide.json  plain-language labels, the tour, starting points, loop diagrams
-public/data/depth.json  how each part works, what people decide, what to ask an AI
-public/data/choices.json  the four choices: text, tables, sources. Plans and figures age, so recheck them and update "checked"
-public/logo.svg         the Promethean fire logo, favicon.svg is its small version
-public/llms.txt         a summary for AI tools
-scripts/validate.mjs    checks the data before deploy
-wrangler.jsonc          Cloudflare Workers config (static assets only)
-```
 
-## Design rules
+To publish your own copy to Cloudflare Workers, change `"name"` in `wrangler.jsonc` first, then run:
 
-Material 3 tokens with Apple-style restraint. Colour comes from Material Color Utilities with the seed `#23395B`. Use tokens in components, never raw values. One filled button per view. Bottom bar under 600px, rail above. WCAG 2.2 AA in light and dark.
-
-## Run it yourself
-
-You need Node.js 20 or newer.
-
-```powershell
-npm run check     # validate the data
-npx wrangler dev  # local preview at http://localhost:8787
-```
-
-## Deploy your own copy
-
-```powershell
+```bash
 npx wrangler login
 npm run deploy
 ```
 
-Change `name` in `wrangler.jsonc` first if you deploy to your own account.
+> **Tip for non-developers:** If you want to customize the library or layout without editing files by hand, open this repository in an AI coding assistant—the project includes data validation checks (`npm run check`) and self-contained files designed for safe, assisted edits.
 
-## Adding or correcting an item
+---
 
-Edit `public/data/items.json`. Each item needs `id`, `title`, `kind`, `url`, `layer`, `tags`, `summary` and a `gift` (`fire`, `training` or `judgment`), and a `check` with `status` (`ok`, `moved`, `dead` or `unverified`) and the date it was checked. Allowed values for `kind`, `openness`, `cost`, `maturity` and `runsLocally` are listed in `meta.json`. If you rename an insight in `meta.json`, rename it in `guide.json` too. Run `npm run check` before deploying.
+<details>
+<summary><strong>For Contributors &amp; AI Assistants: Project Files, Design Rules, and Data Schema</strong></summary>
+
+### Project Structure
+
+```text
+public/index.html        Page shell
+public/tokens.css        Design tokens (the only place raw colors and sizes live)
+public/app.css           Shared components and layout primitives
+public/js/main.js        Navigation and mobile bar clearance
+public/js/text.js        Shared sentence splitting and prose-list helpers
+public/js/story.js       Feature story and illustrations
+public/js/core.js        Shared helpers, data loading, saved state, dialogs
+public/js/art.js         Visualizations: system map, gifts, loops, bars
+public/js/start.js       Start view (plus learn.js, choices.js, explore.js, build.js, item.js)
+public/js/icons.js       Lucide icons (ISC license)
+public/data/items.json   The 2,063-item library
+public/data/meta.json    Layers, cross-layer links, labels, and insights
+public/data/guide.json   Plain-language labels, tour, starting points, loop diagrams
+public/data/depth.json   How each part works, human decisions, and prompts to ask an AI
+public/data/choices.json The four choices: prose, tables, and dated sources
+public/logo.svg          Promethean fire mark (favicon.svg for small sizes)
+public/llms.txt          Plain-text summary for AI tools
+scripts/validate.mjs     Pre-deploy data and prose-parsing validator
+wrangler.jsonc           Cloudflare Workers static-asset config
+```
+
+### Design & Accessibility Rules
+* **Tokens:** Material 3 color tokens generated from seed `#23395B` with restrained spacing and typography. Never hardcode raw colors or sizes inside components—define them in `public/tokens.css`.
+* **Restraint:** Keep one filled primary button per view. Navigation renders as a bottom bar under `600px` and a side rail at `600px` and wider.
+* **Accessibility:** Maintain WCAG 2.2 AA contrast in light and dark modes, `200%` text-zoom reflow without horizontal overflow, and full keyboard navigation.
+
+### Adding or Correcting Library Items
+Edit `public/data/items.json`. Every entry requires:
+* `id`, `title`, `kind`, `url`, `layer`, `tags`, `summary`
+* `gift`: `"fire"`, `"training"`, or `"judgment"`
+* `check`: `{ "status": "ok" | "moved" | "dead" | "unverified", "date": "YYYY-MM-DD" }`
+
+Allowed values for `kind`, `openness`, `cost`, `maturity`, and `runsLocally` are defined in `public/data/meta.json`. If you rename an insight in `meta.json`, update its matching entry in `public/data/guide.json`. Because pricing plans and tool figures age over time, recheck `public/data/choices.json` periodically and update its `"checked"` date. Always run `npm run check` before deploying.
+
+</details>
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
