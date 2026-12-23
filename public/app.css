@@ -377,7 +377,9 @@ article.story { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(-
 .map { min-width: 0; display: grid; gap: var(--space-1); }
 .map-side .btn-filled { justify-self: start; }
 @media (max-width: 599px) {
-  .map-side { position: sticky; bottom: calc(var(--target) + var(--space-3) + env(safe-area-inset-bottom)); z-index: 4; max-height: 46dvh; overflow-y: auto; padding: var(--space-2); gap: var(--space-1); background: var(--md-sys-color-surface-container-high); box-shadow: var(--elevation-2); }
+  /* While the map's details panel sits over the bottom of the screen, keyboard focus scrolls map parts above it as well as above the navigation. */
+  html:has(.map-side) { scroll-padding-bottom: calc(var(--rail-h, calc(var(--target) * 2)) + 46dvh + var(--space-3)); }
+  .map-side { position: sticky; bottom: max(calc(var(--target) + var(--space-3) + env(safe-area-inset-bottom)), calc(var(--rail-h, 0px) + var(--space-1))); z-index: 4; max-height: 46dvh; overflow-y: auto; padding: var(--space-2); gap: var(--space-1); background: var(--md-sys-color-surface-container-high); box-shadow: var(--elevation-2); }
 }
 .sysmap { display: block; width: 100%; height: auto; max-height: 80vh; }
 .sysmap .node[role="button"] { cursor: pointer; }

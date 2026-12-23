@@ -48,7 +48,8 @@ export function systemMap(o) {
     if (near.has(l)) cls.push("near");
     if (o.have) cls.push(o.have.has(l) ? "have" : o.missing && o.missing.has(l) ? "missing" : "idle");
     if ((o.thin || []).includes(l)) cls.push("thin");
-    const says = layerName(l) + (n != null ? ", " + plural(n, "item") : "") + ((o.thin || []).includes(l) ? ", thin" : "") + (o.have ? (o.have.has(l) ? ", in your build" : o.missing && o.missing.has(l) ? ", missing" : ", not in your build") : "");
+    // The spoken name starts with the label people see under the circle, so voice control and screen readers match it. The count badge is in the name, so its own text is hidden from them.
+    const says = layerShort(l) + (n != null ? ", " + plural(n, "item") : "") + (layerName(l) !== layerShort(l) ? ". " + layerName(l) : "") + ((o.thin || []).includes(l) ? ", thin" : "") + (o.have ? (o.have.has(l) ? ", in your build" : o.missing && o.missing.has(l) ? ", missing" : ", not in your build") : "");
     const act = o.pick && (() => o.pick(l));
     root.append(svg("g", {
       class: cls.join(" "), "data-layer": l, tabindex: act ? 0 : null, role: act ? "button" : null, "aria-pressed": act ? String(o.sel === l) : null, "aria-label": act ? says : null,
@@ -58,8 +59,9 @@ export function systemMap(o) {
       svg("circle", { cx: x, cy: y, r: R, class: "disc" }),
       glyph(l, x, y, R * 0.88),
       svg("text", { x, y: y + R + (L === WIDE ? 23 : 19), class: "name", text: layerShort(l) }),
-      n != null && svg("g", { class: "badge" }, svg("rect", L === WIDE ? { x: x + 12, y: y - R - 9, width: 42, height: 25, rx: 12.5 } : { x: x + 10, y: y - R - 8, width: 34, height: 21, rx: 10.5 }), svg("text", L === WIDE ? { x: x + 33, y: y - R + 10, text: n } : { x: x + 27, y: y - R + 7, text: n })),
-      o.have && o.missing && o.missing.has(l) && svg("g", { class: "badge warn" }, svg("circle", { cx: x + 24, cy: y - 24, r: 11 }), glyph("plus", x + 24, y - 24, 15))
+      n != null && " ", // keeps the label and the count apart as words, as people read them
+      n != null && svg("g", { class: "badge", "aria-hidden": "true" }, svg("rect", L === WIDE ? { x: x + 12, y: y - R - 9, width: 42, height: 25, rx: 12.5 } : { x: x + 10, y: y - R - 8, width: 34, height: 21, rx: 10.5 }), svg("text", L === WIDE ? { x: x + 33, y: y - R + 10, text: n } : { x: x + 27, y: y - R + 7, text: n })),
+      o.have && o.missing && o.missing.has(l) && svg("g", { class: "badge warn", "aria-hidden": "true" }, svg("circle", { cx: x + 24, cy: y - 24, r: 11 }), glyph("plus", x + 24, y - 24, 15))
     ));
   });
   return root;
