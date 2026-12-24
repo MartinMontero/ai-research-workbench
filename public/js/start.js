@@ -78,5 +78,5 @@ export const renderAbout = root => renderStory(root, [
   disclose("Who does what: you and the AI", roles(), { icon: "interface" }),
   disclose("Your privacy", [el("p", { text: "The site makes no requests to any other server. Your builds, notes and answers are stored only in this browser." }), btn("tonal", "Download everything I saved", () => exportAll(), { icon: "download" })], { icon: "closed" })]);
 function exportAll() {
-  import("./core.js").then(({ download, progress }) => { download("my-ai-workbench.json", JSON.stringify({ boards: wb().boards, progress: progress() }, null, 2), "application/json"); snack("Saved to your downloads"); });
+  import("./core.js").then(({ download, progress, handoffDrafts }) => { download("my-ai-workbench.json", JSON.stringify({ boards: wb().boards, progress: progress(), handoffDrafts: handoffDrafts() }, null, 2), "application/json"); snack("Saved to your downloads"); });
 }

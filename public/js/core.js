@@ -122,6 +122,12 @@ export function toggleItem(id, quiet) {
     : location.hash.startsWith("#build") ? ["Undo", undoAdd] : ["Open build", () => { location.hash = "build/pieces"; }]);
   return !was;
 }
+// Handoff drafts: reasoning answers and piece roles for the WeCan export. Kept apart from builds so the backup format stays as it is.
+const H_KEY = "airw.handoff.v1";
+const draftKey = b => (b.created || "") + "|" + b.name;
+export const handoffDrafts = () => (read(H_KEY) || {});
+export const handoffDraft = b => ({ answers: {}, open: {}, roles: {}, ...(handoffDrafts()[draftKey(b)] || {}) });
+export function saveHandoffDraft(b, d) { const all = handoffDrafts(); all[draftKey(b)] = d; write(H_KEY, all); }
 export function progress() { return { insights: {}, answers: {}, verdicts: {}, walked: false, rounds: 0, ...(read(P_KEY) || {}) }; }
 export function editProgress(fn) { const p = progress(); fn(p); write(P_KEY, p); }
 

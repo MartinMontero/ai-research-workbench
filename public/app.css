@@ -510,6 +510,9 @@ button.bar-row:hover { background: var(--md-sys-color-surface-container-high); }
 .switch input:checked + .track { background: var(--md-sys-color-primary); border-color: var(--md-sys-color-primary); }
 .switch input:checked + .track::after { left: 1.375rem; width: 1.5rem; height: 1.5rem; background: var(--md-sys-color-on-primary); }
 .switch:has(input:focus-visible) { outline: var(--focus-width) solid var(--md-sys-color-primary); outline-offset: var(--border-strong); }
+/* Handoff sheet: a plain checkbox with a 48px row and a 24px box, so it meets the target-size minimum. */
+.leave-open { min-height: var(--target); }
+.leave-open input { width: var(--space-3); height: var(--space-3); margin: 0; accent-color: var(--md-sys-color-primary); }
 .slots { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); max-width: 52rem; width: 100%; }
 .slot { border-radius: var(--radius-lg); background: var(--md-sys-color-surface-container-low); }
 .slot > summary { min-height: 4.5rem; border-radius: var(--radius-lg); font-weight: 400; }
