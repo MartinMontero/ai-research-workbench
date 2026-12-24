@@ -1,5 +1,5 @@
 // Build: five short steps from a goal to a plan someone can act on.
-import { D, GIFTS, $, el, icon, btn, iconBtn, disclose, label, layerName, giftName, values, wb, saveWb, board, editBoard, newBoard, pieces, gaps, ruleBreaks, toggleItem, progress, snack, ask, sheet, copyText, download, safeUrl, plural, handoffDraft, saveHandoffDraft } from "./core.js";
+import { D, GIFTS, $, el, icon, btn, iconBtn, disclose, label, layerName, giftName, values, wb, saveWb, board, editBoard, newBoard, pieces, gaps, ruleBreaks, toggleItem, progress, snack, ask, sheet, copyText, download, safeUrl, plural, handoffDraft, saveHandoffDraft, deleteHandoffDraft } from "./core.js";
 import { toHandoff, validateHandoff, handoffFilename, PROMPTS, ROLES, roleFor } from "./handoff.js";
 import { systemMap, giftSplit } from "./art.js";
 import { card, openItem, addBtn, factRow } from "./item.js";
@@ -226,7 +226,7 @@ function boards() {
     body.replaceChildren(el("ul", { role: "list", class: "boards" }, w.boards.map((b, i) => el("li", { class: i === w.current ? "on" : null },
       el("button", { type: "button", class: "grow pick", "aria-current": i === w.current ? "true" : null, onclick: () => { const x = wb(); x.current = i; saveWb(x); d.close(); location.hash = "build/" + (b.step || "goal"); } }, el("strong", { text: b.name }), el("span", { class: "hint", text: plural(pieces(b).length, "piece") + (i === w.current ? ", open now" : "") })),
       iconBtn("edit", "Rename " + b.name, async () => { const n = await ask({ title: "Rename build", value: b.name }); if (!n) return; const x = wb(); x.boards[i].name = n; saveWb(x); draw(); }),
-      w.boards.length > 1 ? iconBtn("trash", "Delete " + b.name, async () => { if (!await ask({ title: "Delete “" + b.name + "”?", text: "Its pieces and notes will be removed from this browser. This cannot be undone.", ok: "Delete", danger: true })) return; const x = wb(); x.boards.splice(i, 1); if (x.current > i || x.current >= x.boards.length) x.current = Math.max(0, x.current - 1); saveWb(x); draw(); }) : null))));
+      w.boards.length > 1 ? iconBtn("trash", "Delete " + b.name, async () => { if (!await ask({ title: "Delete “" + b.name + "”?", text: "Its pieces and notes will be removed from this browser. This cannot be undone.", ok: "Delete", danger: true })) return; const x = wb(), [gone] = x.boards.splice(i, 1); if (gone) deleteHandoffDraft(gone.id); if (x.current > i || x.current >= x.boards.length) x.current = Math.max(0, x.current - 1); saveWb(x); draw(); }) : null))));
   }
 }
 async function importBoard(file, d) {

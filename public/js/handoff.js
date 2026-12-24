@@ -49,7 +49,7 @@ export function toHandoff(b, ctx) {
   const project = { name: clean(b.name), goal: clean(b.goal) };
   if (clean(b.good)) project.success_definition = clean(b.good);
   if (clean(b.decision)) project.human_decision = clean(b.decision);
-  const pieces = (b.items || []).map(id => (c.byId || {})[id]).filter(Boolean).map(it => {
+  const pieces = [...new Set(b.items || [])].map(id => (c.byId || {})[id]).filter(Boolean).map(it => {
     const p = { source_id: it.id, title: String(it.title).slice(0, 200), url: it.url, kind: it.kind, role: ROLE_IDS.includes(roles[it.id]) ? roles[it.id] : roleFor(it.kind), license: it.license || null, org: it.org || null };
     const facts = {};
     if (it.openness) facts.openness = it.openness;
@@ -103,7 +103,12 @@ export function validateHandoff(o) {
   if (!isObj(r) || ["local_only", "open_only", "free_only"].some(k => typeof r[k] !== "boolean")) bad.push("The brief's rules are missing.");
   else if (r.custom != null && !list(r.custom)) bad.push("Custom rules must be up to 20 lines of 1,000 characters or fewer.");
   if (!Array.isArray(o.pieces) || o.pieces.length > 200) bad.push("The brief needs a list of up to 200 pieces.");
-  else o.pieces.forEach((x, i) => {
+  else {
+    // Each piece is acknowledged and reconciled by its id, so two pieces may never share one.
+    const ids = o.pieces.map(x => isObj(x) ? x.source_id : undefined), dup = ids.filter((id, i) => id !== undefined && ids.indexOf(id) !== i);
+    if (dup.length) bad.push("Two pieces share the id " + [...new Set(dup)].join(", ") + ". Each piece needs its own.");
+  }
+  if (Array.isArray(o.pieces) && o.pieces.length <= 200) o.pieces.forEach((x, i) => {
     const at = isObj(x) && typeof x.title === "string" ? x.title : "Piece " + (i + 1);
     if (!isObj(x)) { bad.push(at + " is not a piece."); return; }
     if (!/^[a-z0-9-]{1,80}$/.test(x.source_id || "")) bad.push(at + " has no valid id.");

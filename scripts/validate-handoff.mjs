@@ -1,7 +1,9 @@
 // Checks the handoff to WeCan. Run: node scripts/validate-handoff.mjs (part of npm run check)
 // 1. The copy of the contract in spec/handoff/ is unedited: the schema matches its recorded checksum.
 // 2. public/js/handoff.js accepts and rejects every contract fixture as spec/handoff/fixtures/index.json says.
-// 3. A handoff built from a real starting point in this library passes both this site's check and the schema,
+// 3. Handoff drafts belong to one build: two builds with the same name never share one, a rename keeps it,
+//    a delete removes it, and drafts saved under the early "date|name" key move only when exactly one build matches.
+// 4. A handoff built from a real starting point in this library passes both this site's check and the schema,
 //    keeps notes and reflections out unless asked, and never lists a paper or guide as something to install.
 // Pass --write <file> to save that generated handoff, for example as a fixture in the contract repository.
 import { readFileSync, writeFileSync } from "node:fs";
@@ -12,9 +14,13 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const spec = join(root, "spec", "handoff"), data = join(root, "public", "data");
 const imp = f => import(pathToFileURL(f).href);
+// core.js keeps state in localStorage and announces saves with dispatchEvent; stand both in for this check.
+const store = new Map();
+globalThis.localStorage = { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => { store.set(k, String(v)); }, removeItem: k => { store.delete(k); } };
+globalThis.dispatchEvent = () => true;
 const { toHandoff, validateHandoff, handoffFilename, roleFor } = await imp(join(root, "public", "js", "handoff.js"));
 const { validate, consumerLimits } = await imp(join(spec, "scripts", "validator.mjs"));
-const { D, gaps } = await imp(join(root, "public", "js", "core.js"));
+const { D, gaps, wb, saveWb, newBoard, handoffDraft, saveHandoffDraft, deleteHandoffDraft, handoffDrafts } = await imp(join(root, "public", "js", "core.js"));
 const problems = [];
 
 const schemaText = readFileSync(join(spec, "schema", "aiw.handoff-1.0.schema.json"), "utf8"), schema = JSON.parse(schemaText);
@@ -24,9 +30,37 @@ if (createHash("sha256").update(schemaText).digest("hex") !== want) problems.pus
 const { fixtures } = JSON.parse(readFileSync(join(spec, "fixtures", "index.json"), "utf8"));
 for (const f of fixtures) {
   const text = readFileSync(join(spec, "fixtures", f.file), "utf8");
-  let errs = consumerLimits(text);
-  if (!errs.length) errs = validateHandoff(JSON.parse(text));
-  if ((errs.length === 0) !== f.valid) problems.push(`fixture ${f.file}: expected ${f.valid ? "valid" : "invalid"}, handoff.js said ${errs.length ? errs.join(" ") : "valid"}`);
+  // handoff.js must reach the contract's verdict on its own, without the contract's validator in front of it.
+  const mine = validateHandoff(JSON.parse(text)), theirs = consumerLimits(text);
+  if (!theirs.length) theirs.push(...validate(schema, JSON.parse(text)));
+  if ((mine.length === 0) !== f.valid) problems.push(`fixture ${f.file}: expected ${f.valid ? "valid" : "invalid"}, handoff.js said ${mine.length ? mine.join(" ") : "valid"}`);
+  if ((theirs.length === 0) !== f.valid) problems.push(`fixture ${f.file}: expected ${f.valid ? "valid" : "invalid"}, the contract validator said ${theirs.length ? theirs.join("; ") : "valid"}`);
+}
+
+// Drafts follow the build, not its name.
+{
+  const w = wb(); w.boards = [newBoard("New build"), newBoard("New build")]; saveWb(w);
+  const [a, b] = wb().boards;
+  if (!a.id || a.id === b.id) problems.push("two new builds did not get two different ids");
+  saveHandoffDraft(a, { answers: { why: "Private reasoning for build A" }, open: {}, roles: {} });
+  if (handoffDraft(wb().boards[1]).answers.why) problems.push("a build named like another read the other build's handoff draft");
+  const x = wb(); x.boards[0].name = "Renamed build"; saveWb(x);
+  if (handoffDraft(wb().boards[0]).answers.why !== "Private reasoning for build A") problems.push("renaming a build lost its handoff draft");
+  if (wb().boards[0].id !== a.id) problems.push("a build's id changed between reads");
+  deleteHandoffDraft(a.id);
+  if (a.id in handoffDrafts()) problems.push("deleting a build left its handoff draft behind");
+  // Builds saved before ids existed, with drafts under the early "date|name" key.
+  store.set("airw.workbench.v1", JSON.stringify({ current: 0, boards: [
+    { name: "Solo", created: "2026-12-24", items: [], notes: {}, rules: {} },
+    { name: "Twin", created: "2026-12-24", items: [], notes: {}, rules: {} },
+    { name: "Twin", created: "2026-12-24", items: [], notes: {}, rules: {} }] }));
+  store.set("airw.handoff.v1", JSON.stringify({ "2026-12-24|Solo": { answers: { why: "solo" } }, "2026-12-24|Twin": { answers: { why: "twin" } } }));
+  const m = wb().boards, drafts = handoffDrafts();
+  if (new Set(m.map(b => b.id)).size !== 3) problems.push("older builds did not each get their own id");
+  if (handoffDraft(m[0]).answers.why !== "solo") problems.push("an older draft with exactly one matching build was not kept");
+  if (handoffDraft(m[1]).answers.why || handoffDraft(m[2]).answers.why) problems.push("an older draft shared by two same-named builds was given to one of them");
+  if (Object.keys(drafts).some(k => k.includes("|"))) problems.push("older draft keys were left behind after moving to ids");
+  if (wb().boards[0].id !== m[0].id) problems.push("ids given to older builds were not saved");
 }
 
 // A build from the first starting point, one piece per question, with a note on every piece.

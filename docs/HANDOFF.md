@@ -50,13 +50,15 @@ These come from the Ten Questions WeCan uses when it writes a project's rules fo
 
 Any question can be left open. That is an honest answer, and it is carried forward: WeCan shows open questions before it writes anything. Reasoning shapes your project's rules. It never overrides WeCan's policy: a persuasive answer to "why" cannot let a blocked piece in.
 
-Your answers are saved in this browser with the build they belong to, so you can come back to them. They are included in **Download everything I saved**, on the About page.
+Your answers are saved in this browser with the build they belong to, so you can come back to them. They stay with that build if you rename it, and are deleted with it. They are included in **Download everything I saved**, on the About page.
 
 ## For maintainers
 
 - The exporter is `public/js/handoff.js`. It has no page, storage or network access, so `npm run check` runs the same code the site does.
 - `npm run check` runs `scripts/validate-handoff.mjs`, which confirms the copy of the contract is unedited, runs every contract fixture through the exporter's check, and builds a handoff from the first starting point to confirm it passes both this site's check and the schema, with and without notes.
-- The local backup format is unchanged. Reasoning drafts and piece roles are stored under a separate browser key, `airw.handoff.v1`.
+- Every build now has a permanent `id`, given when it is created, or once on first load for builds saved before ids existed. Backups carry it as one extra field; older copies of the site ignore it, and opening a backup always makes a new build with a new id.
+- Reasoning drafts and piece roles are stored under a separate browser key, `airw.handoff.v1`, keyed by build id. Renaming a build keeps its draft, deleting a build deletes it, and two builds with the same name never share one. Drafts saved under the first, name-based key move to the build they belong to when exactly one build matches, and are dropped when several do.
+- Each piece's id must be unique in a handoff. The check refuses a file where two pieces share one, because WeCan records your acknowledgements by piece.
 - To change the contract, change the canonical copy first, then copy `schema/`, `fixtures/` and `scripts/validator.mjs` with `scripts/validator.d.mts` into `spec/handoff/`. The canonical copy is meant to live in its own repository, `MartinMontero/wecan-handoff`; until that exists it is `spec/handoff/` in `MartinMontero/wecanjustbuildthings.dev`.
 
 | This workbench | Exports | WeCan reads |
