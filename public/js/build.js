@@ -1,5 +1,6 @@
 // Build: five short steps from a goal to a plan someone can act on.
-import { D, GIFTS, $, el, icon, btn, iconBtn, disclose, label, layerName, giftName, values, wb, saveWb, board, editBoard, newBoard, pieces, gaps, ruleBreaks, toggleItem, progress, snack, ask, sheet, copyText, download, safeUrl, plural } from "./core.js";
+import { D, GIFTS, $, el, icon, btn, iconBtn, disclose, label, layerName, giftName, values, wb, saveWb, board, editBoard, newBoard, pieces, gaps, ruleBreaks, toggleItem, progress, snack, ask, sheet, copyText, download, safeUrl, plural, handoffDraft, saveHandoffDraft, deleteHandoffDraft } from "./core.js";
+import { toHandoff, validateHandoff, handoffFilename, PROMPTS, ROLES, roleFor } from "./handoff.js";
 import { systemMap, giftSplit } from "./art.js";
 import { card, openItem, addBtn, factRow } from "./item.js";
 import { STEPS, recipeTiles } from "./start.js";
@@ -126,7 +127,8 @@ function take(root, b) {
   if (!got.length) { root.append(btn("filled", "Choose pieces", null, { href: "#build/pieces", after: "next" })); return; }
   root.append(el("div", { class: "panel take" },
     el("div", { class: "row" }, btn("filled", "Copy the brief", () => copyText(brief(b), "Brief copied. Paste it into your AI assistant."), { icon: "copy" }),
-      btn("tonal", "Download the plan", () => download(b.name + ".md", markdown(b), "text/markdown"), { icon: "download" })),
+      btn("tonal", "Download the plan", () => download(b.name + ".md", markdown(b), "text/markdown"), { icon: "download" }),
+      btn("tonal", "Export handoff for WeCan", () => handoffSheet(b), { icon: "upload" })),
     el("ol", { role: "list", class: "first" }, [["Agree the design", "Ask for two or three ways to build it and what each one costs you. Choose one and say why."], ["Build the smallest version", "Try it on something that does not matter, with copies of your files."], ["Test it against your standard", "Use your own description of good. Open the sources. Try to break it."], ["Show someone it affects", "Watch them use it without helping. Then decide what changes."]].map(([t, s]) => el("li", null, el("strong", { text: t }), el("span", { text: s }))))),
     disclose("See the brief", el("pre", { tabindex: 0, text: brief(b) }), { icon: "docs" }),
     disclose("See the plan", el("pre", { tabindex: 0, text: markdown(b) }), { icon: "docs" }),
@@ -135,7 +137,7 @@ function take(root, b) {
 }
 const ruleText = b => [b.rules.local && "runs on my own machine", b.rules.open && "open only", b.rules.free && "no paid tools"].filter(Boolean);
 const line = t => String(t).replace(/\s*\n\s*/g, " ").trim();
-export function markdown(b) {
+export function markdown(b, o = {}) {
   const out = ["# " + b.name, ""], r = ruleText(b), got = pieces(b);
   if (b.goal) out.push("Goal: " + line(b.goal), "");
   if (r.length) out.push("Rules: " + r.join(", "), "");
@@ -156,7 +158,7 @@ export function markdown(b) {
   const g = gaps(b);
   if (g.length) out.push("## Missing", ...g.map(x => "- " + x.why), "");
   const a = progress().answers, mine = D.meta.patterns.flatMap(p => p.questions.map((q, k) => [q, a[p.title + "|" + k]])).filter(x => x[1]);
-  if (mine.length) out.push("## My reflections", ...mine.map(([q, t]) => "- " + q + " " + line(t)), "");
+  if (mine.length && o.reflections !== false) out.push("## My reflections", ...mine.map(([q, t]) => "- " + q + " " + line(t)), "");
   return out.join("\n");
 }
 export function brief(b) {
@@ -179,6 +181,38 @@ export function brief(b) {
     .filter(x => x === "" || x).join("\n").replace(/\n{3,}/g, "\n\n");
 }
 
+/* ---------- handoff to WeCan ---------- */
+function handoffSheet(b) {
+  const d = sheet("side", "Hand off to WeCan"), draft = handoffDraft(b), got = pieces(b), noted = got.filter(it => b.notes[it.id]).length;
+  if (draft.answers.human_decision == null && b.decision) draft.answers.human_decision = b.decision;
+  let includeNotes = false;
+  const keep = () => saveHandoffDraft(b, draft), problems = el("div", { "aria-live": "polite" });
+  const prompt = p => {
+    const box = el("textarea", { rows: p.list ? 3 : 2, value: draft.answers[p.key] || "", disabled: !!draft.open[p.key], oninput: e => { draft.answers[p.key] = e.target.value; keep(); } });
+    return el("div", { class: "field" }, el("label", { class: "field" }, el("span", { text: p.ask }), el("span", { class: "hint", text: p.hint }), box),
+      p.key === "open_questions" ? null : el("label", { class: "row leave-open" }, el("input", { type: "checkbox", checked: !!draft.open[p.key], onchange: e => { draft.open[p.key] = e.target.checked; box.disabled = e.target.checked; keep(); } }), el("span", { text: "Leave this open for now" })));
+  };
+  const role = it => el("label", { class: "field" }, el("span", { text: it.title }),
+    el("select", { onchange: e => { draft.roles[it.id] = e.target.value; keep(); } }, ROLES.map(([k, t]) => el("option", { value: k, selected: (draft.roles[it.id] || roleFor(it.kind)) === k ? true : null, text: t }))));
+  d.append(el("div", { class: "sheet-head" }, el("h2", { class: "grow", text: "Hand off to WeCan" }), iconBtn("close", "Close", () => d.close())),
+    el("div", { class: "sheet-body" },
+      el("p", { class: "prose", text: "This file carries your goal, your rules, your pieces and your reasoning to WeCan Just Build Things, the forge where a plan meets a checked catalog and a policy that refuses to call unknown things safe. You stay the architect. The file proposes, WeCan checks every piece, and you decide what changes." }),
+      el("div", { class: "callout" }, el("p", { class: "callout-lead", text: "This handoff is not yet policy-checked." }), el("p", { text: "WeCan will reconcile it against its catalog. The link checks in this library say a source was reachable on a date. They are not WeCan's policy check." })),
+      el("h3", { text: "What each piece is for" }), el("p", { class: "hint", text: "Only software you build on can become something to install. Papers, guides and data stay as references." }), got.map(role),
+      disclose("Check your reasoning (optional)", [el("p", { class: "prose", text: "Six questions WeCan will ask when it writes your project's rules. Answer the ones you can. Leaving one open is an honest answer: WeCan shows open questions before it writes anything, and a persuasive answer never lets a blocked piece in." }), PROMPTS.map(prompt)], { icon: "judgment" }),
+      el("label", { class: "switch" }, icon("closed"), el("span", { class: "grow" }, el("strong", { text: "Include my notes in the handoff file" }), el("span", { class: "hint", text: noted ? "Your notes and reflections can hold private details. The file is only saved to your device, but anyone you give it to can read them." : "You have no notes on these pieces yet." })),
+        el("input", { type: "checkbox", role: "switch", checked: false, onchange: e => { includeNotes = e.target.checked; } }), el("span", { class: "track", "aria-hidden": "true" })),
+      problems),
+    el("footer", { class: "sheet-foot" }, btn("text", "Cancel", () => d.close()), btn("filled", "Download handoff", () => {
+      const h = toHandoff(b, { byId: D.byId, gaps: gaps(b), draft, includeNotes, markdown: markdown(includeNotes ? b : { ...b, notes: {} }, { reflections: includeNotes }), libraryItems: D.items.length, checkedOn: D.meta.checkedOn });
+      const bad = validateHandoff(h);
+      if (bad.length) { problems.replaceChildren(el("p", { class: "breaks" }, icon("alert"), "Fix these first:"), el("ul", { role: "list" }, bad.map(t => el("li", { text: t })))); return; }
+      download(handoffFilename(b), JSON.stringify(h, null, 2), "application/json");
+      snack("Handoff saved to your downloads. Nothing was sent anywhere.");
+      d.close();
+    }, { icon: "download" })));
+}
+
 /* ---------- all builds ---------- */
 function boards() {
   const d = sheet("side", "My builds"), body = el("div", { class: "sheet-body" });
@@ -192,7 +226,7 @@ function boards() {
     body.replaceChildren(el("ul", { role: "list", class: "boards" }, w.boards.map((b, i) => el("li", { class: i === w.current ? "on" : null },
       el("button", { type: "button", class: "grow pick", "aria-current": i === w.current ? "true" : null, onclick: () => { const x = wb(); x.current = i; saveWb(x); d.close(); location.hash = "build/" + (b.step || "goal"); } }, el("strong", { text: b.name }), el("span", { class: "hint", text: plural(pieces(b).length, "piece") + (i === w.current ? ", open now" : "") })),
       iconBtn("edit", "Rename " + b.name, async () => { const n = await ask({ title: "Rename build", value: b.name }); if (!n) return; const x = wb(); x.boards[i].name = n; saveWb(x); draw(); }),
-      w.boards.length > 1 ? iconBtn("trash", "Delete " + b.name, async () => { if (!await ask({ title: "Delete “" + b.name + "”?", text: "Its pieces and notes will be removed from this browser. This cannot be undone.", ok: "Delete", danger: true })) return; const x = wb(); x.boards.splice(i, 1); if (x.current > i || x.current >= x.boards.length) x.current = Math.max(0, x.current - 1); saveWb(x); draw(); }) : null))));
+      w.boards.length > 1 ? iconBtn("trash", "Delete " + b.name, async () => { if (!await ask({ title: "Delete “" + b.name + "”?", text: "Its pieces and notes will be removed from this browser. This cannot be undone.", ok: "Delete", danger: true })) return; const x = wb(), [gone] = x.boards.splice(i, 1); if (gone) deleteHandoffDraft(gone.id); if (x.current > i || x.current >= x.boards.length) x.current = Math.max(0, x.current - 1); saveWb(x); draw(); }) : null))));
   }
 }
 async function importBoard(file, d) {

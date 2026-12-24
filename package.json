@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node scripts/validate.mjs",
+    "check": "node scripts/validate.mjs && node scripts/validate-handoff.mjs",
     "dev": "npx wrangler dev",
-    "deploy": "node scripts/validate.mjs && npx wrangler deploy"
+    "deploy": "node scripts/validate.mjs && node scripts/validate-handoff.mjs && npx wrangler deploy"
   }
 }

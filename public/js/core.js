@@ -92,21 +92,29 @@ export function thinLayers() {
 const WB_KEY = "airw.workbench.v1", P_KEY = "airw.progress.v1";
 let memory = {};
 function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return memory[k] || null; } }
-function write(k, v) {
+function write(k, v, quiet) {
   memory[k] = v;
-  try { localStorage.setItem(k, JSON.stringify(v)); } catch { snack("This browser is blocking storage, so your work will not be kept after you close the page."); }
+  try { localStorage.setItem(k, JSON.stringify(v)); } catch { if (!quiet) snack("This browser is blocking storage, so your work will not be kept after you close the page."); }
 }
+// Every build has a permanent id, so anything stored about it (such as a handoff draft) follows the build, not its name.
+const newId = () => (globalThis.crypto && crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + "-" + Math.random().toString(36).slice(2));
 export function newBoard(name) {
-  return { name, goal: "", items: [], notes: {}, rules: { local: false, open: false, free: false }, created: new Date().toISOString().slice(0, 10) };
+  return { id: newId(), name, goal: "", items: [], notes: {}, rules: { local: false, open: false, free: false }, created: new Date().toISOString().slice(0, 10) };
 }
 export function wb() {
   const w = read(WB_KEY);
   if (w && Array.isArray(w.boards) && w.boards.length) {
     if (!w.boards[w.current]) w.current = 0;
     w.boards.forEach(b => { b.items = b.items || []; b.notes = b.notes || {}; b.rules = b.rules || {}; });
+    // Builds saved before ids existed get one now, once, and are saved straight away so the id never changes.
+    const seen = new Set(), missing = w.boards.filter(b => { const bad = typeof b.id !== "string" || !b.id || seen.has(b.id); seen.add(b.id); return bad; });
+    if (missing.length) { missing.forEach(b => { b.id = newId(); }); migrateDrafts(w.boards); write(WB_KEY, w, true); }
     return w;
   }
-  return { current: 0, boards: [newBoard("My first build")] };
+  // The first build is saved as soon as it exists, so its id stays the same between reads.
+  const fresh = { current: 0, boards: [newBoard("My first build")] };
+  write(WB_KEY, fresh, true);
+  return fresh;
 }
 export const board = () => { const w = wb(); return w.boards[w.current]; };
 export const pieces = b => b.items.map(id => D.byId[id]).filter(Boolean);
@@ -121,6 +129,27 @@ export function toggleItem(id, quiet) {
     ? ["Undo", () => { editBoard(b => { if (!b.items.includes(id)) b.items.push(id); if (note) b.notes[id] = note; }); dispatchEvent(new Event("refresh")); }]
     : location.hash.startsWith("#build") ? ["Undo", undoAdd] : ["Open build", () => { location.hash = "build/pieces"; }]);
   return !was;
+}
+// Handoff drafts: reasoning answers and piece roles for the WeCan export, kept by build id, apart from the builds themselves.
+// They do not travel in a backup file: an opened backup is a new build with a new id and an empty draft.
+const H_KEY = "airw.handoff.v1";
+export const handoffDrafts = () => (read(H_KEY) || {});
+export const handoffDraft = b => ({ answers: {}, open: {}, roles: {}, ...((b && b.id && handoffDrafts()[b.id]) || {}) });
+export function saveHandoffDraft(b, d) { if (!b || !b.id) return; const all = handoffDrafts(); all[b.id] = d; write(H_KEY, all); }
+export function deleteHandoffDraft(id) { const all = handoffDrafts(); if (id in all) { delete all[id]; write(H_KEY, all); } }
+// Early drafts were keyed by "date|name", which two builds can share. Move each one to its build only when exactly one build
+// matches; when several match, drop it rather than risk showing one project's reasoning in another.
+function migrateDrafts(boards) {
+  const all = read(H_KEY);
+  if (!all) return;
+  const legacy = Object.keys(all).filter(k => k.includes("|"));
+  if (!legacy.length) return;
+  for (const k of legacy) {
+    const match = boards.filter(b => (b.created || "") + "|" + b.name === k);
+    if (match.length === 1 && !all[match[0].id]) all[match[0].id] = all[k];
+    delete all[k];
+  }
+  write(H_KEY, all, true);
 }
 export function progress() { return { insights: {}, answers: {}, verdicts: {}, walked: false, rounds: 0, ...(read(P_KEY) || {}) }; }
 export function editProgress(fn) { const p = progress(); fn(p); write(P_KEY, p); }

@@ -42,7 +42,7 @@ Plain-English reference material designed to help you make informed decisions be
 Search and filter all 2,063 items without getting buried in jargon. Every item opens to a plain, short summary first; its source-check status, license, links, and related concepts sit one tap deeper.
 
 ### 5. Build — Leave with a working brief
-A five-step guided workspace (**Goal → Rules → Pieces → Check → Take it**) that maps your plan against the eleven-part system diagram to flag anything you may have overlooked. When you finish, export a clean brief ready to paste into an AI assistant, a Markdown plan, or a local backup file.
+A five-step guided workspace (**Goal → Rules → Pieces → Check → Take it**) that maps your plan against the eleven-part system diagram to flag anything you may have overlooked. When you finish, export a clean brief ready to paste into an AI assistant, a Markdown plan, a local backup file, or a handoff file for [WeCan Just Build Things](https://wecanjustbuildthings.dev), where your plan is checked against a verified catalog and its policy. The handoff is a file you keep; nothing is uploaded. See [docs/HANDOFF.md](docs/HANDOFF.md).
 
 ---
 
@@ -92,6 +92,7 @@ public/js/story.js       Feature story and illustrations
 public/js/core.js        Shared helpers, data loading, saved state, dialogs
 public/js/art.js         Visualizations: system map, gifts, loops, bars
 public/js/start.js       Start view (plus learn.js, choices.js, explore.js, build.js, item.js)
+public/js/handoff.js     The handoff file for WeCan: build it from a plan and check it (no page or network access)
 public/js/icons.js       Lucide icons (ISC license)
 public/data/items.json   The 2,063-item library
 public/data/meta.json    Layers, cross-layer links, labels, and insights
@@ -101,6 +102,9 @@ public/data/choices.json The four choices: prose, tables, and dated sources
 public/logo.svg          Promethean fire mark (favicon.svg for small sizes)
 public/llms.txt          Plain-text summary for AI tools
 scripts/validate.mjs     Pre-deploy data and prose-parsing validator
+scripts/validate-handoff.mjs  Checks the handoff against its contract (part of npm run check)
+spec/handoff/            Copy of the aiw.handoff/1.0 contract (CC0); do not edit here
+docs/HANDOFF.md          What the handoff file holds, what WeCan does with it, and what it does not do
 wrangler.jsonc           Cloudflare Workers static-asset config
 ```
 
