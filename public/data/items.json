@@ -9168,47 +9168,6 @@
    "giftWhy": "A method for robots to train one shared 3D scene model together."
   },
   {
-   "id": "curiosityxr",
-   "title": "CuriosityXR: AI Tutor & 1M+ 3D Models",
-   "kind": "tool",
-   "url": "https://www.meta.com/experiences/curiosityxr-ai-tutor-1m-3d-models/8662430537161741/",
-   "links": [
-    {
-     "label": "Thesis",
-     "url": "https://openresearch.ocadu.ca/id/eprint/4055/"
-    }
-   ],
-   "year": null,
-   "summary": "A mixed-reality learning app for Meta Quest headsets where you ask questions aloud and get answers as 3D models you can handle, plus images and conversation.",
-   "layer": "interface",
-   "layers": [
-    "applications"
-   ],
-   "tags": [
-    "xr",
-    "education",
-    "ai-tutor",
-    "meta-quest"
-   ],
-   "openness": "closed",
-   "license": null,
-   "cost": "unknown",
-   "maturity": "production",
-   "runsLocally": "partly",
-   "check": {
-    "status": "ok",
-    "date": "2026-12-18",
-    "note": "Meta store page read; it does not state developer, price or release date. Related 2023 OCAD University thesis by Aaditya Vaze found in search but not read. Answers likely come from a cloud AI service; not confirmed."
-   },
-   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7284585048605937665",
-   "savedIndex": 1378,
-   "gift": "training",
-   "gifts": [
-    "fire"
-   ],
-   "giftWhy": "A mixed-reality learning app that answers spoken questions with 3D models."
-  },
-  {
    "id": "gaf-gaussian-avatars",
    "title": "GAF: Gaussian Avatar Reconstruction from Monocular Videos via Multi-view Diffusion",
    "kind": "paper",
@@ -11267,56 +11226,6 @@
    "gift": "fire",
    "gifts": [],
    "giftWhy": "A generative motion model for animating characters, with an Unreal plugin."
-  },
-  {
-   "id": "aria-digital-twin-dataset",
-   "title": "Aria Digital Twin (ADT) Dataset",
-   "kind": "dataset",
-   "url": "https://projectaria.com/datasets/adt",
-   "links": [
-    {
-     "label": "Paper",
-     "url": "https://arxiv.org/abs/2306.06362"
-    },
-    {
-     "label": "Hugging Face",
-     "url": "https://huggingface.co/datasets/projectaria/aria-digital-twin"
-    },
-    {
-     "label": "Docs",
-     "url": "https://facebookresearch.github.io/projectaria_tools/docs/open_datasets/aria_digital_twin_dataset"
-    }
-   ],
-   "org": "Meta Reality Labs Research (Project Aria)",
-   "year": 2023,
-   "summary": "An egocentric dataset recorded with Project Aria glasses in two real indoor scenes: 200 sequences with full sensor data and ground truth for device pose, object pose, body, eye gaze, depth and segmentation, for 3D perception research.",
-   "layer": "data",
-   "layers": [
-    "applications",
-    "evaluation"
-   ],
-   "tags": [
-    "egocentric",
-    "dataset",
-    "xr",
-    "3d-perception",
-    "benchmark"
-   ],
-   "openness": "open-access",
-   "license": "Aria Digital Twin dataset license agreement",
-   "cost": "free",
-   "maturity": "research",
-   "runsLocally": "n/a",
-   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7087400366136279041",
-   "check": {
-    "status": "ok",
-    "date": "2026-12-18",
-    "note": "Read projectaria.com dataset page: 200 sequences, 398 objects, access by request under a licence agreement. Paper at ICCV 2023 (arXiv 2306.06362). Licence terms not read."
-   },
-   "savedIndex": 2191,
-   "gift": "fire",
-   "gifts": [],
-   "giftWhy": "An egocentric dataset with full sensor data and ground truth."
   },
   {
    "id": "seeing-world-through-your-eyes",
