@@ -5763,48 +5763,6 @@
    "giftWhy": "A sandbox runtime that gives agents isolated environments locally or on Kubernetes."
   },
   {
-   "id": "meta-xr-operator",
-   "title": "Meta XR Operator",
-   "kind": "tool",
-   "url": "https://developers.meta.com/horizon/documentation/unity/meta-xr-operator/",
-   "links": [
-    {
-     "label": "Announcement",
-     "url": "https://developers.meta.com/horizon/blog/meta-xr-operator-close-the-build-test-verify-loop-for-vr/"
-    }
-   ],
-   "org": "Meta",
-   "year": 2026,
-   "summary": "An experimental OpenXR layer in Meta's XR SDK that lets an MCP-capable coding agent see and operate a running VR app, through screenshots, scene data, controller and head input and Unity scene inspection, so the agent can test its own changes. It is built for Unity with Meta XR Simulator, with a standalone package for other OpenXR engines.",
-   "layer": "applications",
-   "layers": [
-    "agents",
-    "evaluation"
-   ],
-   "tags": [
-    "xr",
-    "vr-testing",
-    "mcp",
-    "unity",
-    "coding-agents"
-   ],
-   "openness": "unknown",
-   "license": null,
-   "cost": "unknown",
-   "maturity": "prototype",
-   "runsLocally": "yes",
-   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7491591651241476097",
-   "check": {
-    "status": "ok",
-    "date": "2026-12-18",
-    "note": "Meta announcement (18 Aug 2026) and documentation page read: experimental component of Meta XR Core SDK v205, local MCP server on localhost, needs Unity 6 and Meta XR Simulator. Neither page states whether it is open source, its license, or any cost."
-   },
-   "savedIndex": 562,
-   "gift": "fire",
-   "gifts": [],
-   "giftWhy": "An experimental layer that lets a coding agent see and operate a running VR app."
-  },
-  {
    "id": "mozilla-data-collective",
    "title": "Mozilla Data Collective",
    "kind": "project",
