@@ -192,7 +192,7 @@ function handoffSheet(b) {
   const d = sheet("side", "Check this plan at WeCan"), draft = handoffDraft(b), got = pieces(b), noted = got.filter(it => b.notes[it.id]).length;
   if (draft.answers.human_decision == null && b.decision) draft.answers.human_decision = b.decision;
   let includeNotes = false;
-  const problems = el("div", { "aria-live": "polite" }), foot = el("footer", { class: "sheet-foot" });
+  const problems = el("div", { "aria-live": "polite" }), travel = el("p", { class: "meta", "aria-live": "polite" }), foot = el("footer", { class: "sheet-foot" });
   const keep = () => { saveHandoffDraft(b, draft); clearTimeout(timer); timer = setTimeout(offer, 400); };
   const plan = () => toHandoff(b, { byId: D.byId, gaps: gaps(b), draft, includeNotes, markdown: markdown(includeNotes ? b : { ...b, notes: {} }, { reflections: includeNotes }), libraryItems: D.items.length, checkedOn: D.meta.checkedOn });
   // The plan, or null with the problems listed on screen.
@@ -220,9 +220,8 @@ function handoffSheet(b) {
     const mine = ++turn, link = includeNotes ? null : await planLink(plan()), now = link ? "link" : includeNotes ? "notes" : "file";
     if (mine !== turn || shown === now) return;
     shown = now;
-    foot.replaceChildren(
-      el("p", { class: "meta", text: { link: "Your plan travels inside the link. It is not uploaded, but the link stays in this browser's history. To leave no trace there, save a file instead.", notes: "Notes only travel in a file. Save it, then open it on WeCan's Build page.", file: "This plan is too big for a link, or this browser cannot make one. Save it as a file, then open it on WeCan's Build page." }[now] }),
-      el("div", { class: "row" }, link ? [btn("tonal", "Save as a file", save, { icon: "download" }), btn("filled", "Check this plan at WeCan", go, { after: "next" })] : btn("filled", "Save as a file", save, { icon: "download" })));
+    travel.textContent = { link: "Your plan travels inside the link. It is not uploaded, but the link stays in this browser's history. To leave no trace there, save a file instead.", notes: "Notes only travel in a file. Save it, then open it on WeCan's Build page.", file: "This plan is too big for a link, or this browser cannot make one. Save it as a file, then open it on WeCan's Build page." }[now];
+    foot.replaceChildren(el("div", { class: "row" }, link ? [btn("tonal", "Save as a file", save, { icon: "download" }), btn("filled", "Check this plan at WeCan", go, { after: "next" })] : btn("filled", "Save as a file", save, { icon: "download" })));
   }
   const prompt = p => {
     const box = el("textarea", { rows: p.list ? 3 : 2, value: draft.answers[p.key] || "", disabled: !!draft.open[p.key], oninput: e => { draft.answers[p.key] = e.target.value; keep(); } });
@@ -234,6 +233,7 @@ function handoffSheet(b) {
   d.append(el("div", { class: "sheet-head" }, el("h2", { class: "grow", text: "Check this plan at WeCan" }), iconBtn("close", "Close", () => d.close())),
     el("div", { class: "sheet-body" },
       el("p", { class: "prose", text: "Your goal, rules, pieces and reasoning go to WeCan Just Build Things, the forge where a plan meets a checked catalog and a policy that refuses to call unknown things safe. You stay the architect. The plan proposes, WeCan checks every piece, and you decide what changes." }),
+      travel,
       el("div", { class: "callout" }, el("p", { class: "callout-lead", text: "This plan is not yet policy-checked." }), el("p", { text: "WeCan will compare it with its catalog. The link checks in this library say a source was reachable on a date. They are not WeCan's policy check." })),
       el("h3", { text: "What each piece is for" }), el("p", { class: "hint", text: "Only software you build on can become something to install. Papers, guides and data stay as references." }), got.map(role),
       disclose("Check your reasoning (optional)", [el("p", { class: "prose", text: "Six questions WeCan will ask when it writes your project's rules. Answer the ones you can. Leaving one open is an honest answer: WeCan shows open questions before it writes anything, and a persuasive answer never lets a blocked piece in." }), PROMPTS.map(prompt)], { icon: "judgment" }),

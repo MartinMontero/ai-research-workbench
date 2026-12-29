@@ -60,6 +60,7 @@
   --border-strong: 2px;
   --focus-width: 3px;
   --target: 3rem;
+  --icon-small: 1.125rem;
 
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, system-ui, sans-serif;
   /* The story sits on the same dark ground in both themes, like a printed cover. */
