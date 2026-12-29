@@ -45,11 +45,11 @@
       "goal": "Run an AI model on my own computer so my files and questions stay with me.",
       "rules": { "local": true, "open": false, "free": true },
       "slots": [
-        { "ask": "What will run on my computer?", "why": "A program that opens and runs the model.", "layer": "serving", "items": ["llmfit", "llama-cpp-v1", "unsloth-desktop"] },
+        { "ask": "What will run on my computer?", "why": "A program that opens and runs the model.", "layer": "serving", "items": ["ollama-ollama", "mozilla-ai-llamafile", "llama-cpp-v1", "llmfit"] },
         { "ask": "Which model does the thinking?", "why": "Smaller models suit ordinary laptops.", "layer": "models", "items": ["gemma-3-270m", "qwen3-6-27b", "apertus-swiss-ai"] },
-        { "ask": "What protects personal details?", "why": "Something that masks or limits what gets out.", "layer": "governance", "items": ["newmean-pii", "openshell-nvidia"] },
-        { "ask": "How will I check its answers?", "why": "Small models make more mistakes.", "layer": "evaluation", "items": ["hallbayes-berry", "ai-nutrition-labels-mit"] },
-        { "ask": "How will I learn the craft?", "why": "A guide you can follow at your own pace.", "gift": "training", "items": ["llm-book-dessler", "minimind"] }
+        { "ask": "What protects personal details?", "why": "Something that masks or limits what gets out.", "layer": "governance", "items": ["newmean-pii"] },
+        { "ask": "How will I check its answers?", "why": "Small models make more mistakes.", "layer": "evaluation", "items": ["ai-nutrition-labels-mit"] },
+        { "ask": "How will I learn the craft?", "why": "A guide you can follow at your own pace.", "gift": "training", "items": ["llm-book-dessler"] }
       ]
     },
     {
@@ -57,10 +57,10 @@
       "goal": "Ask questions of my own documents and see where each answer came from.",
       "rules": { "local": false, "open": false, "free": false },
       "slots": [
-        { "ask": "What finds the right page?", "why": "It searches your files and points to the source.", "layer": "retrieval", "items": ["jevbox-extend", "llm-wiki-v2-crow", "gbrain"] },
+        { "ask": "What finds the right page?", "why": "It searches your files and points to the source.", "layer": "retrieval", "items": ["ruvector-ruvllm"] },
         { "ask": "How will my files be kept?", "why": "An open format means you can move later.", "layer": "data", "items": ["open-knowledge-format-okf", "smoldocling"] },
         { "ask": "Which model does the thinking?", "why": "It reads what was found and writes the answer.", "layer": "models", "items": ["qwen3-6-27b", "apertus-swiss-ai", "mistral-large-4"] },
-        { "ask": "How will I check its answers?", "why": "Does the source really say that?", "layer": "evaluation", "items": ["hallbayes-berry", "capraro-ai-advice-i-dont-know"] },
+        { "ask": "How will I check its answers?", "why": "Does the source really say that?", "layer": "evaluation", "items": ["capraro-ai-advice-i-dont-know"] },
         { "ask": "How will I learn the craft?", "why": "Know the limits before you rely on it.", "gift": "training", "items": ["llm-book-dessler", "operational-ontology-gura105"] }
       ]
     },
@@ -69,9 +69,9 @@
       "goal": "Have an AI assistant carry out a multi-step task, with me approving the steps that matter.",
       "rules": { "local": false, "open": true, "free": false },
       "slots": [
-        { "ask": "Who does the work?", "why": "An agent uses tools and follows steps.", "layer": "agents", "items": ["goose-agent", "octop-tencent", "copilotkit-openbot"] },
+        { "ask": "Who does the work?", "why": "An agent uses tools and follows steps.", "layer": "agents", "items": ["goose-agent"] },
         { "ask": "Which model does the thinking?", "why": "An agent needs a model to call.", "layer": "models", "items": ["qwen3-6-27b", "deepseek-v4", "mistral-large-4"] },
-        { "ask": "What keeps it inside the lines?", "why": "Limits on what it can touch.", "layer": "governance", "items": ["openshell-nvidia", "strix", "newmean-pii"] },
+        { "ask": "What keeps it inside the lines?", "why": "Limits on what it can touch.", "layer": "governance", "items": ["dabit3-agent-gate", "newmean-pii"] },
         { "ask": "How will I see what it did?", "why": "You can only correct what you can see.", "layer": "interface", "items": ["lot-map", "ai-agents-push-humans-out-of-the-loop"] },
         { "ask": "How will I learn the craft?", "why": "The rules you write matter most.", "gift": "training", "items": ["learn-harness-engineering-walkinglabs", "addyosmani-agent-skills", "mattpocock-skills"] }
       ]
@@ -81,8 +81,8 @@
       "goal": "Help people see and ask questions about the place they live.",
       "rules": { "local": false, "open": false, "free": false },
       "slots": [
-        { "ask": "What will people look at?", "why": "A map or view anyone can open.", "layer": "applications", "items": ["citycore-leuven-map", "gods-eye-view", "graphhopper"] },
-        { "ask": "How will I capture the place?", "why": "Turn photos or video into 3D.", "layer": "applications", "items": ["polycam", "skyebrowse", "mast3r-slam"] },
+        { "ask": "What will people look at?", "why": "A map or view anyone can open.", "layer": "applications", "items": ["citycore-leuven-map", "graphhopper"] },
+        { "ask": "How will I capture the place?", "why": "Turn photos or video into 3D.", "layer": "applications", "items": ["polycam", "skyebrowse"] },
         { "ask": "Where does the data come from?", "why": "Public data people can check.", "layer": "data", "items": ["govalta-agency-26-hackathon", "tokyo-23-wards-point-cloud"] },
         { "ask": "Who could be harmed or watched?", "why": "The same tools can be turned on residents.", "gift": "judgment", "items": ["oxfordshire-doughnut-data-portrait", "vr-motion-personal-attributes-berkeley", "canada-gc-ai-register"] },
         { "ask": "How will I learn the craft?", "why": "Learn from others who have done it.", "gift": "training", "items": ["llm-book-dessler", "stanford-enterprise-ai-playbook"] }
@@ -93,8 +93,8 @@
       "goal": "Help people learn something by practising with AI, without doing the thinking for them.",
       "rules": { "local": false, "open": false, "free": false },
       "slots": [
-        { "ask": "What will learners use?", "why": "Something people can practise in.", "layer": "interface", "items": ["primer-wharton", "partyrock-aws", "curiosityxr"] },
-        { "ask": "What will I teach from?", "why": "Ready-made lessons and plain language.", "gift": "training", "items": ["llm-book-dessler", "nvidia-dli-accelerated-data-science-teaching-kit", "minimind"] },
+        { "ask": "What will learners use?", "why": "Something people can practise in.", "layer": "interface", "items": ["primer-wharton", "partyrock-aws"] },
+        { "ask": "What will I teach from?", "why": "Ready-made lessons and plain language.", "gift": "training", "items": ["llm-book-dessler", "nvidia-dli-accelerated-data-science-teaching-kit"] },
         { "ask": "Is it helping or replacing thinking?", "why": "Leaning on a chatbot can dull the writer.", "gift": "judgment", "items": ["your-brain-on-chatgpt", "capraro-ai-advice-i-dont-know", "impactbench-mit"] },
         { "ask": "Who could it treat unfairly?", "why": "Know the biases before learners meet them.", "layer": "governance", "items": ["lis-ai-image-generators-bias", "manipulation-problem-rosenberg"] }
       ]
@@ -104,9 +104,9 @@
       "goal": "Decide whether an AI system is right, safe and fair enough to use.",
       "rules": { "local": false, "open": false, "free": false },
       "slots": [
-        { "ask": "Is it right?", "why": "Check answers against evidence.", "layer": "evaluation", "items": ["hallbayes-berry", "prolific-ai-research", "healthllm-hub"] },
+        { "ask": "Is it right?", "why": "Check answers against evidence.", "layer": "evaluation", "items": ["prolific-ai-research", "healthllm-hub"] },
         { "ask": "Is it good for people?", "why": "Look past accuracy to well-being.", "layer": "evaluation", "items": ["ai-nutrition-labels-mit", "impactbench-mit"] },
-        { "ask": "What has gone wrong before?", "why": "Learn from real incidents.", "layer": "governance", "items": ["mit-ai-incident-tracker", "strix", "apollo-llm-strategic-deception"] },
+        { "ask": "What has gone wrong before?", "why": "Learn from real incidents.", "layer": "governance", "items": ["mit-ai-incident-tracker", "apollo-llm-strategic-deception"] },
         { "ask": "Who decides, and who is told?", "why": "Someone must be answerable.", "layer": "governance", "items": ["canada-gc-ai-register", "moral-design-and-technology-book", "ai-agents-push-humans-out-of-the-loop"] },
         { "ask": "How will I learn the craft?", "why": "Checking is a skill you can practise.", "gift": "training", "items": ["llm-book-dessler", "learn-harness-engineering-walkinglabs"] }
       ]

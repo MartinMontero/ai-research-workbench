@@ -12,8 +12,9 @@ export const ROLES = [
   ["reference", "Something to read", "A paper, guide or example that informs the work. It never goes into the list of software to install."]
 ];
 const ROLE_IDS = ROLES.map(r => r[0]);
-// What each kind of library item most likely is in a build. The builder can change it before exporting.
-export const roleFor = kind => ({ repo: "dependency", tool: "dependency", model: "model_provider", dataset: "dataset" }[kind] || "reference");
+// What a library item most likely is in a build: the role written on the item, or a default for its kind. The builder can change it.
+// A tool people only visit, such as a website with nothing to install, carries `role: "reference"`.
+export const roleFor = it => it.role || { repo: "dependency", tool: "dependency", model: "model_provider", dataset: "dataset" }[it.kind] || "reference";
 
 // Six optional questions drawn from WeCan's Ten Questions. Each fills one field of the reasoning block.
 // `list` answers are one per line. Any question can be left open, which carries it forward as an open question.
@@ -50,7 +51,7 @@ export function toHandoff(b, ctx) {
   if (clean(b.good)) project.success_definition = clean(b.good);
   if (clean(b.decision)) project.human_decision = clean(b.decision);
   const pieces = [...new Set(b.items || [])].map(id => (c.byId || {})[id]).filter(Boolean).map(it => {
-    const p = { source_id: it.id, title: String(it.title).slice(0, 200), url: it.url, kind: it.kind, role: ROLE_IDS.includes(roles[it.id]) ? roles[it.id] : roleFor(it.kind), license: it.license || null, org: it.org || null };
+    const p = { source_id: it.id, title: String(it.title).slice(0, 200), url: it.url, kind: it.kind, role: ROLE_IDS.includes(roles[it.id]) ? roles[it.id] : roleFor(it), license: it.license || null, org: it.org || null };
     const facts = {};
     if (it.openness) facts.openness = it.openness;
     if (it.cost) facts.cost = it.cost;

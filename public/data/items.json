@@ -4,6 +4,7 @@
    "id": "citycore-leuven-map",
    "title": "citycore.dev",
    "kind": "tool",
+   "role": "reference",
    "url": "https://citycore.dev",
    "year": null,
    "summary": "A web map of public data for Leuven. Clicking a spot shows local weather, land cover, rules and risks, and the nearest everyday facilities, with a route planner and a score for how close needed places are.",
@@ -2708,18 +2709,18 @@
   },
   {
    "id": "llama-cpp-v1",
-   "title": "llama.cpp v1.0.0 (with ggml v1.0.0)",
+   "title": "llama.cpp",
    "kind": "repo",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0",
+   "url": "https://github.com/ggml-org/llama.cpp",
    "links": [
     {
-     "label": "Repo",
-     "url": "https://github.com/ggml-org/llama.cpp"
+     "label": "Version 1.0.0",
+     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0"
     }
    ],
    "org": "ggml-org",
    "year": 2026,
-   "summary": "The first 1.0 release of llama.cpp and its ggml tensor library, which run LLMs locally in C/C++ on many kinds of hardware. This release removes deprecated APIs and adds FP8 KV caches, MoE expert caching and server security fixes.",
+   "summary": "A program and library that run AI language models on your own computer, on many kinds of hardware. Many other local AI apps are built on it. Version 1.0 also fixed security problems in its built-in server.",
    "layer": "serving",
    "layers": [
     "compute"
@@ -2738,7 +2739,7 @@
    "check": {
     "status": "ok",
     "date": "2026-12-18",
-    "note": "Release page read: dated 13 Nov (year not shown, 2026 inferred from context). ggml v1.0.0 versioned separately."
+    "note": "Address changed from the version 1.0.0 release page to the repository on 2026-12-29. Both opened. The release page is dated 13 Nov (year not shown, 2026 inferred from context)."
    },
    "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7527015013748957184",
    "savedIndex": 213,
@@ -2832,6 +2833,7 @@
    "id": "primer-wharton",
    "title": "Primer",
    "kind": "tool",
+   "role": "reference",
    "url": "https://gail.wharton.upenn.edu/primer/",
    "links": [
     {
@@ -10086,6 +10088,7 @@
    "id": "skyebrowse",
    "title": "SkyeBrowse",
    "kind": "tool",
+   "role": "reference",
    "url": "https://www.skyebrowse.com/",
    "org": "SkyeBrowse",
    "year": null,
@@ -10827,6 +10830,7 @@
    "id": "partyrock-aws",
    "title": "PartyRock",
    "kind": "tool",
+   "role": "reference",
    "url": "https://partyrock.aws/",
    "org": "Amazon Web Services",
    "year": null,
@@ -12451,6 +12455,7 @@
    "id": "polycam",
    "title": "Polycam",
    "kind": "tool",
+   "role": "reference",
    "url": "https://poly.cam",
    "links": [
     {

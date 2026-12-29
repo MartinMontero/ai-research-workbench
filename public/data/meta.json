@@ -208,7 +208,7 @@
       "loop": "reinforcing",
       "what": "A large share of the saved research is not about models at all. It is about the harness around them: the rules, tools, memory, tests and checkpoints that turn a general model into something that reliably does a job. Papers now study harness design as its own discipline, and several labs report that improving the harness beat changing the model.",
       "why": "Models are becoming interchangeable; the harness is where a person's or organisation's knowledge of the work lives. Every improvement to a harness can be kept, shared and reused, which is why the craft compounds.",
-      "leverage": "The harness is the part a non-developer builder can own and write. It is where judgment gets encoded as rules a person can read.",
+      "leverage": "The harness is the part you can own and write. It is where judgment gets encoded as rules a person can read.",
       "risk": "Harnesses that improve themselves without a person approving the change move judgment out of human hands, which is the opposite of augmented intelligence.",
       "questions": [
         "Which rules in your own work would you write into a harness first?",
@@ -460,7 +460,7 @@
       "loop": "reinforcing",
       "what": "Builders keep arriving at the same order of work: first write down what done means as a test that neither you nor the agent grades, then build the loop. Personal benchmarks on your own recurring tasks, evaluations that publish their losses, independent reviewers for agent work and fairness thresholds written into each release all follow from it.",
       "why": "A loop optimises for the check that was actually written, not the intent behind it. Work graded by its own maker passes too easily, and passing internal tests says little about how a system behaves in front of real people.",
-      "leverage": "The check is the part a non-developer can write best, because it holds the person's knowledge of good work. The cost of checking is also the real limit: if a person must read every output, that reading time caps what an agent can usefully do.",
+      "leverage": "The check is the part you can write best, because it holds your knowledge of good work. The cost of checking is also the real limit: if a person must read every output, that reading time caps what an agent can usefully do.",
       "risk": "A pass rate that keeps rising with no failures can mean the check has stopped catching problems. Sample the passes by hand.",
       "questions": [
         "What would prove your task is done, without asking the agent?",
@@ -545,7 +545,7 @@
       "loop": "reinforcing",
       "what": "A large cluster of recent saves gives agents meaning that people have written down: semantic layers that define a business metric once, ontologies that say what each term means and which tables hold it, and knowledge graphs whose facts keep their source. Several check every new fact against its evidence or a reasoner, and save rules an agent proposes only as drafts for a person to publish.",
       "why": "An agent that guesses what a churned customer is will guess differently each time it is asked. A definition written once can be checked, versioned and shared by every tool and agent, so each one written makes the next question cheaper to answer well.",
-      "leverage": "Definitions are knowledge of the domain, which the person directing the work holds. Writing down the twenty terms the work depends on, and who may change them, is valuable work that needs no code.",
+      "leverage": "Definitions are knowledge of the domain, which the person directing the work holds. Writing down the twenty terms the work depends on, and who may change them, is valuable work.",
       "risk": "A graph an agent builds from its own reading can look authoritative while carrying invented links. Keep the source on every fact, and keep a person approving changes to shared definitions.",
       "questions": [
         "Which terms in your work would two people define differently?",

@@ -42,6 +42,19 @@ for (const l of layers) for (const k of ["how", "decide", "ask", "words"]) if (!
 for (const f of meta.flows) if (!depth.flows[f[0] + ">" + f[1]]) problems.push(`depth.json: link "${f[0]}>${f[1]}" needs a reason`);
 for (const r of guide.recipes) if (!depth.recipes[r.id]?.how || !depth.recipes[r.id]?.watch) problems.push(`depth.json: starting point "${r.id}" needs how and watch`);
 for (const g of ["openness", "maturity", "runsLocally"]) for (const k in meta[g]) if (!depth.labels[g][k]) problems.push(`depth.json: label "${g}.${k}" needs a meaning`);
+// Every suggested piece must be one WeCan can check, so the suggestions equal the list WeCan tests its Catalog against.
+const { starting_points: agreed } = JSON.parse(readFileSync(join(root, "..", "..", "spec", "handoff", "fixtures", "starting-points.json"), "utf8"));
+const { roleFor, ROLES } = await import(pathToFileURL(join(root, "..", "js", "handoff.js")).href);
+const byId = Object.fromEntries(items.map(it => [it.id, it]));
+for (const it of items) if (it.role != null && !ROLES.some(r => r[0] === it.role)) problems.push(`item ${it.id}: unknown role "${it.role}"`);
+if (agreed.map(a => a.id).join() !== guide.recipes.map(r => r.id).join()) problems.push("guide.json: the starting points differ from spec/handoff/fixtures/starting-points.json");
+for (const a of agreed) {
+  const here = [...new Set((guide.recipes.find(r => r.id === a.id)?.slots || []).flatMap(s => s.items))].map(id => byId[id]).filter(Boolean).map(it => [it.id, it.title, it.url, it.kind, roleFor(it)].join(" | "));
+  const there = a.pieces.map(p => [p.source_id, p.title, p.url, p.kind, p.role].join(" | "));
+  for (const x of here) if (!there.includes(x)) problems.push(`guide.json: starting point "${a.id}" suggests a piece WeCan does not test: ${x}`);
+  for (const x of there) if (!here.includes(x)) problems.push(`guide.json: starting point "${a.id}" is missing a piece WeCan tests: ${x}`);
+  if (here.join("\n") !== there.join("\n") && here.length === there.length && here.every(x => there.includes(x))) problems.push(`guide.json: starting point "${a.id}" lists its pieces in a different order from WeCan's list`);
+}
 const choices = JSON.parse(readFileSync(join(root, "choices.json"), "utf8"));
 for (const p of choices.parts) {
   for (const k of ["title", "short", "text", "points", "ask", "sources"]) if (!p[k]?.length) problems.push(`choices.json: "${p.id}" needs ${k}`);

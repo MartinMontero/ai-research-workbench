@@ -5,9 +5,11 @@
 //    a delete removes it, and drafts saved under the early "date|name" key move only when exactly one build matches.
 // 4. A handoff built from a real starting point in this library passes both this site's check and the schema,
 //    keeps notes and reflections out unless asked, and never lists a paper or guide as something to install.
+// 5. A plan put in a link for WeCan comes back the same without the written plan. A plan with notes, or one too big, gets no link.
 // Pass --write <file> to save that generated handoff, for example as a fixture in the contract repository.
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
+import { inflateRawSync } from "node:zlib";
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -19,6 +21,7 @@ const store = new Map();
 globalThis.localStorage = { getItem: k => (store.has(k) ? store.get(k) : null), setItem: (k, v) => { store.set(k, String(v)); }, removeItem: k => { store.delete(k); } };
 globalThis.dispatchEvent = () => true;
 const { toHandoff, validateHandoff, handoffFilename, roleFor } = await imp(join(root, "public", "js", "handoff.js"));
+const { planLink } = await imp(join(root, "public", "js", "handoff-link.js"));
 const { validate, consumerLimits } = await imp(join(spec, "scripts", "validator.mjs"));
 const { D, gaps, wb, saveWb, newBoard, handoffDraft, saveHandoffDraft, deleteHandoffDraft, handoffDrafts } = await imp(join(root, "public", "js", "core.js"));
 const problems = [];
@@ -86,8 +89,33 @@ if (without.pieces.length !== ids.length) problems.push(`expected ${ids.length} 
 for (const p of without.pieces) if (["paper", "guide", "project"].includes(p.kind) && p.role !== "reference") problems.push(`${p.source_id} is a ${p.kind} but was given role ${p.role}`);
 if (!(without.reasoning?.open_questions || []).some(q => q.startsWith("Not decided yet:"))) problems.push("a question left open did not carry forward as an open question");
 if (without.reasoning?.why) problems.push("an answer marked open was still exported");
-if (roleFor("paper") !== "reference" || roleFor("repo") !== "dependency") problems.push("roleFor gives the wrong default role");
+if (roleFor({ kind: "paper" }) !== "reference" || roleFor({ kind: "tool" }) !== "dependency") problems.push("roleFor gives the wrong default role");
+if (roleFor({ kind: "tool", role: "reference" }) !== "reference") problems.push("roleFor ignores the role an item carries");
 if (handoffFilename({ name: "../../Café: plan" }) !== "cafe-plan.handoff.json") problems.push(`handoffFilename made "${handoffFilename({ name: "../../Café: plan" })}"`);
+
+// The link to WeCan.
+{
+  const start = "https://wecanjustbuildthings.dev/build/#plan=1.", open = u => JSON.parse(inflateRawSync(Buffer.from(u.slice(start.length), "base64url")).toString("utf8"));
+  const accented = structuredClone(without);
+  accented.project.goal = "Ayudar a mis vecinos · مساعدة جيراني · 🔥";
+  for (const [name, h] of [["starting point", without], ["accented", accented]]) {
+    const link = await planLink(h), { source_brief_markdown, ...rest } = h;
+    if (!link || !link.startsWith(start)) { problems.push(`${name}: planLink gave ${link && link.slice(0, 60)}`); continue; }
+    if (!/^[A-Za-z0-9_-]+$/.test(link.slice(start.length))) problems.push(`${name}: the link holds characters that are not base64url`);
+    if (JSON.stringify(open(link)) !== JSON.stringify(rest)) problems.push(`${name}: the plan in the link is not the same plan without the written plan`);
+  }
+  if (!without.source_brief_markdown) problems.push("the test plan has no written plan, so the link check proves nothing");
+  if (await planLink(withNotes) !== null) problems.push("a plan with notes was put in a link");
+  if (await planLink({ ...without, provenance: { ...without.provenance, notes_included: true } }) !== null) problems.push("a plan marked as holding notes was put in a link");
+  // Random text does not compress, so this one is well over the limit.
+  const big = structuredClone(without);
+  big.reasoning = { ...big.reasoning, open_questions: Array.from({ length: 20 }, () => Array.from({ length: 30 }, () => crypto.randomUUID()).join("").slice(0, 1000)) };
+  if (await planLink(big) !== null) problems.push("a plan over 16,000 characters was put in a link");
+  const kept = globalThis.CompressionStream;
+  globalThis.CompressionStream = class { constructor() { throw new TypeError("Unsupported"); } };
+  if (await planLink(without) !== null) problems.push("a browser that cannot compress did not fall back to a file");
+  globalThis.CompressionStream = kept;
+}
 
 const at = process.argv.indexOf("--write");
 if (at > 0 && process.argv[at + 1]) writeFileSync(process.argv[at + 1], JSON.stringify(without, null, 2) + "\n");
