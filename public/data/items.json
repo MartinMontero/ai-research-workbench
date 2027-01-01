@@ -74435,6 +74435,593 @@
    "giftWhy": "Structured, source-tied reasoning over text without a large GPU model.",
    "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543928356510019584",
    "savedIndex": 11842
+  },
+  {
+   "id": "nvidia-aster",
+   "title": "ASTER: Interaction Pretraining for Video World Simulator",
+   "kind": "model",
+   "url": "https://huggingface.co/nvidia/ASTER",
+   "links": [
+    {
+     "label": "Paper (arXiv 2612.49319)",
+     "url": "https://arxiv.org/abs/2612.49319"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/NVlabs/ASTER"
+    }
+   ],
+   "org": "NVIDIA Cosmos Lab",
+   "year": 2026,
+   "summary": "An 8-billion-parameter video world model that, given one image, a description and the planned 3D motion of a hand, robot arm or object, generates a video of what happens next. It is trained on robot, human and simulated video so one model covers grasping, cooking, cloth, collisions and pouring.",
+   "layer": "models",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "robotics",
+    "video",
+    "open-weights",
+    "world-models"
+   ],
+   "openness": "open-weights",
+   "license": "OpenMDW-1.1 (weights); paper CC BY 4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Javier Medel, 3h before 2027-01-01; links in his comments). Read the arXiv page (submitted 30 December 2026, CC BY 4.0, eight NVIDIA and university authors: 19.3 percent lower prediction error on average, zero-shot transfer to the DROID benchmark) and the Hugging Face page (OpenMDW-1.1 licence, a 29 GB bundle, code at NVlabs/ASTER). The GitHub README could not be read."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A single model that predicts how the physical world responds to an action.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544847419113603072",
+   "savedIndex": 11843
+  },
+  {
+   "id": "pewdiepie-ajax",
+   "title": "Ajax",
+   "kind": "model",
+   "url": "https://data.pewdiepie.com/",
+   "links": [
+    {
+     "label": "Odysseus harness",
+     "url": "https://github.com/odysseus-dev/odysseus"
+    },
+    {
+     "label": "Tom's Hardware report",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-unveils-uncensored-ajax-ai-model-built-to-run-on-home-pcs-creator-says-openai-banned-him-twice-while-making-it"
+    }
+   ],
+   "org": "PewDiePie (Felix Kjellberg)",
+   "year": 2026,
+   "summary": "A 9-billion-parameter model fine-tuned from Qwen 3.5 to work as a home agent: it searches the web, reads pages and files and calls tools, and runs on one GPU, with a 4-bit version for smaller machines. It is built for the Odysseus agent harness.",
+   "layer": "models",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "open-weights",
+    "agents",
+    "local-inference",
+    "small-model"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ram Maheshwari, 10h before 2027-01-01). Read the Ajax page at data.pewdiepie.com: GAIA 26.2 percent for the untuned base in a stock harness, 39.7 in the Odysseus harness and 54.7 after training, 52.2 for the 4-bit version; it calls the base 'ablated' and gives no licence. Tom's Hardware reports that its refusals were removed with the open-source Heretic tool, which makes it an uncensored model; Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A small agent model that runs at home, with its refusals removed, so the judgment stays with you.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544736529949261824",
+   "savedIndex": 11844
+  },
+  {
+   "id": "farahany-cognitive-extinction",
+   "title": "Cognitive Extinction: Saving Human Thought While We Still Can",
+   "kind": "guide",
+   "url": "https://us.macmillan.com/books/9781250432247/cognitiveextinction/",
+   "links": [
+    {
+     "label": "NetGalley listing",
+     "url": "https://www.netgalley.com/catalog/book/888960"
+    }
+   ],
+   "org": "Nita Farahany (St. Martin's Press)",
+   "year": 2027,
+   "summary": "A forthcoming book by Duke law professor Nita Farahany arguing that constant digital immersion and handing thought to chatbots and algorithms are eroding people's ability to trust their own perceptions and direct their own thinking, and setting out ways to rebuild that capacity.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "ethics",
+    "decision-making",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "unknown",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Nita Farahany, 1w before 2027-01-01; preorder link in her comment). The NetGalley listing gives St. Martin's Press and a publication date of March 16, 2027. The Macmillan page refuses automated reading, so price and format were not read. Not yet published, so the content has not been read."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Makes the case for keeping human thinking in charge as AI takes more of it over.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7540834394199207938",
+   "savedIndex": 11845
+  },
+  {
+   "id": "anthropic-sift-chat-titles-disclosure",
+   "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+   "kind": "guide",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "links": [
+    {
+     "label": "Researcher's evidence (David Bellamy)",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    }
+   ],
+   "org": "Anthropic",
+   "year": 2026,
+   "summary": "Anthropic's own notice that Claude sent chat, project and artifact titles, and in some cases mobile location data, to Sift, the company it uses to detect fraud, from June 2024 to December 2026. It says what is being fixed and which app versions to update to; the linked repository holds the outside researcher's raw evidence.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "privacy",
+    "security",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Christopher Penn, 1d before 2027-01-01; sources in his comment). Read Anthropic's help article (no date shown, marked updated today): titles to Sift on web and Desktop from June 2024 to December 2026, location data from mobile apps released September 2025 to July 2026, deletion under way. Read David Bellamy's evidence README: raw cached beacon files showing a health-related chat title sent with the account ID; no licence shown. The post's point that outside researchers, not the company, found it comes from the post."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A dated record of what an AI app sent to a third party, from the company and the researcher.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544422439963951106",
+   "savedIndex": 11846
+  },
+  {
+   "id": "asturksever-geoscope",
+   "title": "Geoscope 3D",
+   "kind": "project",
+   "url": "https://asturksever.github.io/Geoscope/",
+   "links": [],
+   "org": "Said Turksever",
+   "year": 2026,
+   "summary": "An interactive globe in the browser that gathers open 3D and 4D digital twins of cities, along with open geospatial datasets, toolkits and 3D asset libraries, so you can see what has been built for a place and open it.",
+   "layer": "data",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "gis",
+    "3d",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Said Turksever, 2d before 2027-01-01; link in his comment). Read the Geoscope page: it now lists 1,677 verified twins across 554 cities (the post said 699 across 330) and names Overture Maps, Celestrak and globe.gl as sources. It links a GitHub repository but states no licence, and the repository itself could not be read."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "One place to find the open digital twins already built for a city.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544080929460310016",
+   "savedIndex": 11847
+  },
+  {
+   "id": "oldcircle-geo-sleuth",
+   "title": "geo-sleuth",
+   "kind": "repo",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "links": [],
+   "org": "Oldcircle",
+   "year": 2026,
+   "summary": "An agent skill for Claude Code, Codex and similar tools that works out where a photo was taken from OpenStreetMap shapes, skylines, satellite images and street view, and shows each step of its reasoning.",
+   "layer": "agents",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "agent-skills",
+    "gis",
+    "open-data",
+    "privacy"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 2d before 2027-01-01). GitHub search confirms the MIT licence and about 9,400 stars. The post says it uploads photos to Baidu and Yandex by default, with an opt-out. It can locate people from photos of them, so use it only on images you have the right to place; a commenter linked McAfee's warning about photo-location scams. Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows, step by step, how much a single photo gives away about where it was taken.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544118010563813376",
+   "savedIndex": 11848
+  },
+  {
+   "id": "hmason-pretraining-handbook",
+   "title": "Training an LLM from scratch: a pre-training handbook",
+   "kind": "guide",
+   "url": "https://github.com/hmason/pretraining-handbook",
+   "links": [],
+   "org": "Hilary Mason",
+   "year": 2026,
+   "summary": "A free book with runnable labs on training small language models from random weights, on one consumer GPU, a Mac Studio or rented clusters, covering data, tokenizers, architecture, sizing the run and evaluation. It also ships agent-ready skills for running controlled experiments.",
+   "layer": "adaptation",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "education",
+    "llm",
+    "small-model",
+    "agent-skills"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (repost by Christofer Hoff of Hilary Mason's post, 2d before 2027-01-01). Read the README: Hilary Mason says Opus 5.5 wrote the book and another model reviewed it, with her own philosophy added, so it is machine-written; about 724 stars. GitHub shows no licence."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches how language models are trained from scratch, on hardware a person can own.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544091285477924864",
+   "savedIndex": 11849
+  },
+  {
+   "id": "globig-perceived-ai-misalignment-cultures",
+   "title": "Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Cultures",
+   "kind": "paper",
+   "url": "https://sciety.org/articles/activity/10.31234/osf.io/suqa2",
+   "links": [],
+   "org": "Laura K. Globig, Rachel Xu, Steve Rathje and Jay Van Bavel (New York University and Jigsaw)",
+   "year": 2024,
+   "summary": "A survey of 6,362 people in India, Indonesia, Brazil, Germany, the US and the UK on whether generative AI does what they want. Most felt it falls short, but the country people live in explained far more of that feeling than their own traits or experience with AI, with Western countries more sceptical.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "ethics",
+    "governance",
+    "multilingual"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Beth Goldberg sharing Laura Globig's post, 2d before 2027-01-01). Read the PsyArXiv preprint listing on Sciety (version of 25 October 2024): country explained over 64 percent of the variance. The post says the work is now published; the published version was not found, so this links the preprint."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that whether AI seems aligned depends on where you live, not only on the model.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544016527650594816",
+   "savedIndex": 11850
+  },
+  {
+   "id": "msuiche-weightless",
+   "title": "Weightless",
+   "kind": "tool",
+   "url": "https://weightle.ss/",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/msuiche/weightless"
+    }
+   ],
+   "org": "Matt Suiche",
+   "year": 2026,
+   "summary": "A method that changes how an open model behaves at run time by removing chosen directions from its internal signals, mainly to switch off refusals, without changing or redistributing the model's weights. Small vector files target one model each, and the page gives calibration ladders because stronger settings affect other behaviour too.",
+   "layer": "serving",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "security",
+    "open-weights",
+    "self-hosted"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ron F. Del Rosario, 3d before 2027-01-01). Read weightle.ss: made by Matt Suiche for cybersecurity defenders and researchers; it steers refusals and hedging, says refusal removal can affect capabilities, and says its DeepSeek vector removes capability gating but not target-authorization gating. No licence stated. It is built to remove a model's refusals; Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets the people running an open model decide its refusals, with the trade-offs written down.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543758324303867904",
+   "savedIndex": 11851
+  },
+  {
+   "id": "christopherowen-spark-ds41f",
+   "title": "spark-ds41f (Switchless)",
+   "kind": "repo",
+   "url": "https://github.com/christopherowen/spark-ds41f",
+   "links": [
+    {
+     "label": "Project page",
+     "url": "https://switchle.ss/"
+    }
+   ],
+   "org": "Christopher Owen",
+   "year": 2026,
+   "summary": "A reproducible setup for running DeepSeek V4.1 Flash across three or four NVIDIA DGX Spark machines cabled directly to each other, with a one-million-token context, about 32 sessions at once and an OpenAI-style interface. Its tools print a plan before changing anything and refuse to start if the cabling or software does not match the recipe.",
+   "layer": "serving",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "open-weights"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ron F. Del Rosario, 3d before 2027-01-01). Read the switchle.ss page and GitHub search: Apache-2.0 on GitHub; the page also serves Weightless-steered variants of the model. The hardware (several DGX Sparks) is a large cost."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A large open model served on hardware you own, with guardrails on the setup itself.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543758324303867904",
+   "savedIndex": 11852
+  },
+  {
+   "id": "chleba-jepa-rsi-llm",
+   "title": "jepa_rsi_llm",
+   "kind": "repo",
+   "url": "https://github.com/Chleba/jepa_rsi_llm",
+   "links": [],
+   "org": "Lukas Franek (Chleba)",
+   "year": 2026,
+   "summary": "A reproducible post-training run on a single RTX 5090: a LoRA adapter trained with checked fine-tuning and reinforcement learning on a frozen model, plus an experimental way of re-ranking reasoning traces. Its evaluation results and its failures are both published.",
+   "layer": "adaptation",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "llm",
+    "open-weights",
+    "local-inference",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Lukas Franek, 3d before 2027-01-01, on BreadChonk-Nano-95B v5.0; this repository is linked in his comments). GitHub search confirms the Apache-2.0 licence and the description. The BreadChonk-Nano-95B model and its Terminal-Bench scores from the post were not found at any source."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "A small-budget post-training run with its failures included, so others can learn from them.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543683379326783488",
+   "savedIndex": 11853
+  },
+  {
+   "id": "canadian-ai-healthcare-funding-tracker",
+   "title": "Canadian AI Healthcare Funding Tracker",
+   "kind": "project",
+   "url": "https://canadian-ai-healthcare-funding-tracker.olivesmile5.chatgpt.site/",
+   "links": [],
+   "org": "Walter Robinson",
+   "year": 2026,
+   "summary": "A map and register of Canadian federal funding for AI in health care, filterable by recipient, city, province and programme, with funding announcements and upcoming deadlines. It separates direct health AI projects from capacity-building and notes that announced amounts are multi-year allocations that cannot simply be added up.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "canada",
+    "policy",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Hao Sheng, 3d before 2027-01-01; link in a comment). Read the tracker page: made by Walter Robinson, from federal announcements and agreements since April 7, 2024 and agency award databases, with partial coverage. No update date is shown, and the register table did not load in the copy read. It is a personal page on a ChatGPT-hosted address, not an official dataset."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows where Canadian public money for health AI is going, with its gaps stated.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543665893411573761",
+   "savedIndex": 11854
+  },
+  {
+   "id": "hood-building-xerox-alto-ai-era",
+   "title": "Building a Xerox Alto for the AI era",
+   "kind": "guide",
+   "url": "https://uniquehazards.com/2026/12/27/building-a-xerox-alto-for.html",
+   "links": [],
+   "org": "Stephen Hood",
+   "year": 2026,
+   "summary": "A build write-up for a portable personal AI computer: two NVIDIA DGX Sparks with 256 GB of shared memory, a small PC, a switch, a touchscreen and a push-to-talk microphone, running open models such as DeepSeek, GLM and Qwen with an open agent harness and memory system. It gives the full parts list and cheaper routes, from one Spark or a Mac Studio down to a Raspberry Pi with hosted models.",
+   "layer": "compute",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "on-device"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Stephen Hood, 4d before 2027-01-01). Read the post on his blog, dated December 27, 2026: the full build comes to about US$15,323, with several cheaper options described."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "A worked plan for owning the computer your AI runs on, at several budgets.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543389330673876992",
+   "savedIndex": 11855
+  },
+  {
+   "id": "krikorian-two-essential-questions",
+   "title": "Two Essential Questions",
+   "kind": "guide",
+   "url": "https://newsletter.ownersnotrenters.com/p/two-essential-questions",
+   "links": [],
+   "org": "Raffi Krikorian (Owners, Not Renters)",
+   "year": 2026,
+   "summary": "An essay by Mozilla's CTO arguing that open source was built for code people could read, while today's models cannot be read even by their makers. So open AI has to answer two questions: can I own it and run it myself, and who checked it, with trust resting on independent testing and public rules.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "open-weights",
+    "sovereign-ai"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Raffi Krikorian, 3d before 2027-01-01; link in his comment). Read the essay on his newsletter, dated December 23, 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Two questions to ask of any model: can I own it, and who checked it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543420464073723904",
+   "savedIndex": 11856
+  },
+  {
+   "id": "new-america-closing-the-adoption-gap",
+   "title": "Closing the Adoption Gap: How AI Is Being Built in the Global South",
+   "kind": "guide",
+   "url": "https://www.newamerica.org/insights/closing-the-adoption-gap/",
+   "links": [],
+   "org": "New America (Akash Kapur and Gillian Rosenberg)",
+   "year": 2026,
+   "summary": "A report on why AI that works in the lab often fails to reach people in the Global South, drawn from 53 case studies, interviews and surveys. Data was the most common obstacle, in 79 percent of cases, and compute the least common, in 13 percent; fit with local systems, trust and the extra barriers women face mattered more than model capability.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "policy",
+    "governance",
+    "multilingual",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3d before 2027-01-01, in her list of ten 2026 AI governance papers; link in her comment). Read the New America page: published July 9, 2026; the authors say the sample leans toward India, Brazil and East Africa and misses failures nobody documented."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that data and fit, not computing power, decide whether AI reaches people.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11857
+  },
+  {
+   "id": "bridgetown-call-to-action-ai-safety",
+   "title": "Bridgetown Call to Action on AI Safety for Humanity",
+   "kind": "guide",
+   "url": "https://bridgetownaisummit.bb/call-to-action/",
+   "links": [],
+   "org": "Bridgetown Special Summit on AI Safety (Barbados and the UN Secretary-General)",
+   "year": 2026,
+   "summary": "A summit statement asking countries to build, within a year, an inclusive, principles-based multilateral framework for managing AI risk with independent and trustworthy oversight. It also calls for funding a minimum level of AI capacity in the Global South and for keeping AI under effective human control.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3d before 2027-01-01; link in her comment). Read the call on the summit's own site: issued November 23, 2026, presented by Prime Minister Mia Amor Mottley and Secretary-General António Guterres."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "The text of a global call for AI risk rules with independent oversight.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11858
   }
  ]
 }

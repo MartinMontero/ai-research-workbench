@@ -18,7 +18,7 @@ This workbench is built around a straightforward division of labor:
 * **You are the architect.** You hold the purpose, the taste, and the judgment.
 * **AI is the developer.** It writes, runs, tests, and explains the code.
 
-Behind the interface sits a curated library of **2,115 AI papers, tools, models, datasets, and guides**, each carrying a dated record showing when its source link was last verified.
+Behind the interface sits a curated library of **2,131 AI papers, tools, models, datasets, and guides**, each carrying a dated record showing when its source link was last verified.
 
 ---
 
@@ -39,7 +39,7 @@ Plain-English reference material designed to help you make informed decisions be
 * **Nineteen Insights & Practice:** Core engineering ideas drawn as visual loops, followed by a five-question practice round and the collection in numbers.
 
 ### 4. Explore — Search the library
-Search and filter all 2,115 items without getting buried in jargon. Every item opens to a plain, short summary first; its source-check status, license, links, and related concepts sit one tap deeper.
+Search and filter all 2,131 items without getting buried in jargon. Every item opens to a plain, short summary first; its source-check status, license, links, and related concepts sit one tap deeper.
 
 ### 5. Build — Leave with a working brief
 A five-step guided workspace (**Goal → Rules → Pieces → Check → Take it**) that maps your plan against the eleven-part system diagram to flag anything you may have overlooked. When you finish, export a clean brief ready to paste into an AI assistant, a Markdown plan, a local backup file, or a handoff file for [WeCan Just Build Things](https://wecanjustbuildthings.dev), where your plan is checked against a verified catalog and its policy. The handoff is a file you keep; nothing is uploaded. See [docs/HANDOFF.md](docs/HANDOFF.md).
@@ -59,7 +59,7 @@ A five-step guided workspace (**Goal → Rules → Pieces → Check → Take it*
 You do not need to touch code to use the site. If you want to run a local copy, customize the library, or deploy your own version to Cloudflare Workers (free static-asset tier), you will need [Node.js 20 or newer](https://nodejs.org/).
 
 ```bash
-# 1. Verify that all 2,115 library records and formatting checks pass
+# 1. Verify that all 2,131 library records and formatting checks pass
 npm run check
 
 # 2. Preview the site locally at http://localhost:8787
@@ -94,7 +94,7 @@ public/js/art.js         Visualizations: system map, gifts, loops, bars
 public/js/start.js       Start view (plus learn.js, choices.js, explore.js, build.js, item.js)
 public/js/handoff.js     The handoff file for WeCan: build it from a plan and check it (no page or network access)
 public/js/icons.js       Lucide icons (ISC license)
-public/data/items.json   The 2,115-item library
+public/data/items.json   The 2,131-item library
 public/data/meta.json    Layers, cross-layer links, labels, and insights
 public/data/guide.json   Plain-language labels, tour, starting points, loop diagrams
 public/data/depth.json   How each part works, human decisions, and prompts to ask an AI
