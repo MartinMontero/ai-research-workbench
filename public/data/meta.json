@@ -639,7 +639,8 @@
         "rhe-behavioral-rubrics-self-evolving-harnesses",
         "velocity-paper-anti-drift-harness",
         "skill-plus-plus-routing",
-        "claude-dev-automating-eval-design-and-hillclimbing"
+        "claude-dev-automating-eval-design-and-hillclimbing",
+        "group-level-gap-detection-self-evolving-agents"
       ]
     },
     {
@@ -667,7 +668,7 @@
     }
   ],
   "checkedOn": "2027-01-01",
-  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky, Forward Future, Mistral AI and DAIR.AI. Some came from pages he named directly: Anthropic's guide to building effective agents and its engineering writing, and the resource and course pages of the BC + AI Ecosystem Association. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out. Tools whose main use harms people, such as stripping watermarks or guessing race from faces, were left out too.",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky, Forward Future, Mistral AI, DAIR.AI and Timnit Gebru. Some came from pages he named directly: Anthropic's guide to building effective agents and its engineering writing, and the resource and course pages of the BC + AI Ecosystem Association. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out. Tools whose main use harms people, such as stripping watermarks or guessing race from faces, were left out too.",
   "needs": [
     {
       "layer": "agents",

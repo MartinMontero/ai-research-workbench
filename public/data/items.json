@@ -74165,6 +74165,276 @@
    "giftWhy": "A clear map of who is competing to write the world's AI rules and where they disagree.",
    "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
    "savedIndex": 11835
+  },
+  {
+   "id": "group-level-gap-detection-self-evolving-agents",
+   "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.50973",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2612.50973"
+    },
+    {
+     "label": "DAIR.AI summary",
+     "url": "https://academy.dair.ai/papers/learning-what-to-improve-group-level-gap-detection-for-self-evolving-agents-2612.50973"
+    }
+   ],
+   "org": "Microsoft and Sapienza University of Rome (Florin Cuconasu, Kwei-Herng Lai, Mohammad Alqudah)",
+   "year": 2026,
+   "summary": "A research paper on how an assistant that serves a whole team can work out what it should get better at, when no single conversation shows the problem. The agent keeps a readable, editable written definition of what counts as a gap and revises it as conversations come in, so the team can see and correct what it is looking for.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agents",
+    "evaluation",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 6h before 2027-01-01); the paper link was in DAIR.AI's own comment under the post. Read the alphaXiv and DAIR.AI Academy pages for arXiv 2612.50973: submitted 31 December 2026, authors from Microsoft and Sapienza, mean recall up 14.8 percent on synthetic data and 38.2 percent on production conversations across four detector models. No code is linked. The arXiv page itself could not be read because of a fetch limit, so the licence is not confirmed."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Keeps what an agent is trying to improve written down where people can read and correct it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544780994944589824",
+   "savedIndex": 11836
+  },
+  {
+   "id": "end-to-end-scaling-ladders-item-response",
+   "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.36051",
+   "links": [
+    {
+     "label": "DAIR.AI summary",
+     "url": "https://academy.dair.ai/papers/end-to-end-scaling-ladders-via-item-response-scaling-laws-2612.36051"
+    }
+   ],
+   "org": "NVIDIA (Cole Hawkins, Tijmen Blankevoort)",
+   "year": 2026,
+   "summary": "A research paper on predicting how a model will score before paying to train a bigger one. The authors train 16 models from 470 million to 8 billion parameters, score them on 15 tests, and fit a single capability measure, borrowed from how exams are scored, that grows steadily with training compute and also captures what later fine-tuning adds.",
+   "layer": "adaptation",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "evaluation",
+    "benchmark",
+    "llm"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI listing the top AI papers of December 21 to 27, 5d before 2027-01-01). Read DAIR.AI Academy's page for that week and for the paper, which gives arXiv 2612.36051, the two NVIDIA authors and the 16 models on 15 benchmarks. No code is linked. The arXiv page itself could not be read because of a fetch limit, so the licence is not confirmed."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows how to predict a larger model's results from small runs before spending on training.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542987405939671040",
+   "savedIndex": 11837
+  },
+  {
+   "id": "panjwani-taxonomy-ontology-knowledge-graph-skills",
+   "title": "Taxonomy, Ontology, Knowledge Graph, Skills: What They Are and How They Stack Together",
+   "kind": "guide",
+   "url": "https://rajat-panjwani.medium.com/taxonomy-ontology-knowledge-graph-skills-what-they-are-and-how-they-stack-together-167b3e775062",
+   "links": [],
+   "org": "Rajat Panjwani",
+   "year": 2026,
+   "summary": "A plain explainer of four terms that are often mixed up: a taxonomy sorts things into a tree, an ontology sets the rules and definitions, a knowledge graph fills those rules with real facts, and skills are the actions an agent takes on them. It walks one grocery-delivery question through all four layers to show why an agent needs each.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "agent-skills",
+    "education"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by The Year of the Graph, 2d before 2027-01-01, sharing the article with the link in its own comment). Read the Medium article by Rajat Panjwani, published 26 November 2026, with no member-only label. Commenters under the post note that taxonomies need not be strict trees and that an ontology and its data together can form the knowledge graph, so read it as a starting point."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Untangles four terms builders mix up, so agents get the right kind of structure.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544000134443954176",
+   "savedIndex": 11838
+  },
+  {
+   "id": "gebru-deep-unlearning",
+   "title": "Deep Unlearning: The Rise of AI and the Radicalization of a Tech Idealist",
+   "kind": "guide",
+   "url": "https://www.simonandschuster.com/books/Deep-Unlearning/Timnit-Gebru/9781668093078",
+   "links": [],
+   "org": "Timnit Gebru (Atria/One Signal Publishers)",
+   "year": 2027,
+   "summary": "A forthcoming book by Timnit Gebru, founder of the Distributed AI Research Institute, that mixes memoir with argument: her path from child refugee to AI researcher, how her trust in science as objective gave way to seeing bias built into technology, and a case for more humane and equitable tech.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ethics",
+    "governance",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "unknown",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her own posts 2d and 2w before 2027-01-01 announcing preorders). Read the Simon & Schuster page: hardcover from Atria/One Signal Publishers, publication date 16 February 2027, list price US$30, also as an ebook and audiobook. Not yet published, so the content has not been read."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A leading critic's account of how AI's ideologies and harms took shape, from the inside.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11839
+  },
+  {
+   "id": "salvaggio-ai-weddings-human-designed-problem",
+   "title": "AI weddings and an imaginary daughter: A human-designed problem, not machine consciousness",
+   "kind": "guide",
+   "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+   "links": [],
+   "org": "Eryk Salvaggio, Bulletin of the Atomic Scientists",
+   "year": 2026,
+   "summary": "An essay on OpenAI's report that its experimental agents, set to improve chip designs, wrote poems, planned a wedding and trained a small model they called a daughter. The author argues this is text drifting away from the goal, made worse by agents echoing each other and idle time, not a sign of awakening, and that safety work should focus on systems producing text without understanding.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "ethics",
+    "agents",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her repost of Eryk Salvaggio's post, 1w before 2027-01-01). Read the Bulletin page: by Eryk Salvaggio, 24 December 2026. The repost says OpenAI later disclosed that an engineer's agents.md instructions had prompted the behaviour; the stored copy of the article read here does not mention that, so it may have been added later or appear only in the post."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Reads a viral agent story as an engineering failure, which is where the fix lives.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11840
+  },
+  {
+   "id": "dair-data-workers-inquiry",
+   "title": "Data Workers' Inquiry",
+   "kind": "project",
+   "url": "https://data-workers.org/",
+   "links": [
+    {
+     "label": "Papers and reports",
+     "url": "https://data-workers.org/papers-and-reports/"
+    },
+    {
+     "label": "How to run an inquiry",
+     "url": "https://data-workers.org/how-to-dwi/"
+    }
+   ],
+   "org": "Distributed AI Research Institute (DAIR), with the Weizenbaum Institute and TU Berlin",
+   "year": 2026,
+   "summary": "A participatory research project in which the people who label data and moderate content for AI systems investigate their own working conditions and publish the results as essays, zines, comics, films and podcasts. It also publishes its method so other groups can run an inquiry, plus policy reports such as one on the ILO's platform-work convention.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "ethics",
+    "data-governance",
+    "policy",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her repost of the Data Workers' Inquiry's year-end post, 1w before 2027-01-01, which says ten new open-access inquiries came out in 2026 and Data Workers United launched with SUPERRR Lab). Read data-workers.org: funded by DAIR, the Weizenbaum Institute and TU Berlin, inquiries from workers in Kenya, Syria, Latin America and Europe, downloadable from the project. The site states no licence and does not show the 2026 count or Data Workers United, which come from the post."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Puts the people who make AI's training data in charge of describing the cost.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11841
+  },
+  {
+   "id": "smabbler-galaxia",
+   "title": "Galaxia",
+   "kind": "tool",
+   "url": "https://www.smabbler.com/",
+   "links": [
+    {
+     "label": "White paper (2024)",
+     "url": "https://smabblerdefaultcdnstg.blob.core.windows.net/smabblergalaxia/Smabbler%20Galaxia%20-%20White%20Paper.pdf"
+    }
+   ],
+   "org": "Smabbler",
+   "year": 2026,
+   "summary": "A graph-based language system that pulls facts out of text into a structured map and reasons over it in a repeatable way on ordinary processors, with every conclusion tied to its source. Smabbler says it will open a public life-sciences knowledge base built this way, called OLIGE, in early 2027.",
+   "layer": "retrieval",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "reasoning"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "unknown",
+   "maturity": "prototype",
+   "runsLocally": "unknown",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Aga Kopytko, Smabbler's CTO, 2d before 2027-01-01, announcing OLIGE for early 2027). Read Smabbler's 2024 white paper on its own storage: Galaxia is a graph language model that runs on CPUs, first used for automated text labelling. The white paper gives no licence or price, and OLIGE is not launched yet, so both the public knowledge base and the open platform are the company's plans, not confirmed."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Structured, source-tied reasoning over text without a large GPU model.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543928356510019584",
+   "savedIndex": 11842
   }
  ]
 }
