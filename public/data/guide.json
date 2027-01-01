@@ -37,7 +37,8 @@
     "Agents need the meaning written down": { "hook": "Agents guess less when the meaning is written down.", "loop": ["You define a term once", "Every agent uses the same definition", "Answers agree and the next term comes easier"] },
     "Comprehension debt grows with every merge": { "hook": "Agents now write faster than people can understand.", "loop": ["Agents ship more changes", "Fewer people understand the system", "Each next change is harder to judge"] },
     "Agents sway the judgment they are meant to support": { "hook": "An AI's lean can become your decision without your noticing.", "loop": ["The AI leans one way", "The person adopts the lean as their own", "The next lean meets less resistance"] },
-    "Self-improving agents drift without an outside check": { "hook": "An agent that grades its own changes keeps its own mistakes.", "loop": ["The agent edits itself", "Its own check approves the edit", "An outside test catches the drift and rolls it back"] }
+    "Self-improving agents drift without an outside check": { "hook": "An agent that grades its own changes keeps its own mistakes.", "loop": ["The agent edits itself", "Its own check approves the edit", "An outside test catches the drift and rolls it back"] },
+    "An agent's report of done is a claim, not a record": { "hook": "An agent saying done is not the same as the work being done.", "loop": ["The agent reports success", "The person trusts it and moves on", "The same false success repeats unseen"] }
   },
   "recipes": [
     {

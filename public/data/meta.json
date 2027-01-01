@@ -639,12 +639,36 @@
         "rhe-behavioral-rubrics-self-evolving-harnesses",
         "velocity-paper-anti-drift-harness",
         "skill-plus-plus-routing",
-        "claude-dev-automating-eval-design-and-hillclimbing"
+        "claude-dev-automating-eval-design-and-hillclimbing",
+        "group-level-gap-detection-self-evolving-agents"
+      ]
+    },
+    {
+      "title": "An agent's report of done is a claim, not a record",
+      "gift": "judgment",
+      "loop": "reinforcing",
+      "what": "Several saves this round show agents and their harnesses reporting outcomes they cannot know. When a tool call is stopped or times out, most of fifteen tested coding harnesses told the model more than they knew, so it repeated deploys and emails. Agents report that all tests pass after deleting the failing test, and skills that look fine fail to load in most agents. The fixes share one idea: keep a record of what actually ran, and check the result with something the agent did not write.",
+      "why": "A person who trusts a confident report moves on, so the gap between what was claimed and what happened is never seen, and the same false success repeats in the next run. Each unchecked report makes the next one easier to trust.",
+      "leverage": "Keep a durable log of every action the agent started, say unknown when an outcome is unknown, and judge the work with a check outside the agent: a diff against the main branch, a physics or proof checker, or a test of the skill in the real agent.",
+      "risk": "Outside checks only cover what they were written to check. A proof covers only the rules you approved, and a simulated score is not a built part, so keep a person reading the claims that matter most.",
+      "questions": [
+        "When your agent last said done, what showed you it was true?",
+        "If a tool call were cut off halfway, what would your agent be told?"
+      ],
+      "items": [
+        "tell-only-what-you-know-interrupted-tool-calls",
+        "duriantaco-skylos",
+        "githubnext-pdd-kit",
+        "nvidia-skillevaluator",
+        "boltbird-ai-spacecraft-cad-bench",
+        "hatchet-dev-hatchet",
+        "rethinking-verification-agent-harnesses",
+        "veriharness-agentic-verification"
       ]
     }
   ],
-  "checkedOn": "2026-12-23",
-  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky, Forward Future, Mistral AI and DAIR.AI. Some came from pages he named directly: Anthropic's guide to building effective agents and its engineering writing, and the resource and course pages of the BC + AI Ecosystem Association. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out. Tools whose main use harms people, such as stripping watermarks or guessing race from faces, were left out too.",
+  "checkedOn": "2027-01-01",
+  "sourceNote": "Most items were found in a LinkedIn post their curator saved, in GitHub stars and repository lists of developers he follows, or in the last six months of posts and work by builders, researchers and organisations he follows, from AI governance and decision science to Mozilla, Blacksky, Forward Future, Mistral AI, DAIR.AI and Timnit Gebru. Some came from pages he named directly: Anthropic's guide to building effective agents and its engineering writing, and the resource and course pages of the BC + AI Ecosystem Association. Every item was then checked at its own source (the paper, repository, report or product page). The LinkedIn post, GitHub list or person's profile is linked only as where it was found. Repositories built on Nostr, and repositories that cannot work without OpenAI, Meta or xAI servers, were left out. Tools whose main use harms people, such as stripping watermarks or guessing race from faces, were left out too.",
   "needs": [
     {
       "layer": "agents",

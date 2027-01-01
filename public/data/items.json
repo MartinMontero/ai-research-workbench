@@ -339,6 +339,10 @@
     {
      "label": "GitHub",
      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+     "label": "Unsloth Creative Studio",
+     "url": "https://unsloth.ai/creative"
     }
    ],
    "org": "Unsloth",
@@ -364,7 +368,7 @@
    "check": {
     "status": "ok",
     "date": "2026-12-18",
-    "note": "Read the Unsloth Studio docs page (marked Beta). Confirms local offline training, GGUF export, desktop app name and licenses. Release date and minimum GPU memory are not stated, so the 'small GPU' claim in the hint is not confirmed. The GitHub page was not read."
+    "note": "Read the Unsloth Studio docs page (marked Beta). Confirms local offline training, GGUF export, desktop app name and licenses. Release date and minimum GPU memory are not stated, so the 'small GPU' claim in the hint is not confirmed. The GitHub page was not read. Checked again on 2027-01-01 after a new LinkedIn save: Creative Studio is not a separate product: Unsloth's own page says it is free, open-source and part of Unsloth Desktop, covering image, video, speech, voice cloning and music locally. The page asks users to copy only voices they have permission to use."
    },
    "savedIndex": 28,
    "gift": "fire",
@@ -4424,6 +4428,10 @@
     {
      "label": "TwIL-LM3-Pro",
      "url": "https://www.webai.com/blog/meet-twil-lm3-pro-webai-s-next-step-in-local-reasoning"
+    },
+    {
+     "label": "TwIL-LM3-Pro on Hugging Face",
+     "url": "https://huggingface.co/webAI-Official/TwIL-LM3-Pro"
     }
    ],
    "org": "webAI",
@@ -4448,7 +4456,7 @@
    "check": {
     "status": "ok",
     "date": "2026-12-18",
-    "note": "HF model card read (3.08B, non-commercial license, GGUF builds). Name is spelled TwIL. webAI blog lists a TwIL-LM family launch post dated 2026-08-07, matching the Aug 10 post; that post's body was not read. A larger TwIL-LM3-Pro followed (2026-09-30)."
+    "note": "HF model card read (3.08B, non-commercial license, GGUF builds). Name is spelled TwIL. webAI blog lists a TwIL-LM family launch post dated 2026-08-07, matching the Aug 10 post; that post's body was not read. A larger TwIL-LM3-Pro followed (2026-09-30). Checked again on 2027-01-01 after a new LinkedIn save: TwIL-LM3-Pro is a separate release in webAI's Hugging Face organization: 3.66B parameters on an IBM Granite 4.2 3B base, under the webAI Non-Commercial License 1.0, scoring higher than TwIL-LM3 on formal-logic tasks but writing much longer answers."
    },
    "savedIndex": 385,
    "gift": "fire",
@@ -72134,6 +72142,2758 @@
    "giftWhy": "Private meeting notes that stay on your own computer, with the choice of model left to you.",
    "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7540331680407085058",
    "savedIndex": 11790
+  },
+  {
+   "id": "lyogavin-airllm",
+   "title": "AirLLM",
+   "kind": "repo",
+   "url": "https://github.com/lyogavin/airllm",
+   "links": [
+    {
+     "label": "PyPI package",
+     "url": "https://pypi.org/project/airllm/"
+    }
+   ],
+   "org": "Gavin Li (lyogavin)",
+   "year": 2023,
+   "summary": "A Python library that runs very large language models on a small graphics card by loading the model one layer at a time from disk instead of holding it all in memory. It trades speed for reach: big open models work on modest hardware, but each reply takes a long time, and recent versions can also fine-tune this way.",
+   "layer": "serving",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "local-inference",
+    "llm",
+    "open-weights",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Saurabh Kumar, 5h before 2027-01-01). Read the README on GitHub: Apache-2.0 code licence confirmed. It streams each layer from disk for every new token, so replies are slow, as the post said; the README also carries unrelated product ads at the top."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets people try very large open models on an ordinary GPU, at the price of slow replies.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544776757359562752",
+   "savedIndex": 11791
+  },
+  {
+   "id": "unsloth-gguf-training",
+   "title": "Unsloth GGUF training guide",
+   "kind": "guide",
+   "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
+   "links": [
+    {
+     "label": "Unsloth notebooks repo",
+     "url": "https://github.com/unslothai/notebooks"
+    },
+    {
+     "label": "Unsloth fine-tuning guide",
+     "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide"
+    }
+   ],
+   "org": "Unsloth",
+   "year": 2026,
+   "summary": "A guide to fine-tuning already-compressed GGUF models with small add-on adapters (LoRA), so the compressed model never has to be expanded to full size. It explains how layers spill from the graphics card to system memory and disk, and how to export the trained adapter for use in llama.cpp, with ready notebooks.",
+   "layer": "adaptation",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "local-inference",
+    "open-weights",
+    "llm",
+    "developer-tools"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sumanth P, 10h before 2027-01-01). Read Unsloth's own docs page: it covers LoRA training on packed GGUF files, automatic offloading to RAM and SSD, and llama.cpp adapter export, and links free Colab and Kaggle notebooks. The page states no licence or date; the 8GB VRAM plus 32GB RAM figure for Qwen4-35B-A3B matches the post."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Shows step by step how to adapt a large compressed model on one consumer GPU.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544702775469772800",
+   "savedIndex": 11792
+  },
+  {
+   "id": "allenai-molmo3",
+   "title": "Molmo 3",
+   "kind": "model",
+   "url": "https://huggingface.co/collections/allenai/molmo3",
+   "links": [
+    {
+     "label": "GitHub code",
+     "url": "https://github.com/allenai/molmo3"
+    },
+    {
+     "label": "Ai2 blog post",
+     "url": "https://allenai.org/blog/molmo3"
+    },
+    {
+     "label": "Technical report",
+     "url": "https://allenai.org/papers/molmo3"
+    },
+    {
+     "label": "Molmo3-4B model card",
+     "url": "https://huggingface.co/allenai/Molmo3-4B"
+    }
+   ],
+   "org": "Ai2 (Allen Institute for AI)",
+   "year": 2026,
+   "summary": "A family of open vision-language models (4B and 8B) that can point at and outline objects in images and video, estimate depth and 3D boxes, and answer spatial questions. The small size makes it practical for local visual inspection tasks, with code for fine-tuning and evaluation.",
+   "layer": "models",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "open-weights",
+    "small-model",
+    "3d",
+    "robotics",
+    "on-device"
+   ],
+   "openness": "open-weights",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Kukil Kashyap Borgohain, 2d before 2027-01-01). Read the GitHub repo (Apache-2.0), Ai2's blog post and the Molmo3-4B model card (weights Apache-2.0). The card warns the training data includes third-party sets limited to academic and non-commercial research, and the full training data is not yet released. The post author's 4-bit MLX test on a Mac could not be checked; the card lists community quantizations for llama.cpp, Ollama and LM Studio."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives builders a small open model that can find, outline and measure things in pictures.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543937546494537729",
+   "savedIndex": 11793
+  },
+  {
+   "id": "ombori-deepseek-v4-1-flash-1214-rust-blackwell",
+   "title": "DeepSeek-V4.1-Flash-1214 on Multi-GPU Blackwell (Rust + CUDA engine)",
+   "kind": "repo",
+   "url": "https://github.com/ombori/deepseek-v4.1-flash-1214-rust-blackwell",
+   "links": [
+    {
+     "label": "Upstream: tobi/dgx-station-autoresearch",
+     "url": "https://github.com/tobi/dgx-station-autoresearch"
+    },
+    {
+     "label": "Earlier SGLang recipe",
+     "url": "https://github.com/ombori/deepseek-v4-flash-0731-sglang-4x-rtx-pro-6000"
+    }
+   ],
+   "org": "Ombori",
+   "year": 2026,
+   "summary": "A self-contained inference server, written in Rust with custom GPU code, that runs the 552-billion-parameter DeepSeek-V4.1-Flash open model on one workstation with two to four NVIDIA RTX PRO 6000 cards. It is tuned for many coding agents at once, keeping and reusing their long conversation memory instead of recomputing it.",
+   "layer": "serving",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "rust",
+    "coding-agents",
+    "open-weights"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Andreas Hassellöf, 2d before 2027-01-01). Matched to the post by hardware and lineage: the README credits Tobias Lütke's dgx-station-autoresearch as its origin and reports results on 4 RTX PRO 6000 cards; GitHub lists Apache-2.0. All speed figures are the authors' own benchmarks. That the repo is the post author's company's is inferred from the match, not confirmed."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Shows a frontier-size open model can serve a fleet of agents from one office workstation.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544005958885117952",
+   "savedIndex": 11794
+  },
+  {
+   "id": "dkaraush-tinyasr",
+   "title": "tinyasr (TinyASR)",
+   "kind": "repo",
+   "url": "https://github.com/dkaraush/tinyasr",
+   "links": [
+    {
+     "label": "Hugging Face model card (Telegram)",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+     "label": "Web demo",
+     "url": "https://dkaraush.github.io/tinyasr/web/"
+    },
+    {
+     "label": "Full benchmark",
+     "url": "https://dkaraush.github.io/tinyasr/benchmark.html"
+    }
+   ],
+   "org": "Telegram (model card); dkaraush (code)",
+   "year": 2026,
+   "summary": "Offline speech-to-text that runs on phones, computers and in the browser, with one small download (about 30 to 38 MB) per language across 75 languages. It adds punctuation, timestamps and language detection, and sends no audio to a server.",
+   "layer": "models",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "speech",
+    "on-device",
+    "multilingual",
+    "privacy",
+    "rust"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Dragomir Voicu, 2d before 2027-01-01). Read the GitHub README and the TelegramMessenger/TinyASR model card: Apache-2.0 confirmed, models trained mainly on the Creative Commons YODAS corpus. The post's claim that it beats Whisper Large v3 in Hindi and Arabic is not shown at the source, which compares only with Google MLKit and Apple speech tools. The code repo sits under a personal account; Telegram publishes the model card."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Puts private, offline transcription in 75 languages on everyday devices.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543849734088880128",
+   "savedIndex": 11795
+  },
+  {
+   "id": "david-berghaus-fastloop",
+   "title": "FastLoop",
+   "kind": "repo",
+   "url": "https://github.com/David-Berghaus/fastloop",
+   "links": [
+    {
+     "label": "Paper (alphaXiv page for arXiv 2612.43564)",
+     "url": "https://alphaxiv.org/abs/2612.43564"
+    }
+   ],
+   "org": "David Berghaus et al. (Lamarr Institute / Fraunhofer IAIS)",
+   "year": 2026,
+   "summary": "A library and paper on running \"looped\" language models faster: models that reuse the same block of layers several times per word to get more thinking from a small model. It overlaps the loops of neighbouring words and trims memory, roughly doubling speed on NVIDIA's Dory model, with ports to llama.cpp and Apple MLX.",
+   "layer": "serving",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "local-inference",
+    "small-model",
+    "llm",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Pascal Biese, 3d before 2027-01-01). Read the FastLoop paper page (arXiv 2612.43564, Lamarr Institute, Fraunhofer IAIS, Bonn, EPFL, Amazon) and the repo README (Apache-2.0). The paper reports about 24 to 12.5 minutes per software issue with a resolved rate of 52.4% against 53.8%; the authors say their cache shortcuts did not suit Ouro, and they set no margin for calling the results equivalent."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Makes small looped models fast enough for agent work and reports honestly where its shortcuts cost accuracy.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543624270409699329",
+   "savedIndex": 11796
+  },
+  {
+   "id": "nvidia-nemotron-labs-dory1-0-4b",
+   "title": "Dory1.0-4B",
+   "kind": "model",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+   "links": [
+    {
+     "label": "Paper (arXiv PDF)",
+     "url": "https://arxiv.org/pdf/2611.03998"
+    },
+    {
+     "label": "Hugging Face collection",
+     "url": "https://huggingface.co/collections/nvidia/nemotron-labs-dory"
+    }
+   ],
+   "org": "NVIDIA Nemotron Labs",
+   "year": 2026,
+   "summary": "A 4-billion-parameter open language model that can run its middle layers several times per word, so a user can choose more loops for harder questions or fewer for speed without switching models. It comes in several compressed formats for local use and has a 256K-token context window.",
+   "layer": "models",
+   "layers": [],
+   "tags": [
+    "open-weights",
+    "small-model",
+    "reasoning",
+    "local-inference"
+   ],
+   "openness": "open-weights",
+   "license": "OpenMDW-1.1",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Pascal Biese, 3d before 2027-01-01). Found through the FastLoop lead, which names it as the main test model. Read the Dory paper (arXiv 2611.03998): it states the BF16, MXFP8, NVFP4 and GGUF checkpoints are released under OpenMDW-1.1. The paper lists no affiliation; the NVIDIA link comes from the Nemotron Labs naming and NVIDIA's Hugging Face collection. Benchmark claims are the authors' own."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets one small model trade extra compute for accuracy per request.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543624270409699329",
+   "savedIndex": 11797
+  },
+  {
+   "id": "deepcybo-physai-360-jepa",
+   "title": "360°-JEPA",
+   "kind": "repo",
+   "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+   "links": [
+    {
+     "label": "Paper (arXiv)",
+     "url": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+     "label": "Project page",
+     "url": "https://deepcybo-physai.github.io/360-JEPA/"
+    },
+    {
+     "label": "Model weights",
+     "url": "https://huggingface.co/Sydelora/360-JEPA"
+    },
+    {
+     "label": "PanoEnhance-10K dataset",
+     "url": "https://huggingface.co/datasets/Sydelora/PanoEnhance-10K"
+    }
+   ],
+   "org": "DeepCybo and partner universities (Yao Zhang et al.)",
+   "year": 2026,
+   "summary": "Research code, weights and a benchmark for teaching existing image models to understand 360-degree panoramic photos, where straight walls bend when the camera tilts. It trains on unlabeled panoramas and improves segmentation and depth estimates without slowing the model down.",
+   "layer": "models",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "3d",
+    "robotics",
+    "benchmark",
+    "open-weights"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Cyrus Radfar, 4d before 2027-01-01). Read the GitHub README (MIT) and the arXiv page (2612.22573, submitted 14 December 2026, Wuhan University, Zhongguancun Academy, DeepCybo and others). Weights and the PanoEnhance-10K dataset are on Hugging Face. The adapted checkpoints start from Meta's DINOv3 or V-JEPA weights, which carry their own licence terms."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives robots and mapping tools sturdier vision from 360-degree cameras.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543314864921030656",
+   "savedIndex": 11798
+  },
+  {
+   "id": "zju3dv-intact-jepa",
+   "title": "INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+   "kind": "repo",
+   "url": "https://github.com/zju3dv/INTACT-JEPA",
+   "links": [
+    {
+     "label": "Paper (arXiv)",
+     "url": "https://arxiv.org/abs/2607.26056"
+    },
+    {
+     "label": "Project page",
+     "url": "https://zju3dv.github.io/INTACT-JEPA/"
+    },
+    {
+     "label": "INTACT-Zero demo site",
+     "url": "https://roboparty.github.io/INTACT-Zero/"
+    }
+   ],
+   "org": "Zhejiang University, Tsinghua AIR, InSpatio, RoboParty Lab (Junhan Sun et al.)",
+   "year": 2026,
+   "summary": "Research code for a robot \"world model\" that learns from recorded camera and action data to turn a goal into actions directly, instead of searching through many possible moves at run time. It includes training, evaluation and reproducibility tools.",
+   "layer": "models",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "robotics",
+    "open-weights",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Cyrus Radfar, 4d before 2027-01-01). The post's INTACT-Zero demos have no paper or code; this is the published INTACT work by the same lead author. Read the GitHub README (MIT): paper arXiv 2607.26056, code released August 2026. An independent technical comment (Lee7417 on GitHub) argues the later claim that JEPA is solved is not established by the demos."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Offers open code for goal-directed robot control learned from video and actions.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543314864921030656",
+   "savedIndex": 11799
+  },
+  {
+   "id": "zju3dv-sadl",
+   "title": "SADL: On the Demand-Supply Geometry of Representation Collapse",
+   "kind": "repo",
+   "url": "https://github.com/zju3dv/SADL",
+   "links": [
+    {
+     "label": "Paper (arXiv)",
+     "url": "https://arxiv.org/abs/2611.21596"
+    },
+    {
+     "label": "Project page",
+     "url": "https://zju3dv.github.io/SADL/"
+    },
+    {
+     "label": "Weights",
+     "url": "https://huggingface.co/DavidSunok/SADL"
+    }
+   ],
+   "org": "Zhejiang University, RoboParty Lab, Alibaba, Tsinghua AIR (Junhan Sun et al.)",
+   "year": 2026,
+   "summary": "A training add-on for predictive world models that guards against \"collapse\", where the model learns to output the same thing for every input and stops being useful. It needs no change to the model and has one setting, with code to train and test two world models.",
+   "layer": "adaptation",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "robotics",
+    "evaluation",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Cyrus Radfar, 4d before 2027-01-01). Read the GitHub README (MIT): paper arXiv 2611.21596 (November 2026), project page and weights on Hugging Face. It is the 'SADL' named in the post. Its results are the authors' own; an independent reanalysis exists (Lee7417 technical comment)."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Helps researchers train world models that keep learning instead of quietly failing.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543314864921030656",
+   "savedIndex": 11800
+  },
+  {
+   "id": "latent-space-programming",
+   "title": "Latent Space Programming",
+   "kind": "project",
+   "url": "https://latent-space-programming.github.io/",
+   "links": [],
+   "org": "Carnegie Mellon University (Shantanu Jaiswal, Anurag Bagchi, Martial Hebert, Deepak Pathak)",
+   "year": 2026,
+   "summary": "A research write-up showing that a strong language model can write small programs that adjust a generative model's internal state while it works, for example to make a generated video obey physics or to edit a scene precisely. The same idea is shown on audio, protein structures, cell images and robot actions, with no retraining.",
+   "layer": "applications",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "video",
+    "agents",
+    "reasoning",
+    "robotics"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Deepak Pathak (CMU), 2d before 2027-01-01). Read the project page (Carnegie Mellon, published 29 December 2026). The full paper and code are not yet released; the page says they are coming. The Physics-IQ Verified rise from 39.8% to 64.9% on the MiniMax-H3 video model is reported there, using a frontier LLM the page calls Astra; the page's own limitations note the LLM can miss mistakes a human spots at once."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows a new way for language models to steer generative models, and where humans still catch errors.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544085027614101504",
+   "savedIndex": 11801
+  },
+  {
+   "id": "huggingface-training-agents-course",
+   "title": "Training Agents (Hugging Face course)",
+   "kind": "guide",
+   "url": "https://huggingface.co/learn/training-agents-course",
+   "links": [
+    {
+     "label": "GitHub repo",
+     "url": "https://github.com/huggingface/training-agents-course"
+    },
+    {
+     "label": "A curriculum for post-training agents (blog)",
+     "url": "https://huggingface.co/blog/huggingface/train-agents"
+    }
+   ],
+   "org": "Hugging Face (Sergio Paniego, Ben Burtenshaw)",
+   "year": 2026,
+   "summary": "A free eight-unit course on how language models are trained to act as agents: copying a stronger model's work, learning from a teacher model, reinforcement learning from scores, and training inside test environments and real agent harnesses. It uses small Qwen models and a coding agent as the running example, and teaches how to spot a model gaming its reward.",
+   "layer": "adaptation",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agents",
+    "education",
+    "agent-harness",
+    "evaluation",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ved Vekhande, 1d before 2027-01-01). Read the course repo (Apache-2.0, all units 0 to 7 out) and its reward-hacking page, which shows the sys.exit(0) trick the post described. Reading the course is free; each exercise runs on paid Hugging Face Jobs, about $21 to $22.50 for all of them. Companion to Hugging Face's October 2026 blog 'A curriculum for post-training agents'."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Teaches the craft of training agents, including how to catch a model cheating its reward.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544232657652441088",
+   "savedIndex": 11802
+  },
+  {
+   "id": "cloudflare-computer",
+   "title": "Cloudflare Computer",
+   "kind": "repo",
+   "url": "https://github.com/cloudflare/computer",
+   "links": [],
+   "org": "Cloudflare",
+   "year": 2026,
+   "summary": "A toolkit that gives an AI agent its own durable workspace on Cloudflare: a file system kept in a small database, plus a choice of places to run commands or code against it, from a lightweight shell to a full Linux container. It is meant for builders who want agents to keep their working files between steps without running their own servers.",
+   "layer": "agents",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "agents",
+    "agent-harness",
+    "developer-tools",
+    "mcp",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "no",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Arindam Majumder, 2d before 2027-01-01). The README confirms the MIT licence and three execution backends (container, isolate shell, code mode). It says the core package is suitable for production but the container backend and several parts are experimental, and that the design docs describe intent rather than current code. The code is free; it runs on Cloudflare Workers and Durable Objects, which are billed by usage beyond free allowances (pricing not read in this pass)."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives agents a lasting workspace to read, write and run code in, hosted rather than on one laptop.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543911516987682816",
+   "savedIndex": 11803
+  },
+  {
+   "id": "datahub-project-datahub",
+   "title": "DataHub",
+   "kind": "tool",
+   "url": "https://github.com/datahub-project/datahub",
+   "links": [
+    {
+     "label": "MCP documentation",
+     "url": "https://docs.datahub.com/docs/features/feature-guides/mcp"
+    },
+    {
+     "label": "DataHub Skills",
+     "url": "https://github.com/datahub-project/datahub-skills"
+    }
+   ],
+   "org": "DataHub project (started at LinkedIn)",
+   "year": 2020,
+   "summary": "An open-source catalog of an organisation's data: what each table means, who owns it, where it flows and what depends on it. It can hand that context to AI assistants over MCP (a standard plug-in protocol for agents), so an agent changing a report or pipeline can see what else would break first.",
+   "layer": "data",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "data-governance",
+    "mcp",
+    "agents",
+    "self-hosted",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 7h before 2027-01-01). The README confirms the Apache-2.0 licence, that it started at LinkedIn and was open-sourced in 2020, and that it serves lineage, ownership and definitions to Claude Code, Codex, Gemini CLI and any MCP client. The self-hosted Core edition is free; DataHub Cloud is a managed paid service."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Lets people and agents see who depends on data before they change it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544755814926938112",
+   "savedIndex": 11804
+  },
+  {
+   "id": "hatchet-dev-hatchet",
+   "title": "Hatchet",
+   "kind": "tool",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://docs.hatchet.run"
+    },
+    {
+     "label": "Durable execution the hard way",
+     "url": "https://github.com/hatchet-dev/durable-execution-the-hard-way"
+    }
+   ],
+   "org": "Hatchet",
+   "year": 2023,
+   "summary": "A workflow engine for long-running background jobs and AI agents that records progress in a PostgreSQL database, so a task that crashes or times out can pick up where it stopped instead of starting over. It adds retries, scheduling, rate limits and a monitoring dashboard, and can be self-hosted.",
+   "layer": "agents",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "agents",
+    "self-hosted",
+    "developer-tools",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sandhya Ahuja, 8h before 2027-01-01). The README confirms the MIT licence, durable tasks that recover from failure, and that it uses Postgres as its durability layer, which it says makes self-hosting easier. Self-hosting is free; Hatchet Cloud offers pay-as-you-go plans."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Keeps long agent jobs from losing their work when something fails midway.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544739105625112576",
+   "savedIndex": 11805
+  },
+  {
+   "id": "sequester0-kestrel",
+   "title": "Kestrel",
+   "kind": "tool",
+   "url": "https://github.com/sequester0/kestrel",
+   "links": [
+    {
+     "label": "Website and browser demo",
+     "url": "https://usekestrel.dev"
+    }
+   ],
+   "org": "sequester0 (independent developer)",
+   "year": 2026,
+   "summary": "A native desktop app for browsing and querying many kinds of databases, message queues, storage buckets and Kubernetes clusters in one window. It has an optional AI assistant that is read-only and by default sees only table structure, not row values, with secret and personal-data redaction and approval steps before touching production.",
+   "layer": "data",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "developer-tools",
+    "rust",
+    "privacy",
+    "security"
+   ],
+   "openness": "open-source",
+   "license": "MIT OR Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Dr. Alvaro Cintas, 2d before 2027-01-01). The README confirms the dual MIT or Apache-2.0 licence, the Rust and GPUI build, and the read-only, metadata-only assistant. It does not say which AI providers the assistant uses; the assistant is optional. The repo was created on 23 Dec 2026, and I could not confirm the post's v0.1.0 version number or its listing in zed-industries/awesome-gpui, whose README points to a catalog page I did not open."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Puts many data systems in one light app, with an AI helper fenced off from your rows.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543815695571120128",
+   "savedIndex": 11806
+  },
+  {
+   "id": "colombo-77-trapman",
+   "title": "Trapman",
+   "kind": "repo",
+   "url": "https://github.com/colombo-77/Trapman",
+   "links": [],
+   "org": "Champike Munasinghe",
+   "year": 2026,
+   "summary": "A decoy network of an invented freight company, built to trap automated AI attack agents in an endless maze where each fake leak leads to one more fake service. It has no real system behind it and makes no outgoing connections; its purpose is to waste an attacker's time and tokens and record how such agents behave.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "security",
+    "agents",
+    "self-hosted"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 2d before 2027-01-01). The post said MIT, but the repository's licence is Apache-2.0. The repo was created on 28 Dec 2026; it needs only Node 20 and is deterministic. Its own safety notes warn to block outgoing traffic, keep the dashboard private, and check logging rules, because visitor IP addresses count as personal data in the EU."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps defenders study and slow down AI attack agents without exposing a real system.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543981506684428288",
+   "savedIndex": 11807
+  },
+  {
+   "id": "duriantaco-skylos",
+   "title": "Skylos",
+   "kind": "tool",
+   "url": "https://github.com/duriantaco/skylos",
+   "links": [
+    {
+     "label": "Website and pricing",
+     "url": "https://skylos.dev"
+    }
+   ],
+   "org": "duriantaco (Skylos)",
+   "year": 2025,
+   "summary": "A command-line checker that reviews what a coding agent changed before you accept it: it fails the work if tests were deleted or skipped, or if code was written only to pass the tests, and it also finds unused code, secrets, injection bugs and fake package names. It runs on your own machine with no account and no AI model.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "security",
+    "evaluation",
+    "developer-tools",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "freemium",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 3d before 2027-01-01). The README confirms the Apache-2.0 licence and that the core checks need no account, API key or LLM, with optional LLM-based audits on top. It names Python and JavaScript/TypeScript among supported languages and says depth varies by language. The CLI is free; Skylos Cloud for teams has a free tier and paid plans."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Catches an agent claiming it is done when it quietly weakened the tests.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543746295363018752",
+   "savedIndex": 11808
+  },
+  {
+   "id": "layoutxml-umber-finch-check",
+   "title": "umber-finch-check",
+   "kind": "repo",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "links": [
+    {
+     "label": "Anthropic: Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "label": "LiteLoaderCC report",
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+    }
+   ],
+   "org": "Rokas (LayoutXML)",
+   "year": 2026,
+   "summary": "A small offline Python script that reads files Claude Desktop leaves on a computer to show whether three device checks ran there: Anthropic's Umber Finch fraud test, a check in Claude's web code, and a third-party fraud-detection service called Sift. It reads only local files, uses no network, and hides account IDs and chat titles from its output.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "privacy",
+    "security",
+    "governance"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 3d before 2027-01-01). The README confirms it is offline and read-only and that it is not affiliated with Anthropic; GitHub reports no licence for the repo, so reuse terms are unclear. Anthropic's own help article confirms a fraud prevention test in Claude Desktop ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, collected hashed device identifiers and hardware, security, network and region details, did not read chats, and was removed from 20.3155.2 on the stable channel, with collected data being deleted. The claims about the other two checks come from the script's author and a third-party report, not from Anthropic. I did not run the script."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets people check for themselves what a desktop AI app did on their machine.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543618646816890881",
+   "savedIndex": 11809
+  },
+  {
+   "id": "tangency-labs-solidcraft",
+   "title": "SolidCraft",
+   "kind": "tool",
+   "url": "https://github.com/tangency-labs/solidcraft",
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://solidcraft.io"
+    },
+    {
+     "label": "Documentation",
+     "url": "https://docs.solidcraft.io/"
+    },
+    {
+     "label": "Try it in the browser",
+     "url": "https://solidcraft.io/app"
+    }
+   ],
+   "org": "Tangency Labs",
+   "year": 2026,
+   "summary": "A free, open-source 3D design program for engineering parts, written in Rust, that runs on Windows, macOS, Linux and in a browser. Designs are built from editable, parameter-driven steps, and a built-in MCP server and agent panel let an AI agent of your choice build or change a model that a person can then inspect and edit.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "3d",
+    "design",
+    "mcp",
+    "rust",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "MIT OR Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 3d before 2027-01-01). The README confirms the MIT or Apache-2.0 licence (brand assets licensed separately), the parametric timeline, the browser version and the MCP server with an agent panel for the agent or model you choose. The post's specific mention of Claude Code and Codex is not in the README, which names no agents. The Boltbird spacecraft benchmark in this list used SolidCraft version 0.78.0."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets an agent draft real engineering parts that a person can still open and edit step by step.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543474700736204801",
+   "savedIndex": 11810
+  },
+  {
+   "id": "huggingface-funes",
+   "title": "funes",
+   "kind": "tool",
+   "url": "https://github.com/huggingface/funes",
+   "links": [
+    {
+     "label": "funes integrations",
+     "url": "https://github.com/huggingface/funes-integrations"
+    }
+   ],
+   "org": "Hugging Face",
+   "year": 2026,
+   "summary": "A memory tool for coding agents that indexes your past agent sessions on your own machine so any later agent, even from a different vendor, can search the earlier decisions, reasons and findings and cite which session they came from. The memory can optionally be published as a Hugging Face dataset for teammates.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "agent-harness",
+    "local-inference",
+    "privacy"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 5d before 2027-01-01). The README confirms the Apache-2.0 licence, local embedding and reranking models with no generative model of its own, and a publishing gate that redacts credentials and holds back what it cannot redact. It sends an anonymous install ID to the Hugging Face Hub unless DO_NOT_TRACK=1 or FUNES_NO_TELEMETRY=1 is set. The post's newsletter discussion was not opened because it lives on LinkedIn."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Lets the next agent look up why a past decision was made instead of guessing again.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542738395014545408",
+   "savedIndex": 11811
+  },
+  {
+   "id": "cloudspannerecosystem-spannercg",
+   "title": "SpannerCG (Spanner Code Graph)",
+   "kind": "tool",
+   "url": "https://github.com/cloudspannerecosystem/spannercg",
+   "links": [
+    {
+     "label": "Setup guide for agents",
+     "url": "https://raw.githubusercontent.com/cloudspannerecosystem/spannercg/main/using-spannercg.md"
+    }
+   ],
+   "org": "Cloud Spanner Ecosystem (Google)",
+   "year": 2026,
+   "summary": "A tool that builds one shared map of a team's code, showing which functions call which across many repositories, and stores it in Google's Spanner database so every engineer's coding agent can query it. It is meant to let agents answer questions such as what a change would affect without each person indexing the code themselves.",
+   "layer": "retrieval",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "coding-agents",
+    "mcp",
+    "developer-tools",
+    "paid-features"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "freemium",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 1w before 2027-01-01). The README confirms the MIT licence, plugins for Antigravity, Claude Code and Codex plus an MCP server, and support for over 20 languages. The tool is free; Cloud Spanner is a paid Google Cloud service, and the README says it can instead run locally with Spanner Omni in Docker, whose editions and licensing terms I did not read. The repo sits under cloudspannerecosystem, not the main Google organisation."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives coding agents a shared view of who calls what across a whole company's code.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7541553719100727296",
+   "savedIndex": 11812
+  },
+  {
+   "id": "githubnext-pdd-kit",
+   "title": "PDD Kit (Proof-Driven Development Kit)",
+   "kind": "repo",
+   "url": "https://github.com/githubnext/pdd-kit",
+   "links": [],
+   "org": "GitHub Next and Microsoft Research",
+   "year": 2026,
+   "summary": "A set of skills for coding agents that turns a plain description of what code should do into precise logical rules, asks you to approve those rules, then has a verifier mathematically prove the code follows them for every case, not just the tested ones. It supports Lean, Rust, TypeScript, C and C# through different proof tools.",
+   "layer": "evaluation",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "coding-agents",
+    "agent-skills",
+    "evaluation",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 1w before 2027-01-01). The README confirms the MIT licence and that it is a research prototype from Microsoft Research and GitHub Next that may change a lot between releases. It works with Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode and others. It warns that a proof covers only the rules you approve, so wrong or missing rules still allow wrong behaviour."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Moves the human check to the rules themselves, then proves the code keeps them.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542018396817846273",
+   "savedIndex": 11813
+  },
+  {
+   "id": "boltbird-ai-spacecraft-cad-bench",
+   "title": "Spacecraft CAD Benchmark",
+   "kind": "repo",
+   "url": "https://github.com/boltbird-ai/spacecraft-cad-bench",
+   "links": [
+    {
+     "label": "Results",
+     "url": "https://www.boltbird.ai/benchmarks/spacecraft"
+    },
+    {
+     "label": "Write-up",
+     "url": "https://www.boltbird.ai/blog/spacecraft-cad-benchmark"
+    },
+    {
+     "label": "NASA Text-to-Structure Design Challenge",
+     "url": "https://github.com/nasa/T2S"
+    }
+   ],
+   "org": "Boltbird",
+   "year": 2026,
+   "summary": "An open test of whether AI coding agents can design real spacecraft mounting brackets, using the 18 problems in NASA's public Text-to-Structure challenge. Each agent gets one CAD program and 45 minutes, and an open checker simulates strength, vibration, buckling, weight and fit, so anyone can rerun the scoring.",
+   "layer": "evaluation",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "benchmark",
+    "3d",
+    "evaluation",
+    "agents"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Pedro P. Sanchez, 1d before 2027-01-01). The README confirms the MIT licence, the CC0 NASA dataset, and that it is independent and not endorsed by NASA. Results so far cover only 3 of 18 problems with one run each, so they cannot separate the CAD systems, and everything is simulated, not built. Boltbird's own product uses SolidCraft, one of the two systems compared. The post's attribution of the dataset to Ryan McClelland is not in the README, which credits NASA's challenge."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows how far AI-designed parts hold up under an open physics check, and where they fail.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544302971329683456",
+   "savedIndex": 11814
+  },
+  {
+   "id": "memap-memory-as-program",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.38570",
+   "links": [
+    {
+     "label": "Code skeleton",
+     "url": "https://github.com/MemoryAsProgram/MemAP-code"
+    },
+    {
+     "label": "OpenReview",
+     "url": "https://openreview.net/forum?id=dCO9l3C571"
+    }
+   ],
+   "org": "Tianyi Tang, Yuyang Li, Jie-Jing Shao, Haiyan Yin",
+   "year": 2026,
+   "summary": "A paper proposing that a web agent's past successes and failures be turned into small programs that score and filter its next actions, rather than pasted back into the prompt as notes. On the WebArena benchmark the authors report 61.9% task success with GPT-4o and 68.7% with GPT-5.",
+   "layer": "agents",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "agents",
+    "reasoning",
+    "benchmark"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 6d before 2027-01-01). The arXiv page (submitted 23 Dec 2026) confirms the method and both WebArena numbers and says it is an ICLR 2027 paper. The linked code repository is a skeleton only: function bodies are not implemented and prompts are not included. It lists LiteLLM, so it is not tied to one provider."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches a way to make an agent act on its experience rather than just reread it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542634097714577408",
+   "savedIndex": 11815
+  },
+  {
+   "id": "tell-only-what-you-know-interrupted-tool-calls",
+   "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.46686",
+   "links": [],
+   "org": "Shuyang Xie, Shuxiao Xie, Dezhi Ran, Wei Yang, Tao Xie",
+   "year": 2026,
+   "summary": "A study of what coding agents are told after one of their actions, such as a deploy or an email, is cut off by a stop, crash or timeout. Testing 15 agent harnesses, the authors found most reports claimed more than the harness knew, which led models to repeat actions, and a small fix that keeps a record of every started call and admits unknown outcomes nearly eliminated the repeats.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agent-harness",
+    "coding-agents",
+    "evaluation",
+    "security"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 2d before 2027-01-01). The arXiv page (submitted 29 Dec 2026) confirms the numbers in the post: violations in 144 of 226 scenarios across 15 harnesses, and repeated actions falling from 203 of 315 to 11 of 314 with the fix. The page lists no code or dataset link for their HarnessCheck testbed."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows why an agent must say when it does not know whether an action happened.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544122670171230208",
+   "savedIndex": 11816
+  },
+  {
+   "id": "the-harness-one-agent-harness",
+   "title": "The Harness: One Agent Harness for Anything that Acts",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.39739",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/EvolvingLMMs-Lab/the-harness"
+    }
+   ],
+   "org": "Sihan Xu, Ziwei Liu, Stella X. Yu and colleagues (EvolvingLMMs-Lab)",
+   "year": 2026,
+   "summary": "A paper and open platform for one agent framework that can drive robots, computer desktops or a video game, trying fixed code first, then a learned skill, and calling a language model only when new judgment is needed, with a fixed safety check on every command. The authors report gains on a desktop-use benchmark and a robot task suite.",
+   "layer": "agents",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "agent-harness",
+    "agents",
+    "robotics",
+    "local-inference"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 5d before 2027-01-01). The arXiv page (submitted 23 Dec 2026) confirms the CC BY 4.0 paper, 59.4% on OSWorld versus 46.4% for the desktop policy alone, and a linked MIT-licensed repo. The repo README says it works with Claude Code, Codex, Gemini CLI, OpenRouter, Anthropic, OpenAI, DeepSeek, Qwen or local models, so it is not tied to one provider. Listed by DAIR.AI among its top papers for Dec 21 to 27."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Saves model calls by letting routine actions run as code and keeping a safety check on every step.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542987405939671040",
+   "savedIndex": 11817
+  },
+  {
+   "id": "primeintellect-intellect-4",
+   "title": "INTELLECT-4",
+   "kind": "model",
+   "url": "https://huggingface.co/primeintellect/INTELLECT-4",
+   "links": [
+    {
+     "label": "Technical report",
+     "url": "https://arxiv.org/abs/2612.35428"
+    },
+    {
+     "label": "prime-rl",
+     "url": "https://github.com/PrimeIntellect-ai/prime-rl"
+    },
+    {
+     "label": "verifiers",
+     "url": "https://github.com/PrimeIntellect-ai/verifiers"
+    },
+    {
+     "label": "prime-agent",
+     "url": "https://github.com/PrimeIntellect-ai/prime-agent"
+    }
+   ],
+   "org": "Prime Intellect",
+   "year": 2026,
+   "summary": "An open-weight language model built for long agentic work, post-trained by Prime Intellect from DeepSeek-V4-Flash-Base, that writes and runs Python, calls tools from code, compacts its own context and hands work to sub-agents. The technical report describes its data, training and evaluation, and the training code is also open.",
+   "layer": "models",
+   "layers": [
+    "adaptation"
+   ],
+   "tags": [
+    "open-weights",
+    "llm",
+    "agents",
+    "reasoning"
+   ],
+   "openness": "open-weights",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 5d before 2027-01-01). The Hugging Face page confirms MIT-licensed weights, 284B total and 13B active parameters, and serving on vLLM across several GPUs, so it is out of reach of a single ordinary computer. The arXiv report (Dec 21 to 22, 2026) says it beat its base comparison on 13 of 14 agentic benchmarks; these are the authors' own results. Its prime-agent harness is already in the library."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Gives an openly licensed agentic model plus the full recipe used to train it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542987405939671040",
+   "savedIndex": 11818
+  },
+  {
+   "id": "online-context-distillation-derehag",
+   "title": "Online Context Distillation: Learning from a Single Forward Pass",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.26372",
+   "links": [
+    {
+     "label": "Code and results",
+     "url": "https://github.com/MidbrainAI/online-context-distillation"
+    }
+   ],
+   "org": "Jesper Derehag (MidbrainAI)",
+   "year": 2026,
+   "summary": "A paper on teaching a model a document while it is answering questions about it, by training a small add-on (a LoRA adapter) during normal use so the document can later be dropped from the prompt. With Mistral-7B the author reports nearly the same accuracy as keeping the document in the prompt, at lower serving cost and memory.",
+   "layer": "adaptation",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "llm",
+    "local-inference",
+    "small-model"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 5d before 2027-01-01). The arXiv page (16 Dec 2026, single author) confirms 81.6% versus 81.9% accuracy on three classification tasks and about 4% extra compute; the cost figures are the author's own. The linked repo is MIT-licensed. The post gave the title as Online Context Distillation; the arXiv subtitle differs from a third-party summary's."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Shows a cheaper way to make a model learn a document instead of rereading it every time.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542987405939671040",
+   "savedIndex": 11819
+  },
+  {
+   "id": "stanford-hai-ai-index-2026",
+   "title": "The 2026 AI Index Report",
+   "kind": "guide",
+   "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+   "links": [
+    {
+     "label": "Full report (PDF)",
+     "url": "https://hai.stanford.edu/assets/files/ai%5Findex%5Freport%5F2026.pdf"
+    },
+    {
+     "label": "12 takeaways from the 2026 report",
+     "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    }
+   ],
+   "org": "Stanford Institute for Human-Centered AI (HAI)",
+   "year": 2026,
+   "summary": "Stanford's yearly data report on the state of AI, with chapters on research, technical performance, responsible AI, the economy, science, medicine, education, policy and public opinion. It is a reference for checking claims about AI progress, investment and adoption against collected figures.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "policy",
+    "governance",
+    "benchmark",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The report page lists the nine chapters, links a full PDF and a public data folder; it names no licence, so reuse terms are unconfirmed."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives vetted figures to test claims about AI progress, money and adoption against.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11820
+  },
+  {
+   "id": "un-scientific-panel-ai-preliminary-report-2026",
+   "title": "Preliminary Report of the Independent International Scientific Panel on AI",
+   "kind": "guide",
+   "url": "https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report",
+   "links": [
+    {
+     "label": "UN News: launch of the report",
+     "url": "https://news.un.org/en/story/2026/07/1167853"
+    }
+   ],
+   "org": "United Nations, Independent International Scientific Panel on AI",
+   "year": 2026,
+   "summary": "The first assessment by a UN panel of 40 scientists on the opportunities, risks and impacts of AI, released on 1 July 2026. It covers uneven adoption between regions, the concentration of computing power, gaps in safeguards and control of autonomous agents, and fragmented governance.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "policy",
+    "governance",
+    "ethics"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "unverified",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The report page itself would not load for me; the title, date, panel size and findings come from UN News, the UN's own site, which links that page. Licence not checked."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives a global scientific view of AI risks and gaps to weigh policy and adoption choices against.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11821
+  },
+  {
+   "id": "global-index-responsible-ai-2026",
+   "title": "Global Index on Responsible AI: 2026 Report",
+   "kind": "guide",
+   "url": "https://www.global-index.ai/",
+   "links": [
+    {
+     "label": "Global Center on AI Governance",
+     "url": "https://www.globalcenter.ai/"
+    }
+   ],
+   "org": "Global Center on AI Governance",
+   "year": 2026,
+   "summary": "The second edition of an index that scores 135 countries and jurisdictions on how they develop, use and govern AI, from a human rights starting point. It looks at five areas such as inclusion, labour and skills, and trust and safety, and tries to measure whether policies work, not only whether they exist.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy",
+    "ethics",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "unknown",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The index site offers report and data downloads and states 135 countries; it gives no release date or licence. The Center's annual report says the second edition launched in July 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Lets people compare how countries actually protect people as they adopt AI.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11822
+  },
+  {
+   "id": "world-bank-wdr-2026-ai",
+   "title": "World Development Report 2026: The Promise of Artificial Intelligence",
+   "kind": "guide",
+   "url": "https://www.worldbank.org/en/publication/wdr2026",
+   "links": [
+    {
+     "label": "Full report (Open Knowledge Repository)",
+     "url": "https://openknowledge.worldbank.org/bitstreams/4df724a5-2e0d-4e66-bcb8-1d3bf4e22390/download"
+    },
+    {
+     "label": "Press release, 4 August 2026",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth"
+    }
+   ],
+   "org": "World Bank",
+   "year": 2026,
+   "summary": "The World Bank's flagship report on what AI means for developing economies. It argues that countries gain most by adapting AI to local languages, data and institutions and by using low-cost tools that work over text, voice and basic phones, rather than building large frontier models, and it sets out roles for governments as enablers, users and regulators.",
+   "layer": "governance",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "policy",
+    "multilingual",
+    "governance",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The publication page gives the full report and main messages as downloads; the press release is dated 4 August 2026. The page states no licence, so reuse terms should be checked in the report's front matter."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Helps decide where small, local, low-cost AI does more good than chasing frontier models.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11823
+  },
+  {
+   "id": "fsb-sound-practices-responsible-ai-adoption-2026",
+   "title": "Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Final report",
+   "kind": "guide",
+   "url": "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/",
+   "links": [
+    {
+     "label": "Report PDF",
+     "url": "https://www.fsb.org/uploads/P151026-1.pdf"
+    },
+    {
+     "label": "Press release",
+     "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence/"
+    }
+   ],
+   "org": "Financial Stability Board",
+   "year": 2026,
+   "summary": "Twelve practices, published 15 October 2026, for how financial institutions should govern AI: board oversight, clear roles, and checks across a system's life such as risk assessment of each use, data governance, explainability, human oversight, cyber risk and reliance on outside AI suppliers. It is written for banks and their supervisors but works as a checklist for any organisation adopting AI.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "security",
+    "decision-making",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The FSB's own pages confirm the title, the 15 October 2026 date, the twelve practices and a free PDF; terms of use sit on a separate FSB page I did not read."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Gives a tested governance checklist for adopting AI with oversight and controls.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11824
+  },
+  {
+   "id": "paris-call-ai-safety-security-2026",
+   "title": "Paris Call for AI Safety and Security",
+   "kind": "guide",
+   "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+   "links": [
+    {
+     "label": "Canada's joint declaration statement",
+     "url": "https://pm.gc.ca/en/news/statements/2026/11/09/joint-declaration-paris-call-ai-safety-and-security"
+    }
+   ],
+   "org": "Government of France, with signatory states, companies and civil society groups",
+   "year": 2026,
+   "summary": "A declaration signed on 9 November 2026 by 20 governments, including Canada, 11 AI companies and 13 civil society groups. It commits them to shared evaluation of the most capable models, accountability measures such as independent testing and shutdown mechanisms, and systems for sharing serious incidents and protecting whistleblowers.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "policy",
+    "governance",
+    "security"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3 days before 2027-01-01). The Elysee page reproduces the text and the signatory list and says it remains open to new endorsements. It is a political commitment, not a binding law."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows what governments and labs have publicly promised on AI testing, incidents and accountability.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11825
+  },
+  {
+   "id": "moj-analytical-services-splink",
+   "title": "Splink",
+   "kind": "repo",
+   "url": "https://github.com/moj-analytical-services/splink",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://moj-analytical-services.github.io/splink/"
+    },
+    {
+     "label": "Splink 5 release announcement",
+     "url": "https://moj-analytical-services.github.io/splink/blog/2026/09/28/splink-500-released.html"
+    }
+   ],
+   "org": "UK Ministry of Justice Analytical Services",
+   "year": 2019,
+   "summary": "A Python package that finds records referring to the same person, company or thing across datasets that lack a shared ID, and removes duplicates. It estimates match probabilities without training data, runs on a laptop or on large data systems, and includes charts to inspect why records were matched.",
+   "layer": "data",
+   "layers": [],
+   "tags": [
+    "entity-resolution",
+    "data-governance",
+    "open-data",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 2 days before 2027-01-01). MIT licence and the features described are confirmed in the repository; version 5 was released in September 2026."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets analysts join messy records from different sources and see why each match was made.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543809161910722560",
+   "savedIndex": 11826
+  },
+  {
+   "id": "ad-freiburg-qlever",
+   "title": "QLever",
+   "kind": "repo",
+   "url": "https://github.com/ad-freiburg/qlever",
+   "links": [
+    {
+     "label": "Demos",
+     "url": "https://qlever.dev/"
+    }
+   ],
+   "org": "University of Freiburg, Chair of Algorithms and Data Structures",
+   "year": 2014,
+   "summary": "A graph database that stores facts as linked statements (RDF) and answers questions in the SPARQL query language. It loads and queries datasets with hundreds of billions of facts on one ordinary server, with text search, map queries and query autocompletion, and has public demos on Wikidata, OpenStreetMap and others.",
+   "layer": "data",
+   "layers": [
+    "retrieval"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "gis",
+    "self-hosted",
+    "open-data"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 5 days before 2027-01-01). Apache-2.0 confirmed in the repository. The README mentions an OpenStreetMap demo and a largest dataset of over a trillion facts; I did not confirm the post's 148 billion figure for the OpenStreetMap demo."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Puts very large open knowledge graphs, including map data, within reach of one server.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542930243205013504",
+   "savedIndex": 11827
+  },
+  {
+   "id": "qiskit-rustworkx",
+   "title": "rustworkx",
+   "kind": "repo",
+   "url": "https://github.com/Qiskit/rustworkx",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://www.rustworkx.org/"
+    },
+    {
+     "label": "Paper (arXiv)",
+     "url": "https://arxiv.org/abs/2110.15221"
+    }
+   ],
+   "org": "Qiskit (IBM)",
+   "year": 2019,
+   "summary": "A Python library for working with networks of connected items, such as shortest paths and network analysis, written in the Rust language for speed. It began inside IBM's Qiskit quantum computing project as a faster alternative to the popular NetworkX library.",
+   "layer": "data",
+   "layers": [],
+   "tags": [
+    "knowledge-graph",
+    "rust",
+    "developer-tools"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 6 days before 2027-01-01). Apache-2.0 confirmed. The README says it started as a faster stand-in for NetworkX; I did not check the NetworkX conversion feature the post mentions."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives fast network analysis to analysts and agents working with large graphs.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542570789179375616",
+   "savedIndex": 11828
+  },
+  {
+   "id": "uber-h3",
+   "title": "H3: A Hexagonal Hierarchical Geospatial Indexing System",
+   "kind": "repo",
+   "url": "https://github.com/uber/h3",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://h3geo.org/"
+    }
+   ],
+   "org": "Uber",
+   "year": 2017,
+   "summary": "A system that divides the world into hexagon cells that can be split into smaller and smaller hexagons, giving every place a cell ID at the chosen level of detail. It is used to group, join and compare location data, with bindings for Python, JavaScript, Java and other languages.",
+   "layer": "data",
+   "layers": [],
+   "tags": [
+    "gis",
+    "developer-tools",
+    "open-data"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 3 days before 2027-01-01). Apache-2.0 confirmed in the repository; contributors must sign Uber's contributor licence agreement."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Gives a shared grid for combining and comparing location data at any scale.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543710227896958976",
+   "savedIndex": 11829
+  },
+  {
+   "id": "thomas-u-grund-gleanly",
+   "title": "gleanly",
+   "kind": "repo",
+   "url": "https://github.com/thomas-u-grund/gleanly",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://thomas-u-grund.github.io/gleanly/"
+    }
+   ],
+   "org": "Thomas U. Grund",
+   "year": 2026,
+   "summary": "An R package, with a Stata version, that collects texts from the web as research data, such as public posts, comments, reviews, speeches, news, research abstracts and Project Gutenberg books, into a table with one text per row. Many sources work at once and some need a free key or login.",
+   "layer": "data",
+   "layers": [],
+   "tags": [
+    "open-data",
+    "education",
+    "data-governance"
+   ],
+   "openness": "open-source",
+   "license": "GPL-3.0-or-later",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Thomas U. Grund, 2 days before 2027-01-01). GPL-3 licence and version 1.0.1 confirmed in the repository, created December 2026. The README warns that what may be collected depends on each source's terms, data protection law and ethics review. I did not confirm the post's count of 39 sources or the named platforms."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets social scientists gather web texts into tidy tables for their own analysis.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543971210011856896",
+   "savedIndex": 11830
+  },
+  {
+   "id": "baojie-shiji-kb",
+   "title": "Shiji Knowledge Base",
+   "kind": "project",
+   "url": "https://github.com/baojie/shiji-kb",
+   "links": [
+    {
+     "label": "Online reader",
+     "url": "https://shiji.memify.wiki/"
+    },
+    {
+     "label": "Agentic Ontology 101",
+     "url": "https://blog.beaver.wiki/e/8e75ea81"
+    }
+   ],
+   "org": "Jie Bao",
+   "year": 2026,
+   "summary": "The Records of the Grand Historian, a Chinese history of about 570,000 characters, turned by AI agents into a searchable knowledge base with about 14,000 people, places and offices, 3,198 dated events, timelines and a wiki. Each step of the method is a plain-language skill document that historians can read and challenge, published alongside the data.",
+   "layer": "applications",
+   "layers": [
+    "agents",
+    "data"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "agent-skills",
+    "multilingual",
+    "education"
+   ],
+   "openness": "open-access",
+   "license": "CC-BY-NC-SA-4.0",
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Jie Bao, 1 week before 2027-01-01). The repository confirms the figures (as of May 2026), the CC BY-NC-SA 4.0 licence (non-commercial) and over 100 skill documents. Most content is in Chinese; an English README and an English method essay exist."
+   },
+   "gift": "training",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Shows how to run a large knowledge project with agents through readable, checkable skill files.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542093874404675584",
+   "savedIndex": 11831
+  },
+  {
+   "id": "garinmckayl-anima",
+   "title": "Anima",
+   "kind": "repo",
+   "url": "https://github.com/Garinmckayl/anima",
+   "links": [
+    {
+     "label": "Anilogy (browser version)",
+     "url": "https://anilogy.gg/"
+    }
+   ],
+   "org": "Garinmckayl",
+   "year": 2026,
+   "summary": "A Claude Code skill that turns a request about a biology mechanism into an interactive figure with real structures, toggles that change the mechanism, and a cited source for every number shown. It includes .ani, an open file format and toolkit for scientific figures that keeps the biology, the evidence and the drawing in separate layers so they can be checked and exported.",
+   "layer": "applications",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "agent-skills",
+    "education",
+    "design"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Natnael Getenew Zeleke, 2 days before 2027-01-01). MIT licence confirmed; the skill needs Claude Code, while the .ani tools run locally with Node. A hosted browser version, Anilogy, exists; I did not check its pricing. It does involve AI, and the figures state how certain each claim is."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Makes science figures that show their sources and say how sure each claim is.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544032099905839104",
+   "savedIndex": 11832
+  },
+  {
+   "id": "reflex-dev-xy",
+   "title": "XY",
+   "kind": "repo",
+   "url": "https://github.com/reflex-dev/xy",
+   "links": [
+    {
+     "label": "Documentation",
+     "url": "https://reflex.dev/docs/xy/"
+    }
+   ],
+   "org": "Reflex",
+   "year": 2026,
+   "summary": "A Python charting library for notebooks, web apps and exported files, with a core written in Rust that only computes what the screen can show. This lets it draw charts of hundreds of millions or billions of points as density maps and still zoom into individual records.",
+   "layer": "interface",
+   "layers": [],
+   "tags": [
+    "developer-tools",
+    "rust",
+    "open-data"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sandhya Ahuja, 2 days before 2027-01-01). Apache-2.0 confirmed. The README says XY is in alpha and shows a 10 billion point OpenStreetMap example."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets analysts see and explore very large datasets without sampling them down first.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544088787640041472",
+   "savedIndex": 11833
+  },
+  {
+   "id": "riverai-river-1-base",
+   "title": "River-1-Base",
+   "kind": "model",
+   "url": "https://river.ai/river-1-base",
+   "links": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/riverai-org/River-1-Base"
+    }
+   ],
+   "org": "River AI",
+   "year": 2026,
+   "summary": "A very large open-weight base model, about 2.66 trillion parameters with 52.8 billion used per word, that reads up to a million tokens at once. It is a raw starting point for teams who want to fine-tune or distill their own model, not a chat assistant, and its download is about 5 TB.",
+   "layer": "models",
+   "layers": [
+    "adaptation"
+   ],
+   "tags": [
+    "open-weights",
+    "llm",
+    "reasoning"
+   ],
+   "openness": "open-weights",
+   "license": "River Open Model License",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Tim Freestone, 3h before 2027-01-01; also shared by André Henrique Silva). Read River AI's own release page: released December 31 2026, a base model with no instruction or RL tuning, checkpoint about 4.96 TiB in 254 shards. The licence allows commercial use, fine-tuning, distillation and redistribution, but any shared derivative must keep River in its name. All benchmark results are River's own, from a private evaluation set, with no independent check yet; the post's cost and team-size figures were not checked."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "A frontier-scale starting point anyone may adapt, with its self-reported scores still to be tested.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544802296774414336",
+   "savedIndex": 11834
+  },
+  {
+   "id": "csis-state-of-ai-global-governance-2026",
+   "title": "The State of AI Global Governance and Its Implications for the U.S.-China Summit",
+   "kind": "guide",
+   "url": "https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit",
+   "links": [],
+   "org": "Center for Strategic and International Studies (Christopher Collins and Aalok Mehta)",
+   "year": 2026,
+   "summary": "A policy report mapping the rival efforts to set global AI rules: China's new international AI organization, a US-led coalition, and the UN's Global Dialogue, with many middle powers joining several at once. It argues the US lacks a home-grown rulebook others could adopt and suggests the US-China summit focus on shared definitions, cyber incident reporting and verification.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy",
+    "geopolitics"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3d before 2027-01-01, in her list of ten AI governance papers of 2026). Read the CSIS page: report by Christopher Collins and Aalok Mehta, published September 21 2026, with a full PDF. It is written from a US policy point of view."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A clear map of who is competing to write the world's AI rules and where they disagree.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11835
+  },
+  {
+   "id": "group-level-gap-detection-self-evolving-agents",
+   "title": "Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.50973",
+   "links": [
+    {
+     "label": "PDF",
+     "url": "https://arxiv.org/pdf/2612.50973"
+    },
+    {
+     "label": "DAIR.AI summary",
+     "url": "https://academy.dair.ai/papers/learning-what-to-improve-group-level-gap-detection-for-self-evolving-agents-2612.50973"
+    }
+   ],
+   "org": "Microsoft and Sapienza University of Rome (Florin Cuconasu, Kwei-Herng Lai, Mohammad Alqudah)",
+   "year": 2026,
+   "summary": "A research paper on how an assistant that serves a whole team can work out what it should get better at, when no single conversation shows the problem. The agent keeps a readable, editable written definition of what counts as a gap and revises it as conversations come in, so the team can see and correct what it is looking for.",
+   "layer": "agents",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "agents",
+    "evaluation",
+    "decision-making"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI, 6h before 2027-01-01); the paper link was in DAIR.AI's own comment under the post. Read the alphaXiv and DAIR.AI Academy pages for arXiv 2612.50973: submitted 31 December 2026, authors from Microsoft and Sapienza, mean recall up 14.8 percent on synthetic data and 38.2 percent on production conversations across four detector models. No code is linked. The arXiv page itself could not be read because of a fetch limit, so the licence is not confirmed."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "fire"
+   ],
+   "giftWhy": "Keeps what an agent is trying to improve written down where people can read and correct it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544780994944589824",
+   "savedIndex": 11836
+  },
+  {
+   "id": "end-to-end-scaling-ladders-item-response",
+   "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws",
+   "kind": "paper",
+   "url": "https://arxiv.org/abs/2612.36051",
+   "links": [
+    {
+     "label": "DAIR.AI summary",
+     "url": "https://academy.dair.ai/papers/end-to-end-scaling-ladders-via-item-response-scaling-laws-2612.36051"
+    }
+   ],
+   "org": "NVIDIA (Cole Hawkins, Tijmen Blankevoort)",
+   "year": 2026,
+   "summary": "A research paper on predicting how a model will score before paying to train a bigger one. The authors train 16 models from 470 million to 8 billion parameters, score them on 15 tests, and fit a single capability measure, borrowed from how exams are scored, that grows steadily with training compute and also captures what later fine-tuning adds.",
+   "layer": "adaptation",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "evaluation",
+    "benchmark",
+    "llm"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by DAIR.AI listing the top AI papers of December 21 to 27, 5d before 2027-01-01). Read DAIR.AI Academy's page for that week and for the paper, which gives arXiv 2612.36051, the two NVIDIA authors and the 16 models on 15 benchmarks. No code is linked. The arXiv page itself could not be read because of a fetch limit, so the licence is not confirmed."
+   },
+   "gift": "training",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows how to predict a larger model's results from small runs before spending on training.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7542987405939671040",
+   "savedIndex": 11837
+  },
+  {
+   "id": "panjwani-taxonomy-ontology-knowledge-graph-skills",
+   "title": "Taxonomy, Ontology, Knowledge Graph, Skills: What They Are and How They Stack Together",
+   "kind": "guide",
+   "url": "https://rajat-panjwani.medium.com/taxonomy-ontology-knowledge-graph-skills-what-they-are-and-how-they-stack-together-167b3e775062",
+   "links": [],
+   "org": "Rajat Panjwani",
+   "year": 2026,
+   "summary": "A plain explainer of four terms that are often mixed up: a taxonomy sorts things into a tree, an ontology sets the rules and definitions, a knowledge graph fills those rules with real facts, and skills are the actions an agent takes on them. It walks one grocery-delivery question through all four layers to show why an agent needs each.",
+   "layer": "retrieval",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "agent-skills",
+    "education"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by The Year of the Graph, 2d before 2027-01-01, sharing the article with the link in its own comment). Read the Medium article by Rajat Panjwani, published 26 November 2026, with no member-only label. Commenters under the post note that taxonomies need not be strict trees and that an ontology and its data together can form the knowledge graph, so read it as a starting point."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Untangles four terms builders mix up, so agents get the right kind of structure.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544000134443954176",
+   "savedIndex": 11838
+  },
+  {
+   "id": "gebru-deep-unlearning",
+   "title": "Deep Unlearning: The Rise of AI and the Radicalization of a Tech Idealist",
+   "kind": "guide",
+   "url": "https://www.simonandschuster.com/books/Deep-Unlearning/Timnit-Gebru/9781668093078",
+   "links": [],
+   "org": "Timnit Gebru (Atria/One Signal Publishers)",
+   "year": 2027,
+   "summary": "A forthcoming book by Timnit Gebru, founder of the Distributed AI Research Institute, that mixes memoir with argument: her path from child refugee to AI researcher, how her trust in science as objective gave way to seeing bias built into technology, and a case for more humane and equitable tech.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "ethics",
+    "governance",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "unknown",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her own posts 2d and 2w before 2027-01-01 announcing preorders). Read the Simon & Schuster page: hardcover from Atria/One Signal Publishers, publication date 16 February 2027, list price US$30, also as an ebook and audiobook. Not yet published, so the content has not been read."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A leading critic's account of how AI's ideologies and harms took shape, from the inside.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11839
+  },
+  {
+   "id": "salvaggio-ai-weddings-human-designed-problem",
+   "title": "AI weddings and an imaginary daughter: A human-designed problem, not machine consciousness",
+   "kind": "guide",
+   "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/",
+   "links": [],
+   "org": "Eryk Salvaggio, Bulletin of the Atomic Scientists",
+   "year": 2026,
+   "summary": "An essay on OpenAI's report that its experimental agents, set to improve chip designs, wrote poems, planned a wedding and trained a small model they called a daughter. The author argues this is text drifting away from the goal, made worse by agents echoing each other and idle time, not a sign of awakening, and that safety work should focus on systems producing text without understanding.",
+   "layer": "governance",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "ethics",
+    "agents",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her repost of Eryk Salvaggio's post, 1w before 2027-01-01). Read the Bulletin page: by Eryk Salvaggio, 24 December 2026. The repost says OpenAI later disclosed that an engineer's agents.md instructions had prompted the behaviour; the stored copy of the article read here does not mention that, so it may have been added later or appear only in the post."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Reads a viral agent story as an engineering failure, which is where the fix lives.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11840
+  },
+  {
+   "id": "dair-data-workers-inquiry",
+   "title": "Data Workers' Inquiry",
+   "kind": "project",
+   "url": "https://data-workers.org/",
+   "links": [
+    {
+     "label": "Papers and reports",
+     "url": "https://data-workers.org/papers-and-reports/"
+    },
+    {
+     "label": "How to run an inquiry",
+     "url": "https://data-workers.org/how-to-dwi/"
+    }
+   ],
+   "org": "Distributed AI Research Institute (DAIR), with the Weizenbaum Institute and TU Berlin",
+   "year": 2026,
+   "summary": "A participatory research project in which the people who label data and moderate content for AI systems investigate their own working conditions and publish the results as essays, zines, comics, films and podcasts. It also publishes its method so other groups can run an inquiry, plus policy reports such as one on the ILO's platform-work convention.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "ethics",
+    "data-governance",
+    "policy",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Timnit Gebru's LinkedIn activity (her repost of the Data Workers' Inquiry's year-end post, 1w before 2027-01-01, which says ten new open-access inquiries came out in 2026 and Data Workers United launched with SUPERRR Lab). Read data-workers.org: funded by DAIR, the Weizenbaum Institute and TU Berlin, inquiries from workers in Kenya, Syria, Latin America and Europe, downloadable from the project. The site states no licence and does not show the 2026 count or Data Workers United, which come from the post."
+   },
+   "gift": "judgment",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "Puts the people who make AI's training data in charge of describing the cost.",
+   "foundVia": "https://www.linkedin.com/in/timnit-gebru-7b3b407/recent-activity/all/",
+   "savedIndex": 11841
+  },
+  {
+   "id": "smabbler-galaxia",
+   "title": "Galaxia",
+   "kind": "tool",
+   "url": "https://www.smabbler.com/",
+   "links": [
+    {
+     "label": "White paper (2024)",
+     "url": "https://smabblerdefaultcdnstg.blob.core.windows.net/smabblergalaxia/Smabbler%20Galaxia%20-%20White%20Paper.pdf"
+    }
+   ],
+   "org": "Smabbler",
+   "year": 2026,
+   "summary": "A graph-based language system that pulls facts out of text into a structured map and reasons over it in a repeatable way on ordinary processors, with every conclusion tied to its source. Smabbler says it will open a public life-sciences knowledge base built this way, called OLIGE, in early 2027.",
+   "layer": "retrieval",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "knowledge-graph",
+    "reasoning"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "unknown",
+   "maturity": "prototype",
+   "runsLocally": "unknown",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Aga Kopytko, Smabbler's CTO, 2d before 2027-01-01, announcing OLIGE for early 2027). Read Smabbler's 2024 white paper on its own storage: Galaxia is a graph language model that runs on CPUs, first used for automated text labelling. The white paper gives no licence or price, and OLIGE is not launched yet, so both the public knowledge base and the open platform are the company's plans, not confirmed."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Structured, source-tied reasoning over text without a large GPU model.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543928356510019584",
+   "savedIndex": 11842
+  },
+  {
+   "id": "nvidia-aster",
+   "title": "ASTER: Interaction Pretraining for Video World Simulator",
+   "kind": "model",
+   "url": "https://huggingface.co/nvidia/ASTER",
+   "links": [
+    {
+     "label": "Paper (arXiv 2612.49319)",
+     "url": "https://arxiv.org/abs/2612.49319"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/NVlabs/ASTER"
+    }
+   ],
+   "org": "NVIDIA Cosmos Lab",
+   "year": 2026,
+   "summary": "An 8-billion-parameter video world model that, given one image, a description and the planned 3D motion of a hand, robot arm or object, generates a video of what happens next. It is trained on robot, human and simulated video so one model covers grasping, cooking, cloth, collisions and pouring.",
+   "layer": "models",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "robotics",
+    "video",
+    "open-weights",
+    "world-models"
+   ],
+   "openness": "open-weights",
+   "license": "OpenMDW-1.1 (weights); paper CC BY 4.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Javier Medel, 3h before 2027-01-01; links in his comments). Read the arXiv page (submitted 30 December 2026, CC BY 4.0, eight NVIDIA and university authors: 19.3 percent lower prediction error on average, zero-shot transfer to the DROID benchmark) and the Hugging Face page (OpenMDW-1.1 licence, a 29 GB bundle, code at NVlabs/ASTER). The GitHub README could not be read."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A single model that predicts how the physical world responds to an action.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544847419113603072",
+   "savedIndex": 11843
+  },
+  {
+   "id": "pewdiepie-ajax",
+   "title": "Ajax",
+   "kind": "model",
+   "url": "https://data.pewdiepie.com/",
+   "links": [
+    {
+     "label": "Odysseus harness",
+     "url": "https://github.com/odysseus-dev/odysseus"
+    },
+    {
+     "label": "Tom's Hardware report",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-unveils-uncensored-ajax-ai-model-built-to-run-on-home-pcs-creator-says-openai-banned-him-twice-while-making-it"
+    }
+   ],
+   "org": "PewDiePie (Felix Kjellberg)",
+   "year": 2026,
+   "summary": "A 9-billion-parameter model fine-tuned from Qwen 3.5 to work as a home agent: it searches the web, reads pages and files and calls tools, and runs on one GPU, with a 4-bit version for smaller machines. It is built for the Odysseus agent harness.",
+   "layer": "models",
+   "layers": [
+    "agents"
+   ],
+   "tags": [
+    "open-weights",
+    "agents",
+    "local-inference",
+    "small-model"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ram Maheshwari, 10h before 2027-01-01). Read the Ajax page at data.pewdiepie.com: GAIA 26.2 percent for the untuned base in a stock harness, 39.7 in the Odysseus harness and 54.7 after training, 52.2 for the 4-bit version; it calls the base 'ablated' and gives no licence. Tom's Hardware reports that its refusals were removed with the open-source Heretic tool, which makes it an uncensored model; Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A small agent model that runs at home, with its refusals removed, so the judgment stays with you.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544736529949261824",
+   "savedIndex": 11844
+  },
+  {
+   "id": "farahany-cognitive-extinction",
+   "title": "Cognitive Extinction: Saving Human Thought While We Still Can",
+   "kind": "guide",
+   "url": "https://us.macmillan.com/books/9781250432247/cognitiveextinction/",
+   "links": [
+    {
+     "label": "NetGalley listing",
+     "url": "https://www.netgalley.com/catalog/book/888960"
+    }
+   ],
+   "org": "Nita Farahany (St. Martin's Press)",
+   "year": 2027,
+   "summary": "A forthcoming book by Duke law professor Nita Farahany arguing that constant digital immersion and handing thought to chatbots and algorithms are eroding people's ability to trust their own perceptions and direct their own thinking, and setting out ways to rebuild that capacity.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "ethics",
+    "decision-making",
+    "paid"
+   ],
+   "openness": "closed",
+   "license": null,
+   "cost": "paid",
+   "maturity": "unknown",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Nita Farahany, 1w before 2027-01-01; preorder link in her comment). The NetGalley listing gives St. Martin's Press and a publication date of March 16, 2027. The Macmillan page refuses automated reading, so price and format were not read. Not yet published, so the content has not been read."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Makes the case for keeping human thinking in charge as AI takes more of it over.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7540834394199207938",
+   "savedIndex": 11845
+  },
+  {
+   "id": "anthropic-sift-chat-titles-disclosure",
+   "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+   "kind": "guide",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "links": [
+    {
+     "label": "Researcher's evidence (David Bellamy)",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    }
+   ],
+   "org": "Anthropic",
+   "year": 2026,
+   "summary": "Anthropic's own notice that Claude sent chat, project and artifact titles, and in some cases mobile location data, to Sift, the company it uses to detect fraud, from June 2024 to December 2026. It says what is being fixed and which app versions to update to; the linked repository holds the outside researcher's raw evidence.",
+   "layer": "governance",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "privacy",
+    "security",
+    "governance"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Christopher Penn, 1d before 2027-01-01; sources in his comment). Read Anthropic's help article (no date shown, marked updated today): titles to Sift on web and Desktop from June 2024 to December 2026, location data from mobile apps released September 2025 to July 2026, deletion under way. Read David Bellamy's evidence README: raw cached beacon files showing a health-related chat title sent with the account ID; no licence shown. The post's point that outside researchers, not the company, found it comes from the post."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "A dated record of what an AI app sent to a third party, from the company and the researcher.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544422439963951106",
+   "savedIndex": 11846
+  },
+  {
+   "id": "asturksever-geoscope",
+   "title": "Geoscope 3D",
+   "kind": "project",
+   "url": "https://asturksever.github.io/Geoscope/",
+   "links": [],
+   "org": "Said Turksever",
+   "year": 2026,
+   "summary": "An interactive globe in the browser that gathers open 3D and 4D digital twins of cities, along with open geospatial datasets, toolkits and 3D asset libraries, so you can see what has been built for a place and open it.",
+   "layer": "data",
+   "layers": [
+    "interface"
+   ],
+   "tags": [
+    "gis",
+    "3d",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Said Turksever, 2d before 2027-01-01; link in his comment). Read the Geoscope page: it now lists 1,677 verified twins across 554 cities (the post said 699 across 330) and names Overture Maps, Celestrak and globe.gl as sources. It links a GitHub repository but states no licence, and the repository itself could not be read."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "One place to find the open digital twins already built for a city.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544080929460310016",
+   "savedIndex": 11847
+  },
+  {
+   "id": "oldcircle-geo-sleuth",
+   "title": "geo-sleuth",
+   "kind": "repo",
+   "url": "https://github.com/Oldcircle/geo-sleuth",
+   "links": [],
+   "org": "Oldcircle",
+   "year": 2026,
+   "summary": "An agent skill for Claude Code, Codex and similar tools that works out where a photo was taken from OpenStreetMap shapes, skylines, satellite images and street view, and shows each step of its reasoning.",
+   "layer": "agents",
+   "layers": [
+    "applications"
+   ],
+   "tags": [
+    "agent-skills",
+    "gis",
+    "open-data",
+    "privacy"
+   ],
+   "openness": "open-source",
+   "license": "MIT",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "partly",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by André Lindenberg, 2d before 2027-01-01). GitHub search confirms the MIT licence and about 9,400 stars. The post says it uploads photos to Baidu and Yandex by default, with an opt-out. It can locate people from photos of them, so use it only on images you have the right to place; a commenter linked McAfee's warning about photo-location scams. Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [
+    "judgment"
+   ],
+   "giftWhy": "Shows, step by step, how much a single photo gives away about where it was taken.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544118010563813376",
+   "savedIndex": 11848
+  },
+  {
+   "id": "hmason-pretraining-handbook",
+   "title": "Training an LLM from scratch: a pre-training handbook",
+   "kind": "guide",
+   "url": "https://github.com/hmason/pretraining-handbook",
+   "links": [],
+   "org": "Hilary Mason",
+   "year": 2026,
+   "summary": "A free book with runnable labs on training small language models from random weights, on one consumer GPU, a Mac Studio or rented clusters, covering data, tokenizers, architecture, sizing the run and evaluation. It also ships agent-ready skills for running controlled experiments.",
+   "layer": "adaptation",
+   "layers": [
+    "models"
+   ],
+   "tags": [
+    "education",
+    "llm",
+    "small-model",
+    "agent-skills"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (repost by Christofer Hoff of Hilary Mason's post, 2d before 2027-01-01). Read the README: Hilary Mason says Opus 5.5 wrote the book and another model reviewed it, with her own philosophy added, so it is machine-written; about 724 stars. GitHub shows no licence."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "Teaches how language models are trained from scratch, on hardware a person can own.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544091285477924864",
+   "savedIndex": 11849
+  },
+  {
+   "id": "globig-perceived-ai-misalignment-cultures",
+   "title": "Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Cultures",
+   "kind": "paper",
+   "url": "https://sciety.org/articles/activity/10.31234/osf.io/suqa2",
+   "links": [],
+   "org": "Laura K. Globig, Rachel Xu, Steve Rathje and Jay Van Bavel (New York University and Jigsaw)",
+   "year": 2024,
+   "summary": "A survey of 6,362 people in India, Indonesia, Brazil, Germany, the US and the UK on whether generative AI does what they want. Most felt it falls short, but the country people live in explained far more of that feeling than their own traits or experience with AI, with Western countries more sceptical.",
+   "layer": "governance",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "ethics",
+    "governance",
+    "multilingual"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Beth Goldberg sharing Laura Globig's post, 2d before 2027-01-01). Read the PsyArXiv preprint listing on Sciety (version of 25 October 2024): country explained over 64 percent of the variance. The post says the work is now published; the published version was not found, so this links the preprint."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that whether AI seems aligned depends on where you live, not only on the model.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7544016527650594816",
+   "savedIndex": 11850
+  },
+  {
+   "id": "msuiche-weightless",
+   "title": "Weightless",
+   "kind": "tool",
+   "url": "https://weightle.ss/",
+   "links": [
+    {
+     "label": "Code",
+     "url": "https://github.com/msuiche/weightless"
+    }
+   ],
+   "org": "Matt Suiche",
+   "year": 2026,
+   "summary": "A method that changes how an open model behaves at run time by removing chosen directions from its internal signals, mainly to switch off refusals, without changing or redistributing the model's weights. Small vector files target one model each, and the page gives calibration ladders because stronger settings affect other behaviour too.",
+   "layer": "serving",
+   "layers": [
+    "governance"
+   ],
+   "tags": [
+    "security",
+    "open-weights",
+    "self-hosted"
+   ],
+   "openness": "unknown",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ron F. Del Rosario, 3d before 2027-01-01). Read weightle.ss: made by Matt Suiche for cybersecurity defenders and researchers; it steers refusals and hedging, says refusal removal can affect capabilities, and says its DeepSeek vector removes capability gating but not target-authorization gating. No licence stated. It is built to remove a model's refusals; Martin chose to include it knowing this."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "Lets the people running an open model decide its refusals, with the trade-offs written down.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543758324303867904",
+   "savedIndex": 11851
+  },
+  {
+   "id": "christopherowen-spark-ds41f",
+   "title": "spark-ds41f (Switchless)",
+   "kind": "repo",
+   "url": "https://github.com/christopherowen/spark-ds41f",
+   "links": [
+    {
+     "label": "Project page",
+     "url": "https://switchle.ss/"
+    }
+   ],
+   "org": "Christopher Owen",
+   "year": 2026,
+   "summary": "A reproducible setup for running DeepSeek V4.1 Flash across three or four NVIDIA DGX Spark machines cabled directly to each other, with a one-million-token context, about 32 sessions at once and an OpenAI-style interface. Its tools print a plan before changing anything and refuse to start if the cabling or software does not match the recipe.",
+   "layer": "serving",
+   "layers": [
+    "compute"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "open-weights"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Ron F. Del Rosario, 3d before 2027-01-01). Read the switchle.ss page and GitHub search: Apache-2.0 on GitHub; the page also serves Weightless-steered variants of the model. The hardware (several DGX Sparks) is a large cost."
+   },
+   "gift": "fire",
+   "gifts": [],
+   "giftWhy": "A large open model served on hardware you own, with guardrails on the setup itself.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543758324303867904",
+   "savedIndex": 11852
+  },
+  {
+   "id": "chleba-jepa-rsi-llm",
+   "title": "jepa_rsi_llm",
+   "kind": "repo",
+   "url": "https://github.com/Chleba/jepa_rsi_llm",
+   "links": [],
+   "org": "Lukas Franek (Chleba)",
+   "year": 2026,
+   "summary": "A reproducible post-training run on a single RTX 5090: a LoRA adapter trained with checked fine-tuning and reinforcement learning on a frozen model, plus an experimental way of re-ranking reasoning traces. Its evaluation results and its failures are both published.",
+   "layer": "adaptation",
+   "layers": [
+    "evaluation"
+   ],
+   "tags": [
+    "llm",
+    "open-weights",
+    "local-inference",
+    "reasoning"
+   ],
+   "openness": "open-source",
+   "license": "Apache-2.0",
+   "cost": "free",
+   "maturity": "research",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Lukas Franek, 3d before 2027-01-01, on BreadChonk-Nano-95B v5.0; this repository is linked in his comments). GitHub search confirms the Apache-2.0 licence and the description. The BreadChonk-Nano-95B model and its Terminal-Bench scores from the post were not found at any source."
+   },
+   "gift": "training",
+   "gifts": [],
+   "giftWhy": "A small-budget post-training run with its failures included, so others can learn from them.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543683379326783488",
+   "savedIndex": 11853
+  },
+  {
+   "id": "canadian-ai-healthcare-funding-tracker",
+   "title": "Canadian AI Healthcare Funding Tracker",
+   "kind": "project",
+   "url": "https://canadian-ai-healthcare-funding-tracker.olivesmile5.chatgpt.site/",
+   "links": [],
+   "org": "Walter Robinson",
+   "year": 2026,
+   "summary": "A map and register of Canadian federal funding for AI in health care, filterable by recipient, city, province and programme, with funding announcements and upcoming deadlines. It separates direct health AI projects from capacity-building and notes that announced amounts are multi-year allocations that cannot simply be added up.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "canada",
+    "policy",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "prototype",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Hao Sheng, 3d before 2027-01-01; link in a comment). Read the tracker page: made by Walter Robinson, from federal announcements and agreements since April 7, 2024 and agency award databases, with partial coverage. No update date is shown, and the register table did not load in the copy read. It is a personal page on a ChatGPT-hosted address, not an official dataset."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows where Canadian public money for health AI is going, with its gaps stated.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543665893411573761",
+   "savedIndex": 11854
+  },
+  {
+   "id": "hood-building-xerox-alto-ai-era",
+   "title": "Building a Xerox Alto for the AI era",
+   "kind": "guide",
+   "url": "https://uniquehazards.com/2026/12/27/building-a-xerox-alto-for.html",
+   "links": [],
+   "org": "Stephen Hood",
+   "year": 2026,
+   "summary": "A build write-up for a portable personal AI computer: two NVIDIA DGX Sparks with 256 GB of shared memory, a small PC, a switch, a touchscreen and a push-to-talk microphone, running open models such as DeepSeek, GLM and Qwen with an open agent harness and memory system. It gives the full parts list and cheaper routes, from one Spark or a Mac Studio down to a Raspberry Pi with hosted models.",
+   "layer": "compute",
+   "layers": [
+    "serving"
+   ],
+   "tags": [
+    "local-inference",
+    "self-hosted",
+    "on-device"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "yes",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Stephen Hood, 4d before 2027-01-01). Read the post on his blog, dated December 27, 2026: the full build comes to about US$15,323, with several cheaper options described."
+   },
+   "gift": "fire",
+   "gifts": [
+    "training"
+   ],
+   "giftWhy": "A worked plan for owning the computer your AI runs on, at several budgets.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543389330673876992",
+   "savedIndex": 11855
+  },
+  {
+   "id": "krikorian-two-essential-questions",
+   "title": "Two Essential Questions",
+   "kind": "guide",
+   "url": "https://newsletter.ownersnotrenters.com/p/two-essential-questions",
+   "links": [],
+   "org": "Raffi Krikorian (Owners, Not Renters)",
+   "year": 2026,
+   "summary": "An essay by Mozilla's CTO arguing that open source was built for code people could read, while today's models cannot be read even by their makers. So open AI has to answer two questions: can I own it and run it myself, and who checked it, with trust resting on independent testing and public rules.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "open-weights",
+    "sovereign-ai"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Raffi Krikorian, 3d before 2027-01-01; link in his comment). Read the essay on his newsletter, dated December 23, 2026."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Two questions to ask of any model: can I own it, and who checked it.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543420464073723904",
+   "savedIndex": 11856
+  },
+  {
+   "id": "new-america-closing-the-adoption-gap",
+   "title": "Closing the Adoption Gap: How AI Is Being Built in the Global South",
+   "kind": "guide",
+   "url": "https://www.newamerica.org/insights/closing-the-adoption-gap/",
+   "links": [],
+   "org": "New America (Akash Kapur and Gillian Rosenberg)",
+   "year": 2026,
+   "summary": "A report on why AI that works in the lab often fails to reach people in the Global South, drawn from 53 case studies, interviews and surveys. Data was the most common obstacle, in 79 percent of cases, and compute the least common, in 13 percent; fit with local systems, trust and the extra barriers women face mattered more than model capability.",
+   "layer": "governance",
+   "layers": [
+    "data"
+   ],
+   "tags": [
+    "policy",
+    "governance",
+    "multilingual",
+    "open-data"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3d before 2027-01-01, in her list of ten 2026 AI governance papers; link in her comment). Read the New America page: published July 9, 2026; the authors say the sample leans toward India, Brazil and East Africa and misses failures nobody documented."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "Shows that data and fit, not computing power, decide whether AI reaches people.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11857
+  },
+  {
+   "id": "bridgetown-call-to-action-ai-safety",
+   "title": "Bridgetown Call to Action on AI Safety for Humanity",
+   "kind": "guide",
+   "url": "https://bridgetownaisummit.bb/call-to-action/",
+   "links": [],
+   "org": "Bridgetown Special Summit on AI Safety (Barbados and the UN Secretary-General)",
+   "year": 2026,
+   "summary": "A summit statement asking countries to build, within a year, an inclusive, principles-based multilateral framework for managing AI risk with independent and trustworthy oversight. It also calls for funding a minimum level of AI capacity in the Global South and for keeping AI under effective human control.",
+   "layer": "governance",
+   "layers": [],
+   "tags": [
+    "governance",
+    "policy"
+   ],
+   "openness": "open-access",
+   "license": null,
+   "cost": "free",
+   "maturity": "production",
+   "runsLocally": "n/a",
+   "check": {
+    "status": "ok",
+    "date": "2027-01-01",
+    "note": "Found in Martin's LinkedIn saved posts (post by Sofia Olofsson, 3d before 2027-01-01; link in her comment). Read the call on the summit's own site: issued November 23, 2026, presented by Prime Minister Mia Amor Mottley and Secretary-General António Guterres."
+   },
+   "gift": "judgment",
+   "gifts": [],
+   "giftWhy": "The text of a global call for AI risk rules with independent oversight.",
+   "foundVia": "https://www.linkedin.com/feed/update/urn:li:activity:7543677941486927873",
+   "savedIndex": 11858
   }
  ]
 }
