@@ -21,7 +21,7 @@ button:disabled { cursor: default; }
 .skip:focus { transform: none; }
 
 /* ---------- navigation: bottom bar, rail, expanded rail ---------- */
-.app { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: 100dvh; }
+.app { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; min-height: 100dvh; }
 .masthead { padding: var(--space-2) var(--space-2) 0; }
 .masthead a { display: grid; justify-items: start; gap: var(--space-1); color: inherit; text-decoration: none; font-size: var(--type-title); font-weight: 700; line-height: 1.3; text-wrap: balance; }
 .masthead img { width: 4.5rem; height: 4.5rem; }
@@ -34,9 +34,14 @@ button:disabled { cursor: default; }
 .rail a[aria-current] .icon { background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
 .rail .brand { display: none; }
 .rail .num { position: absolute; top: 0; left: calc(50% + 0.5rem); min-width: 1.25rem; padding: 0 0.3rem; border-radius: var(--radius-full); background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); font-size: 0.75rem; line-height: 1.25rem; text-align: center; }
-main { width: 100%; max-width: 72rem; margin: 0 auto; padding: var(--space-3) var(--space-2) max(calc(var(--target) * 2.5), calc(var(--rail-h, 0px) + var(--space-3))); display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+main { width: 100%; max-width: 72rem; margin: 0 auto; padding: var(--space-3) var(--space-2); display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
+/* On a phone the footer, not the page, keeps clear of the navigation bar fixed below it. */
+.site-foot { width: 100%; max-width: 72rem; margin: 0 auto; padding: var(--space-1) var(--space-2) max(calc(var(--target) * 2.5), calc(var(--rail-h, 0px) + var(--space-3))); font-size: var(--type-label); }
+.site-foot a { display: inline-flex; align-items: center; min-height: var(--target); }
 @media (min-width: 600px) {
-  .app { grid-template-columns: 8.5rem minmax(0, 1fr); grid-template-rows: auto; }
+  .app { grid-template-columns: 8.5rem minmax(0, 1fr); grid-template-rows: 1fr auto; }
+  .rail { grid-row: 1 / span 2; }
+  .site-foot { grid-column: 2; padding: 0 var(--space-3) var(--space-3); }
   .masthead { display: none; }
   .rail { position: sticky; inset: 0 auto auto 0; height: 100dvh; flex-flow: column nowrap; justify-content: flex-start; gap: var(--space-1); padding: var(--space-2) var(--space-1); overflow-y: auto; }
   .rail a { flex: none; }
@@ -56,6 +61,7 @@ main { width: 100%; max-width: 72rem; margin: 0 auto; padding: var(--space-3) va
   .rail .brand img { width: 4.5rem; height: 4.5rem; }
   .rail .num { position: static; margin-left: auto; }
   main { padding: var(--space-6) var(--space-6) var(--space-8); gap: var(--space-4); }
+  .site-foot { padding-inline: var(--space-6); }
 }
 
 /* ---------- shared pieces ---------- */
@@ -70,7 +76,7 @@ main { width: 100%; max-width: 72rem; margin: 0 auto; padding: var(--space-3) va
 .narrow { max-width: 46rem; width: 100%; display: grid; gap: var(--space-1); }
 .two { display: grid; gap: var(--space-2); }
 @media (min-width: 1100px) { .two { grid-template-columns: 1fr 1fr; align-items: start; } }
-main > section { display: grid; gap: var(--space-2); min-width: 0; }
+main > section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); min-width: 0; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-1); min-height: var(--target); padding: var(--space-1) var(--space-3); border-radius: var(--radius-full); font-weight: 600; font-size: var(--type-label); text-decoration: none; text-align: center; transition: background var(--motion-duration-short) var(--motion-easing-standard), box-shadow var(--motion-duration-short) var(--motion-easing-standard); }
 .btn:focus-visible, .chip:focus-visible, .icon-btn:focus-visible, .add:focus-visible { border-radius: var(--radius-full); }
@@ -488,6 +494,12 @@ button.bar-row:hover { background: var(--md-sys-color-surface-container-high); }
 
 /* ---------- build ---------- */
 .board-name { display: flex; align-items: center; gap: var(--space-1); font-weight: 600; min-width: 0; }
+/* The trip across both sites. Quieter than the five Build steps under it. */
+.path { display: flex; flex-wrap: wrap; column-gap: var(--space-1); font-size: var(--type-label); color: var(--md-sys-color-on-surface-variant); }
+.path li { display: flex; align-items: center; gap: var(--space-1); }
+.path [aria-current] { color: var(--md-sys-color-on-surface); font-weight: 700; }
+.path a { display: inline-flex; align-items: center; min-height: var(--target); }
+.path .icon { flex: none; width: var(--icon-small); height: var(--icon-small); }
 .steps { overflow-x: auto; padding: var(--space-half); margin: calc(var(--space-half) * -1); }
 .steps ol { display: grid; grid-template-columns: repeat(5, minmax(max-content, 1fr)); }
 .steps li { position: relative; }
@@ -591,6 +603,17 @@ pre { margin: 0; padding: var(--space-2); max-height: 26rem; overflow: auto; whi
   .cmp tbody th { font-size: var(--type-body); }
   .cmp-col { display: block; font-size: var(--type-small); font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
 }
+/* Same stacked layout when large text leaves the table too little room on a wide screen. */
+@container (max-width: 31rem) {
+  .cmp, .cmp tbody, .cmp tr, .cmp tbody th, .cmp tbody td { display: block; width: auto; }
+  .cmp { position: relative; }
+  .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cmp tbody tr { display: grid; gap: var(--space-1); padding: var(--space-2); border-bottom: var(--border-strong) solid var(--md-sys-color-surface); }
+  .cmp tbody tr:last-child { border-bottom: 0; }
+  .cmp tbody th, .cmp tbody td { padding: 0; border: 0; }
+  .cmp tbody th { font-size: var(--type-body); }
+  .cmp-col { display: block; font-size: var(--type-small); font-weight: 600; color: var(--md-sys-color-on-surface-variant); }
+}
 .tallyline { display: flex; gap: var(--space-2); align-items: center; padding: var(--space-2) var(--space-3); border-radius: var(--radius-lg); background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); font-size: var(--type-title); }
 .tallyline .icon { flex: none; }
 .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--space-2); }
@@ -612,7 +635,7 @@ pre { margin: 0; padding: var(--space-2); max-height: 26rem; overflow: auto; whi
 dialog { border: 0; padding: 0; color: inherit; background: var(--md-sys-color-surface-container-low); }
 dialog::backdrop { background: color-mix(in srgb, var(--md-sys-color-scrim) 40%, transparent); }
 body:has(dialog[open]) { overflow: hidden; }
-.side { width: 100%; max-width: 100%; height: 92dvh; max-height: none; margin: auto 0 0; border-radius: var(--radius-lg) var(--radius-lg) 0 0; overflow: auto; scroll-padding: var(--space-8) 0; overscroll-behavior: contain; }
+.side { width: 100%; max-width: 100%; height: 92dvh; max-height: none; margin: auto 0 0; border-radius: var(--radius-lg) var(--radius-lg) 0 0; overflow: auto; scroll-padding: calc(var(--head-h, var(--space-8)) + var(--space-1)) 0 calc(var(--foot-h, var(--space-8)) + var(--space-1)); overscroll-behavior: contain; }
 .side[open] { display: flex; flex-direction: column; animation: rise var(--motion-duration-medium) var(--motion-easing-standard); }
 @keyframes rise { from { transform: translateY(2rem); opacity: 0; } }
 @media (min-width: 600px) {
@@ -626,6 +649,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .sheet-body .disclose { background: var(--md-sys-color-surface-container); }
 .sheet-body .card { background: var(--md-sys-color-surface-container); }
 .sheet-foot { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-1); padding: var(--space-2) var(--space-3); background: var(--md-sys-color-surface-container); }
+/* Large text in a short window: the bar would leave little room to read, so it waits at the end instead. */
+@media (max-height: 24em) { .sheet-foot { position: static; } }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-1); }
 .tiles li { display: grid; grid-template-columns: auto 1fr; column-gap: var(--space-1); padding: var(--space-2); border-radius: var(--radius-md); background: var(--md-sys-color-surface-container); font-size: var(--type-label); font-weight: 600; }
 .tiles .icon { grid-row: span 2; width: 1.25rem; height: 1.25rem; color: var(--md-sys-color-primary); }
@@ -671,8 +696,10 @@ main, .side { container-type: inline-size; overflow-wrap: break-word; }
   .panel { padding: var(--space-2); }
   .cover, .gift-spread li, .strata a, .name-spread li, .how-read, .trail li, .specimen, .callout { padding: var(--space-2); }
   .core { grid-template-columns: minmax(0, 1fr); }
+  .pairing { grid-template-columns: minmax(0, 1fr); }
   .piece .row, .fixes li, .linklist button, .sheet-head { flex-wrap: wrap; }
   .linklist .hint { text-align: start; }
+  .sheet-foot { position: static; }
 }
 
 @media (prefers-reduced-motion: reduce) {

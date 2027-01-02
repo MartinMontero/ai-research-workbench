@@ -198,7 +198,16 @@ export function sheet(cls, name) {
   });
   document.body.append(d);
   d.showModal();
+  if ("ResizeObserver" in window) queueMicrotask(() => clearBars(d));
   return d;
+}
+// A sheet's bars stay in view while it scrolls. Tell the page how tall they are now, so a focused control stops clear of them.
+function clearBars(d) {
+  const bars = [["--head-h", $(".sheet-head", d)], ["--foot-h", $(".sheet-foot", d)]];
+  const seen = new ResizeObserver(() => bars.forEach(([k, bar]) => d.style.setProperty(k, (bar && getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0) + "px")));
+  [d, ...bars.map(b => b[1])].forEach(x => x && seen.observe(x));
+  // Browsers bring only a text box's cursor, or a switch's hidden checkbox, into view. Bring the whole control.
+  d.addEventListener("focusin", e => { if (e.target.matches("textarea:focus-visible, .switch input:focus-visible")) requestAnimationFrame(() => (e.target.closest(".switch") || e.target).scrollIntoView({ block: "nearest" })); });
 }
 export function ask({ title, text, value, ok, danger }) {
   return new Promise(resolve => {

@@ -13,7 +13,7 @@
       ["Explanation", "What it did and why, in words you can question."],
       ["Reports", "What failed, what changed and what it is unsure about."]
     ],
-    "asks": "Almost everything you build this way is made of code. You do not have to read it or write it. You do have to lead the work as a staff engineer would: give clear direction, break it into small steps, try what comes back, and ask why.",
+    "asks": "Almost everything you build this way is made of code, and your agents write it. You lead the work as a staff engineer would: give clear direction, break it into small steps, try what comes back, and ask why.",
     "limit": "AI can write code that looks right and is wrong. If a build handles money, health, children, passwords or other people's private information, have a qualified person review it before anyone relies on it."
   },
   "layers": {

@@ -3,6 +3,7 @@ import { D, el, icon, btn, disclose, wb, saveWb, newBoard, pieces, snack, plural
 import { partnerArt } from "./art.js";
 import { choiceLinks } from "./choices.js";
 import { storyLead, giftSpread, howRead, figures, renderStory } from "./story.js";
+import { WECAN_BUILD } from "./handoff-link.js";
 import { firstSentence, stepsFrom } from "./text.js";
 
 export const STEPS = [["goal", "Goal"], ["rules", "Rules"], ["pieces", "Pieces"], ["check", "Check"], ["take", "Take it"]];
@@ -57,7 +58,7 @@ export function renderStart(root) {
           el("div", null,
             el("p", { class: "hero-body" }, "Behind it are ", el("strong", { text: f.total + " AI tools, models, papers and guides" }), " to choose from and learn from."),
             el("p", { class: "meta", text: (f.found + f.moved) + " were traced to their source. The other " + f.unsure + " are marked unconfirmed." })),
-          el("p", { class: "hero-body" }, el("strong", { text: "You do not need to read or write code." }), " AI does that. You bring the purpose, the taste and the judgment: what to build, who it is for, what good looks like, and what must never be handed over.")),
+          el("p", { class: "hero-body" }, el("strong", { text: "You are the architect and staff engineer." }), " Your agents write the code. You bring the purpose, the taste and the judgment: what to build, who it is for, what good looks like, and what must never be handed over.")),
         el("div", { class: "row" },
           busy ? btn("filled", "Continue my build", null, { href: "#build/" + step[0], after: "next" }) : btn("filled", "Start building", null, { href: "#build/goal", after: "next" }),
           btn("text", "First, show me how AI works", null, { href: "#learn" })),
@@ -68,7 +69,8 @@ export function renderStart(root) {
       el("ol", { class: "trio", role: "list" },
         does(1, "learn", "Understand", "See the eleven parts of an AI system, how each one works, and where builds break. Then read nineteen insights from the whole collection: what keeps happening, why, where a small push helps, and what could go wrong.", "enough of the mechanics to question what an AI tells you.", "#learn", "Learn how it works"),
         does(2, "judgment", "Judge", "Compare items by what they give people, how open they are, what they cost, where they run and how finished they are. Each one shows what was checked, when, and what could not be confirmed.", "reasons for choosing a piece, and reasons for refusing one.", "#explore", "Explore " + D.items.length + " items"),
-        does(3, "build", "Build", "Go from a goal to a plan: your rules, your standard for good, the pieces, the gaps between them, and the decision only a person may make.", "a brief that tells your AI developer what to build and how to work with you.", "#build/goal", "Plan a build"))),
+        does(3, "build", "Build", "Go from a goal to a plan: your rules, your standard for good, the pieces, the gaps between them, and the decision only a person may make.", "a brief that tells your AI developer what to build and how to work with you.", "#build/goal", "Plan a build")),
+      el("p", { class: "prose" }, "When your plan is ready, WeCan Just Build Things checks every piece and turns it into a blueprint. ", el("a", { href: WECAN_BUILD, text: "Check and blueprint your plan at WeCan" }), ".")),
     el("section", { class: "reading" }, howRead("h2"), giftSpread("h3", true)),
     el("section", null, el("h2", { text: "Who does what" }), roles()),
     el("section", null, el("h2", { text: "Open, local, free, paid: know what you are choosing" }), el("p", { class: "prose", text: "Before you pick a tool, look at four differences. They decide what your AI can reach, what it costs, who sees your work and how much of it you control." }), choiceLinks()),
@@ -76,7 +78,7 @@ export function renderStart(root) {
 }
 export const renderAbout = root => renderStory(root, [
   disclose("Who does what: you and the AI", roles(), { icon: "interface" }),
-  disclose("Your privacy", [el("p", { text: "The site makes no requests to any other server. Your builds, notes and answers are stored only in this browser." }), btn("tonal", "Download everything I saved", () => exportAll(), { icon: "download" })], { icon: "closed" })]);
+  disclose("Your privacy", [el("p", { text: "The site makes no requests to any other server. Your builds, notes and answers are stored only in this browser. They leave it only when you save a file or send a plan to WeCan." }), btn("tonal", "Download everything I saved", () => exportAll(), { icon: "download" })], { icon: "closed" })]);
 function exportAll() {
   import("./core.js").then(({ download, progress, handoffDrafts }) => { download("my-ai-workbench.json", JSON.stringify({ boards: wb().boards, progress: progress(), handoffDrafts: handoffDrafts() }, null, 2), "application/json"); snack("Saved to your downloads"); });
 }
